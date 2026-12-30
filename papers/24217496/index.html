@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24217496/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Bài giảng này tháo gỡ một nghịch lý nhận thức rất phổ biến trong các bài thi đại số tuyến tính: sự lúng túng hoặc giải sai của người học khi đối diện với bài toán xác định số chiều của các không gian con cơ bản ($\operatorname{Col} A, \operatorname{Row} A, \operatorname{Null} A$) từ kích thước hình…">
+  <meta name="citation_title" content="Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/14">
+  <meta name="citation_doi" content="10.5281/zenodo.24217496">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24217496/Rank-Null-Im-dim.pdf">
+  <meta name="citation_keywords" content="dim; rank; Kích thước ma trận; Định lý Rank-Nullity; Hạng ma trận; Column Space; Row Space; Null Space; Không gian hạt nhân; Không gian cột; Không gian hàng; Structural Anchoring; Đại số tuyến tính">
+  <meta name="DC.title" content="Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-14">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24217496">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24217496/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24217496/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24217496/",
+  "name": "Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY",
+  "headline": "Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-14",
+  "dateModified": "2026-11-14",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Bài giảng: Từ kích thước ma trận đến Rank–Nullity Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Bài giảng này tháo gỡ một nghịch lý nhận thức rất phổ biến trong các bài thi đại số tuyến tính: sự lúng túng hoặc giải sai của người học khi đối diện với bài toán xác định số chiều của các không gian con cơ bản ($\\operatorname{Col} A, \\operatorname{Row} A, \\operatorname{Null} A$) từ kích thước hình thức của ma trận (ví dụ: $A \\in \\mathbb{R}^{30 \\times 70}$ với $\\operatorname{rank}(A) = 20$). Tác giả chỉ ra rằng đa số sinh viên thường bị đánh lừa bởi các con số cơ học (ngộ nhận số chiều không gian hàng bằng số hàng, số chiều không gian cột bằng số cột, hoặc lấy số hàng trừ đi rank để tính nullity) do thiếu năng lực đọc cấu trúc ma trận mà không cần qua phép khử Gauss. Vận dụng phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), bài giảng biến một câu hỏi trắc nghiệm ngắn thành một tổng kết sâu sắc về kiến trúc không gian vector: • Phân định Ranh giới giữa Kích thước và Năng lực Độc lập: Làm rõ quy tắc đọc ma trận $m \\times n$ (hàng trước, cột sau) và nhấn mạnh: Số hàng $\\neq$ Rank, Số cột $\\neq$ Rank. Rank không đếm số lượng hàng/cột có sẵn, mà đếm số chiều độc lập thực sự sống sót ($\\operatorname{rank}(A) \\le \\min(m, n)$). • Định lý Đẳng cấu Chiều (Row Rank = Column Rank): Xác lập trực tiếp mối quan hệ bất biến $\\dim(\\operatorname{Row} A) = \\dim(\\operatorname{Col} A) = \\operatorname{rank}(A) = 20$, giúp giải quyết ngay hai đại lượng đầu tiên mà không cần tìm cơ sở hay giải hệ. • Bản chất Định lý Rank–Nullity và Định luật Bảo toàn Chiều: Phân tích nguồn gốc của công thức $\\operatorname{rank}(A) + \\operatorname{nullity}(A) = n$, khẳng định $n$ bắt buộc phải là số cột (chiều của không gian đầu vào $\\mathbb{R}^n$). Tác giả làm sáng tỏ bản chất hình học: 70 chiều đầu vào = 20 chiều được giữ lại (tác động lên đầu ra) + 50 chiều bị triệt tiêu (đưa về 0 trong Null Space). • Hệ thống Hóa giải Ba Cạm bẫy Kinh điển: Phân tích chi tiết ba bẫy trắc nghiệm thường gặp và cô đọng công thức phản xạ 5 giây mang vào phòng thi: $\\text{Chiều hàng} = \\text{Chiều cột} = \\text{Rank}$; $\\text{Chiều null} = \\text{Số cột} - \\text{Rank}$. Bài giảng đúc kết thông điệp cốt lõi: Không học cách tính trước. Hãy học cách nhìn thấy cấu trúc mà phép tính đang che giấu. Đối tượng người đọc: • Giảng viên, giáo viên và nhà nghiên cứu phương pháp giảng dạy Đại số tuyến tính • Sinh viên đại học khối ngành STEM, Trí tuệ nhân tạo, Khoa học dữ liệu, Khoa học máy tính và Kỹ thuật • Người học muốn làm chủ kỹ năng đọc nhanh cấu trúc ma trận và giải quyết chuẩn xác các bài toán trắc nghiệm không gian vector Từ khóa (Keywords): Kích thước ma trận; Định lý Rank-Nullity; Hạng ma trận; Column Space; Row Space; Null Space; Không gian hạt nhân; Không gian cột; Không gian hàng; Structural Anchoring; Đại số tuyến tính BẢN TIẾNG ANH (Zenodo English Abstract): Title: Lecture: From Matrix Dimensions to Rank–Nullity Author: S.S DUYMT, 2026 Abstract: This lecture resolves an acute diagnostic vulnerability frequently exhibited by students in introductory linear algebra: operational confusion when determining the dimensions of fundamental matrix subspaces ($\\operatorname{Col} A, \\operatorname{Row} A, \\operatorname{Null} A$) solely from ambient matrix dimensions and rank (e.g., given $A \\in \\mathbb{R}^{30 \\times 70}$ with $\\operatorname{rank}(A) = 20$). The author reveals how learners routinely fall prey to heuristic traps—such as conflating row counts with row space dimension, column counts with column space dimension, or erroneously subtracting rank from row counts to calculate nullity—because they lack the structural intuition to read matrix invariants without executing Gaussian elimination. Anchored in the Structural Anchoring pedagogical framework and the Architecture First philosophical doctrine, the exposition transforms a concise multiple-choice problem into a comprehensive masterclass on linear space architecture: • Demarcating Matrix Dimensions from Independent Rank: Establishes the foundational distinction that raw dimensions represent ambient capacity, whereas rank quantifies genuine independent dimensions: $\\text{Row count} \\neq \\text{Rank}$ and $\\text{Column count} \\neq \\text{Rank}$, constrained by $\\operatorname{rank}(A) \\le \\min(m, n)$. • Dimensional Duality ($\\text{Row Rank} = \\text{Column Rank}$): Implements the fundamental theorem establishing that $\\dim(\\operatorname{Row} A) = \\dim(\\operatorname{Col} A) = \\operatorname{rank}(A) = 20$, eliminating the need for coordinate reduction or basis computation. • The Rank–Nullity Conservation Law: Demystifies the identity $\\operatorname{rank}(A) + \\operatorname{nullity}(A) = n$, proving from operator foundations why $n$ must strictly represent the column count (the dimension of the mapping domain $\\mathbb{R}^n$). The author reframes nullity through dimensional conservation: 70 input dimensions = 20 retained dimensions…",
+  "keywords": [
+    "dim",
+    "rank",
+    "Kích thước ma trận",
+    "Định lý Rank-Nullity",
+    "Hạng ma trận",
+    "Column Space",
+    "Row Space",
+    "Null Space",
+    "Không gian hạt nhân",
+    "Không gian cột",
+    "Không gian hàng",
+    "Structural Anchoring",
+    "Đại số tuyến tính"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24217496"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24217496",
+    "https://zenodo.org/records/24217496"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24217496/Rank-Null-Im-dim.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-14">14 tháng 11 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Rank-Null-Im-dim.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24217496">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Bài giảng: Từ kích thước ma trận đến Rank–Nullity</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Bài giảng này tháo gỡ một nghịch lý nhận thức rất phổ biến trong các bài thi đại số tuyến tính: sự lúng túng hoặc giải sai của người học khi đối diện với bài toán xác định số chiều của các không gian con cơ bản ($\operatorname{Col} A, \operatorname{Row} A, \operatorname{Null} A$) từ kích thước hình thức của ma trận (ví dụ: $A \in \mathbb{R}^{30 \times 70}$ với $\operatorname{rank}(A) = 20$). Tác giả chỉ ra rằng đa số sinh viên thường bị đánh lừa bởi các con số cơ học (ngộ nhận số chiều không gian hàng bằng số hàng, số chiều không gian cột bằng số cột, hoặc lấy số hàng trừ đi rank để tính nullity) do thiếu năng lực đọc cấu trúc ma trận mà không cần qua phép khử Gauss.</p>
+<p class="abstract">Vận dụng phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), bài giảng biến một câu hỏi trắc nghiệm ngắn thành một tổng kết sâu sắc về kiến trúc không gian vector:</p>
+<p class="abstract">• Phân định Ranh giới giữa Kích thước và Năng lực Độc lập: Làm rõ quy tắc đọc ma trận $m \times n$ (hàng trước, cột sau) và nhấn mạnh: Số hàng $\neq$ Rank, Số cột $\neq$ Rank. Rank không đếm số lượng hàng/cột có sẵn, mà đếm số chiều độc lập thực sự sống sót ($\operatorname{rank}(A) \le \min(m, n)$).</p>
+<p class="abstract">• Định lý Đẳng cấu Chiều (Row Rank = Column Rank): Xác lập trực tiếp mối quan hệ bất biến $\dim(\operatorname{Row} A) = \dim(\operatorname{Col} A) = \operatorname{rank}(A) = 20$, giúp giải quyết ngay hai đại lượng đầu tiên mà không cần tìm cơ sở hay giải hệ.</p>
+<p class="abstract">• Bản chất Định lý Rank–Nullity và Định luật Bảo toàn Chiều: Phân tích nguồn gốc của công thức $\operatorname{rank}(A) + \operatorname{nullity}(A) = n$, khẳng định $n$ bắt buộc phải là số cột (chiều của không gian đầu vào $\mathbb{R}^n$). Tác giả làm sáng tỏ bản chất hình học: 70 chiều đầu vào = 20 chiều được giữ lại (tác động lên đầu ra) + 50 chiều bị triệt tiêu (đưa về 0 trong Null Space).</p>
+<p class="abstract">• Hệ thống Hóa giải Ba Cạm bẫy Kinh điển: Phân tích chi tiết ba bẫy trắc nghiệm thường gặp và cô đọng công thức phản xạ 5 giây mang vào phòng thi: $\text{Chiều hàng} = \text{Chiều cột} = \text{Rank}$; $\text{Chiều null} = \text{Số cột} - \text{Rank}$.</p>
+<p class="abstract">Bài giảng đúc kết thông điệp cốt lõi: Không học cách tính trước. Hãy học cách nhìn thấy cấu trúc mà phép tính đang che giấu.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Giảng viên, giáo viên và nhà nghiên cứu phương pháp giảng dạy Đại số tuyến tính</p>
+<p class="abstract">• Sinh viên đại học khối ngành STEM, Trí tuệ nhân tạo, Khoa học dữ liệu, Khoa học máy tính và Kỹ thuật</p>
+<p class="abstract">• Người học muốn làm chủ kỹ năng đọc nhanh cấu trúc ma trận và giải quyết chuẩn xác các bài toán trắc nghiệm không gian vector</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Kích thước ma trận; Định lý Rank-Nullity; Hạng ma trận; Column Space; Row Space; Null Space; Không gian hạt nhân; Không gian cột; Không gian hàng; Structural Anchoring; Đại số tuyến tính</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Lecture: From Matrix Dimensions to Rank–Nullity</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This lecture resolves an acute diagnostic vulnerability frequently exhibited by students in introductory linear algebra: operational confusion when determining the dimensions of fundamental matrix subspaces ($\operatorname{Col} A, \operatorname{Row} A, \operatorname{Null} A$) solely from ambient matrix dimensions and rank (e.g., given $A \in \mathbb{R}^{30 \times 70}$ with $\operatorname{rank}(A) = 20$). The author reveals how learners routinely fall prey to heuristic traps—such as conflating row counts with row space dimension, column counts with column space dimension, or erroneously subtracting rank from row counts to calculate nullity—because they lack the structural intuition to read matrix invariants without executing Gaussian elimination.</p>
+<p class="abstract">Anchored in the Structural Anchoring pedagogical framework and the Architecture First philosophical doctrine, the exposition transforms a concise multiple-choice problem into a comprehensive masterclass on linear space architecture:</p>
+<p class="abstract">• Demarcating Matrix Dimensions from Independent Rank: Establishes the foundational distinction that raw dimensions represent ambient capacity, whereas rank quantifies genuine independent dimensions: $\text{Row count} \neq \text{Rank}$ and $\text{Column count} \neq \text{Rank}$, constrained by $\operatorname{rank}(A) \le \min(m, n)$.</p>
+<p class="abstract">• Dimensional Duality ($\text{Row Rank} = \text{Column Rank}$): Implements the fundamental theorem establishing that $\dim(\operatorname{Row} A) = \dim(\operatorname{Col} A) = \operatorname{rank}(A) = 20$, eliminating the need for coordinate reduction or basis computation.</p>
+<p class="abstract">• The Rank–Nullity Conservation Law: Demystifies the identity $\operatorname{rank}(A) + \operatorname{nullity}(A) = n$, proving from operator foundations why $n$ must strictly represent the column count (the dimension of the mapping domain $\mathbb{R}^n$). The author reframes nullity through dimensional conservation: 70 input dimensions = 20 retained dimensions (affecting the output) + 50 collapsed dimensions (absorbed by the Null Space).</p>
+<p class="abstract">• Diagnostic Deconstruction of Common Traps: Systematically dissects the three classic examination errors and packages the structural insight into an instantaneous 5-second cognitive heuristic: $\text{Row Dimension} = \text{Column Dimension} = \text{Rank}$; $\text{Nullity} = \text{Columns} - \text{Rank}$.</p>
+<p class="abstract">The treatise delivers an essential educational principle: Do not prioritize mechanical algorithms; first perceive the structural invariants that mathematical equations embody.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Mathematics educators, academic researchers, and university lecturers in Linear Algebra</p>
+<p class="abstract">• Undergraduate STEM students in Computer Science, Artificial Intelligence, Data Science, and Engineering</p>
+<p class="abstract">• Autonomous learners and competitive exam candidates seeking structural, intuitive mastery of vector subspaces</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Matrix Dimensions; Rank-Nullity Theorem; Matrix Rank; Column Space; Row Space; Null Space; Kernel; Fundamental Subspaces; Linear Algebra; Structural Anchoring; Architecture First</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>dim</li><li>rank</li><li>Kích thước ma trận</li><li>Định lý Rank-Nullity</li><li>Hạng ma trận</li><li>Column Space</li><li>Row Space</li><li>Null Space</li><li>Không gian hạt nhân</li><li>Không gian cột</li><li>Không gian hàng</li><li>Structural Anchoring</li><li>Đại số tuyến tính</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Bài TỪ KÍCH THƯỚC MA TRẬN ĐẾN RANK–NULLITY. Zenodo. <a href="https://doi.org/10.5281/zenodo.24217496">https://doi.org/10.5281/zenodo.24217496</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24217496">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24217496">10.5281/zenodo.24217496</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24217495">10.5281/zenodo.24217495</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24217496">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Rank-Null-Im-dim.pdf">Rank_Null_Im_dim.pdf</a><br><span class="note">74,3 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

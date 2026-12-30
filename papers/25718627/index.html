@@ -1,0 +1,146 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử) | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/25718627/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)">
+  <meta name="citation_title" content="Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/28">
+  <meta name="citation_doi" content="10.5281/zenodo.25718627">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/25718627/mat-ma-luong-tu-va-shor.pdf">
+  <meta name="citation_keywords" content="mật mã lượng tử, thuật toán Shor, phân phối khóa lượng tử, BB84, biến đổi Fourier lượng tử, phân tích số nguyên, logarit rời rạc, mật mã hậu lượng tử, mật mã ngưỡng, bất đẳng thức Mosca, bài giảng chuyên đề, S.S DUYMT, Dr.rer.nat Mai The Duy">
+  <meta name="DC.title" content="Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-28">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25718627">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/25718627/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/25718627/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/25718627/",
+  "name": "Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)",
+  "headline": "Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-29",
+  "inLanguage": "vi",
+  "abstract": "PHẦN TIẾNG VIỆT Tên tác phẩm: Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử) Tác giả: Dr.rer.nat Mai Thế Duy (S.S DUYMT), tháng 12 năm 2026. Nội dung: Bài giảng chuyên đề (29 trang, gồm Lời dẫn, gợi ý giảng dạy 3 buổi 90 phút, 9 chương đánh số 1–9, 12 bài tập kèm đáp số, Phụ lục A mã Python mô phỏng, Phụ lục B bảng thuật ngữ Việt–Anh và 40 tài liệu tham khảo) trình bày đầy đủ cả hai chiều tác động của cơ học lượng tử lên mật mã học — phá vỡ mật mã khóa công khai cổ điển và thiết lập phân phối khóa dựa trên định luật vật lý — kèm chứng minh chặt chẽ và ví dụ số chi tiết: - Nền tảng mật mã và ngôn ngữ lượng tử tối thiểu (Chương 1–2): Đi từ Định lý Shannon về bí mật hoàn hảo (one-time pad) sang giải pháp cổ điển (Diffie–Hellman, RSA) và tác động bất đối xứng của máy tính lượng tử (Shor, Grover); phân biệt mật mã lượng tử với mật mã hậu lượng tử; dựng ngôn ngữ qubit trên C^2, cổng unita, trạng thái Bell và chứng minh hai định lý nền tảng: Không nhân bản (Wootters–Zurek) và Có thông tin thì có xáo trộn. - Giao thức BB84 và giới hạn từ lý thuyết đến thiết bị (Chương 3–4): Trình bày 6 bước giao thức BB84, phân tích tấn công chặn–gửi lại (lỗi 25%), định nghĩa khóa epsilon-an toàn theo khoảng cách vết, chứng minh tốc độ khóa tiệm cận r(e) = 1 - 2h(e) (ngưỡng 11%) qua lập luận vướng víu và bất định entropy có bộ nhớ lượng tử, hậu xử lý sửa lỗi/khuếch đại tính riêng tư và bất đẳng thức CHSH. Phân tích các giới hạn thực tế: xung laser đa photon và phương pháp trạng thái mồi (decoy state), giới hạn suy hao khoảng cách Pirandola (và hướng mở rộng qua vệ tinh, twin-field QKD), tấn công máy dò photon, điều kiện xác thực kênh cổ điển và định lý bất khả thi Mayers–Lo–Chau về cam kết bit lượng tử. - Các thuật toán của Shor và cấu trúc nhóm con ẩn (Chương 5–7): Quy bài toán phân tích số nguyên về tìm bậc môđun N kèm chứng minh xác suất chọn a tốt >= 1/2; dựng mạch Biến đổi Fourier lượng tử (QFT) và mạch tìm bậc O(n^3) cổng, dẫn phân bố xác suất đỉnh P(c), chứng minh cận P(c_d) >= 4/(pi^2 * r), khôi phục bậc bằng liên phân số (Định lý Legendre) và góc nhìn ước lượng pha. Mở rộng sang thuật toán Shor cho logarit rời rạc, đường cong elliptic (ECDH/ECDSA), khuôn chung Bài toán nhóm con ẩn (HSP) và đối chiếu với thuật toán Grover. - Hậu lượng tử, mật mã ngưỡng, bài tập và mô phỏng Python (Chương 8–9 & Phụ lục A–B): Thảo luận sửa lỗi lượng tử mã bề mặt và các ước tính tài nguyên mới nhất (tới năm 2026); rủi ro «thu trước, giải sau» qua bất đẳng thức Mosca; bài toán Học với sai số (LWE) cùng lộ trình NIST (ML-KEM, ML-DSA, SLH-DSA, NIST IR 8547); đánh giá mật mã ngưỡng (Shamir, ElGamal ngưỡng) dưới góc nhìn lượng tử; kèm 12 bài tập có lời giải, mã Python shor_demo.py mô phỏng QFT/liên phân số và bảng thuật ngữ Việt–Anh. Đối tượng đọc: Sinh viên đại học, học viên sau đại học và giảng viên các ngành Toán học, Khoa học máy tính, Vật lý và An toàn thông tin (chỉ cần kiến thức đại số tuyến tính trên C, xác suất rời rạc và số học đồng dư, không đòi hỏi học trước cơ học lượng tử); cùng các kỹ sư bảo mật quan tâm tới QKD, thuật toán Shor và chuyển đổi mật mã hậu lượng tử. Từ khóa: mật mã lượng tử, thuật toán Shor, phân phối khóa lượng tử, BB84, biến đổi Fourier lượng tử, phân tích số nguyên, logarit rời rạc, mật mã hậu lượng tử, mật mã ngưỡng, bất đẳng thức Mosca, bài giảng chuyên đề, S.S DUYMT, Dr.rer.nat Mai The Duy ---------------------------------------- ENGLISH VERSION Title: Quantum Cryptography and Shor's Algorithms (Mật mã lượng tử và các thuật toán của Shor) — From BB84 Key Distribution to Integer Factorization, Discrete Logarithms, and Post-Quantum Cryptography (Lecture Notes · Cryptography and Quantum Computing) Author: Dr.rer.nat Mai Thế Duy (S.S DUYMT), December 2026. Content: These 29-page Vietnamese lecture notes—including a 3x90-minute teaching schedule, Sections 1–9, 12 graded exercises with solutions, Python simulation code (Appendix A), a Vietnamese–English glossary (Appendix B), and 40 references—cover both opposing impacts of quantum mechanics on cryptography, complete with formal proofs and worked numerical examples: - Cryptographic Foundations & Minimal Quantum Language (Sections 1–2): Progresses from Shannon's perfect secrecy theorem (one-time pad) to classical public-key systems (Diffie–Hellman, RSA) and the asymmetric quantum threat (Shor vs. Grover); distinguishes quantum cryptography from post-quantum cryptography; introduces qubits on C^2, unitary gates, and Bell entanglement; and proves the No-Cloning Theorem and the Information–Disturbance Principle. - BB84 QKD and Hardware Realities (Sections 3–4): Details the 6-step BB84 protocol, intercept–resend error rates (25%), trace-distance epsilon-security, and an entanglement-based proof of the asymptotic key rate r(e) = 1 - 2h(e) (11% threshold) via entropic uncertainty with quantum memory, plus privacy amplification and the…",
+  "keywords": [
+    "mật mã lượng tử, thuật toán Shor, phân phối khóa lượng tử, BB84, biến đổi Fourier lượng tử, phân tích số nguyên, logarit rời rạc, mật mã hậu lượng tử, mật mã ngưỡng, bất đẳng thức Mosca, bài giảng chuyên đề, S.S DUYMT, Dr.rer.nat Mai The Duy"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25718627"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25718627",
+    "https://zenodo.org/records/25718627"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/25718627/mat-ma-luong-tu-va-shor.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-28">28 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="mat-ma-luong-tu-va-shor.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.25718627">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">PHẦN TIẾNG VIỆT</p>
+<p class="abstract">Tên tác phẩm:</p>
+<p class="abstract">Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử)</p>
+<p class="abstract">Tác giả:</p>
+<p class="abstract">Dr.rer.nat Mai Thế Duy (S.S DUYMT), tháng 12 năm 2026.</p>
+<p class="abstract">Nội dung:</p>
+<p class="abstract">Bài giảng chuyên đề (29 trang, gồm Lời dẫn, gợi ý giảng dạy 3 buổi 90 phút, 9 chương đánh số 1–9, 12 bài tập kèm đáp số, Phụ lục A mã Python mô phỏng, Phụ lục B bảng thuật ngữ Việt–Anh và 40 tài liệu tham khảo) trình bày đầy đủ cả hai chiều tác động của cơ học lượng tử lên mật mã học — phá vỡ mật mã khóa công khai cổ điển và thiết lập phân phối khóa dựa trên định luật vật lý — kèm chứng minh chặt chẽ và ví dụ số chi tiết:</p>
+<p class="abstract">- Nền tảng mật mã và ngôn ngữ lượng tử tối thiểu (Chương 1–2): Đi từ Định lý Shannon về bí mật hoàn hảo (one-time pad) sang giải pháp cổ điển (Diffie–Hellman, RSA) và tác động bất đối xứng của máy tính lượng tử (Shor, Grover); phân biệt mật mã lượng tử với mật mã hậu lượng tử; dựng ngôn ngữ qubit trên C^2, cổng unita, trạng thái Bell và chứng minh hai định lý nền tảng: Không nhân bản (Wootters–Zurek) và Có thông tin thì có xáo trộn.</p>
+<p class="abstract">- Giao thức BB84 và giới hạn từ lý thuyết đến thiết bị (Chương 3–4): Trình bày 6 bước giao thức BB84, phân tích tấn công chặn–gửi lại (lỗi 25%), định nghĩa khóa epsilon-an toàn theo khoảng cách vết, chứng minh tốc độ khóa tiệm cận r(e) = 1 - 2h(e) (ngưỡng 11%) qua lập luận vướng víu và bất định entropy có bộ nhớ lượng tử, hậu xử lý sửa lỗi/khuếch đại tính riêng tư và bất đẳng thức CHSH. Phân tích các giới hạn thực tế: xung laser đa photon và phương pháp trạng thái mồi (decoy state), giới hạn suy hao khoảng cách Pirandola (và hướng mở rộng qua vệ tinh, twin-field QKD), tấn công máy dò photon, điều kiện xác thực kênh cổ điển và định lý bất khả thi Mayers–Lo–Chau về cam kết bit lượng tử.</p>
+<p class="abstract">- Các thuật toán của Shor và cấu trúc nhóm con ẩn (Chương 5–7): Quy bài toán phân tích số nguyên về tìm bậc môđun N kèm chứng minh xác suất chọn a tốt &gt;= 1/2; dựng mạch Biến đổi Fourier lượng tử (QFT) và mạch tìm bậc O(n^3) cổng, dẫn phân bố xác suất đỉnh P(c), chứng minh cận P(c_d) &gt;= 4/(pi^2 * r), khôi phục bậc bằng liên phân số (Định lý Legendre) và góc nhìn ước lượng pha. Mở rộng sang thuật toán Shor cho logarit rời rạc, đường cong elliptic (ECDH/ECDSA), khuôn chung Bài toán nhóm con ẩn (HSP) và đối chiếu với thuật toán Grover.</p>
+<p class="abstract">- Hậu lượng tử, mật mã ngưỡng, bài tập và mô phỏng Python (Chương 8–9 &amp; Phụ lục A–B): Thảo luận sửa lỗi lượng tử mã bề mặt và các ước tính tài nguyên mới nhất (tới năm 2026); rủi ro «thu trước, giải sau» qua bất đẳng thức Mosca; bài toán Học với sai số (LWE) cùng lộ trình NIST (ML-KEM, ML-DSA, SLH-DSA, NIST IR 8547); đánh giá mật mã ngưỡng (Shamir, ElGamal ngưỡng) dưới góc nhìn lượng tử; kèm 12 bài tập có lời giải, mã Python shor_demo.py mô phỏng QFT/liên phân số và bảng thuật ngữ Việt–Anh.</p>
+<p class="abstract">Đối tượng đọc:</p>
+<p class="abstract">Sinh viên đại học, học viên sau đại học và giảng viên các ngành Toán học, Khoa học máy tính, Vật lý và An toàn thông tin (chỉ cần kiến thức đại số tuyến tính trên C, xác suất rời rạc và số học đồng dư, không đòi hỏi học trước cơ học lượng tử); cùng các kỹ sư bảo mật quan tâm tới QKD, thuật toán Shor và chuyển đổi mật mã hậu lượng tử.</p>
+<p class="abstract">Từ khóa:</p>
+<p class="abstract">mật mã lượng tử, thuật toán Shor, phân phối khóa lượng tử, BB84, biến đổi Fourier lượng tử, phân tích số nguyên, logarit rời rạc, mật mã hậu lượng tử, mật mã ngưỡng, bất đẳng thức Mosca, bài giảng chuyên đề, S.S DUYMT, Dr.rer.nat Mai The Duy</p>
+<p class="abstract">----------------------------------------</p>
+<p class="abstract">ENGLISH VERSION</p>
+<p class="abstract">Title:</p>
+<p class="abstract">Quantum Cryptography and Shor&#x27;s Algorithms (Mật mã lượng tử và các thuật toán của Shor) — From BB84 Key Distribution to Integer Factorization, Discrete Logarithms, and Post-Quantum Cryptography (Lecture Notes · Cryptography and Quantum Computing)</p>
+<p class="abstract">Author:</p>
+<p class="abstract">Dr.rer.nat Mai Thế Duy (S.S DUYMT), December 2026.</p>
+<p class="abstract">Content:</p>
+<p class="abstract">These 29-page Vietnamese lecture notes—including a 3x90-minute teaching schedule, Sections 1–9, 12 graded exercises with solutions, Python simulation code (Appendix A), a Vietnamese–English glossary (Appendix B), and 40 references—cover both opposing impacts of quantum mechanics on cryptography, complete with formal proofs and worked numerical examples:</p>
+<p class="abstract">- Cryptographic Foundations &amp; Minimal Quantum Language (Sections 1–2): Progresses from Shannon&#x27;s perfect secrecy theorem (one-time pad) to classical public-key systems (Diffie–Hellman, RSA) and the asymmetric quantum threat (Shor vs. Grover); distinguishes quantum cryptography from post-quantum cryptography; introduces qubits on C^2, unitary gates, and Bell entanglement; and proves the No-Cloning Theorem and the Information–Disturbance Principle.</p>
+<p class="abstract">- BB84 QKD and Hardware Realities (Sections 3–4): Details the 6-step BB84 protocol, intercept–resend error rates (25%), trace-distance epsilon-security, and an entanglement-based proof of the asymptotic key rate r(e) = 1 - 2h(e) (11% threshold) via entropic uncertainty with quantum memory, plus privacy amplification and the CHSH inequality. Examines real-world limits: multi-photon laser pulses and decoy states, Pirandola&#x27;s repeaterless rate–distance bound, detector-blinding attacks, classical channel authentication, and the Mayers–Lo–Chau no-go theorem for quantum bit commitment.</p>
+<p class="abstract">- Shor&#x27;s Algorithms and the Hidden Subgroup Problem (Sections 5–7): Reduces integer factorization to order-finding with a proof of the &gt;= 1/2 good-base probability bound; constructs the Quantum Fourier Transform (QFT) and O(n^3) modular-exponentiation order-finding circuit, derives peak probabilities (&gt;= 4/(pi^2 * r)), recovers orders via continued fractions (Legendre&#x27;s theorem), and connects to phase estimation. Extends Shor&#x27;s framework to discrete logarithms, elliptic curves (ECDH/ECDSA), the Abelian Hidden Subgroup Problem, and contrasts it with Grover&#x27;s search.</p>
+<p class="abstract">- Post-Quantum Migration, Threshold Cryptography, Exercises &amp; Code (Sections 8–9 &amp; Appendices A–B): Surveys surface-code quantum error correction and resource estimates (through 2026), Mosca&#x27;s inequality (&quot;harvest now, decrypt later&quot;), Learning With Errors (LWE) and NIST standards (ML-KEM, ML-DSA, SLH-DSA, NIST IR 8547), and threshold cryptography (Shamir, threshold ElGamal) from a quantum perspective; concludes with 12 exercises with answers, shor_demo.py simulating QFT sampling and continued fractions, and a bilingual glossary.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">Undergraduate/graduate students and lecturers in Mathematics, Computer Science, Physics, and Information Security (requiring only linear algebra over C, discrete probability, and modular arithmetic, with no prior quantum mechanics needed), as well as security engineers and researchers studying QKD, Shor&#x27;s algorithm, and post-quantum transition.</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">quantum cryptography, Shor&#x27;s algorithm, quantum key distribution, BB84, quantum Fourier transform, integer factorization, discrete logarithm, post-quantum cryptography, threshold cryptography, Mosca&#x27;s inequality, lecture notes, S.S DUYMT, Dr.rer.nat Mai The Duy</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>mật mã lượng tử, thuật toán Shor, phân phối khóa lượng tử, BB84, biến đổi Fourier lượng tử, phân tích số nguyên, logarit rời rạc, mật mã hậu lượng tử, mật mã ngưỡng, bất đẳng thức Mosca, bài giảng chuyên đề, S.S DUYMT, Dr.rer.nat Mai The Duy</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Mật mã lượng tử và các thuật toán của Shor — Từ phân phối khóa BB84 đến phân tích số nguyên, logarit rời rạc và mật mã hậu lượng tử (Bài giảng chuyên đề · Mật mã học và Tính toán lượng tử). Zenodo. <a href="https://doi.org/10.5281/zenodo.25718627">https://doi.org/10.5281/zenodo.25718627</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/25718627">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.25718627">10.5281/zenodo.25718627</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.25718626">10.5281/zenodo.25718626</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/25718627">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="mat-ma-luong-tu-va-shor.pdf">mat-ma-luong-tu-va-shor.pdf</a><br><span class="note">214,5 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

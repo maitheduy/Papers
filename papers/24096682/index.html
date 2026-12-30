@@ -1,0 +1,143 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24096682/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Nghiên cứu này giải quyết nghịch lý về sự mơ hồ trong việc nhận diện và thao tác ma trận bậc thang, một rào cản kỹ thuật thường gặp khi sinh viên và nghiên cứu sinh tiếp cận đại số tuyến tính. Mâu thuẫn cốt lõi nằm ở việc phân biệt rạch ròi giữa &#x27;pivot number&#x27; (số hạng đầu tiên khác 0) trong một ma…">
+  <meta name="citation_title" content="Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/10">
+  <meta name="citation_doi" content="10.5281/zenodo.24096682">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_keywords" content="Đại số tuyến tính; Ma trận bậc thang; Pivot number; Reduced Row Echelon Form; Giải thuật toán; Cấu trúc ma trận; Toán học tính toán; Hệ thống số; Linear Algebra; Row Echelon Form; Matrix Computation; Mathematical Structures; Computational Mathematics; Numeric Systems">
+  <meta name="DC.title" content="Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-10">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24096682">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://maitheduy.github.io/Papers/papers/24096682/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24096682/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24096682/",
+  "name": "Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn",
+  "headline": "Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-10",
+  "dateModified": "2026-11-10",
+  "inLanguage": "vi",
+  "abstract": "Tên tài liệu: Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Nghiên cứu này giải quyết nghịch lý về sự mơ hồ trong việc nhận diện và thao tác ma trận bậc thang, một rào cản kỹ thuật thường gặp khi sinh viên và nghiên cứu sinh tiếp cận đại số tuyến tính. Mâu thuẫn cốt lõi nằm ở việc phân biệt rạch ròi giữa 'pivot number' (số hạng đầu tiên khác 0) trong một ma trận thông thường và các điều kiện khắt khe cần thiết để chuyển đổi thành ma trận bậc thang rút gọn, dẫn đến các sai lầm hệ thống trong tính toán ma trận. Tác giả đề xuất sự chuyển dịch mô hình từ việc tiếp cận lý thuyết thuần túy sang quy trình thực hành có tính hệ thống: xác định pivot number và áp dụng thuật toán chuyển đổi dạng. Công trình cung cấp các khái niệm nền tảng về 'Reduced Row Echelon Form' và các biến thể, cho phép người dùng tối ưu hóa độ chính xác khi lập trình thuật toán toán học. Kết quả là một khung tham chiếu chuẩn xác, giúp chuẩn hóa cách xử lý dữ liệu ma trận trong môi trường nghiên cứu và tính toán thực tế. Đối tượng người đọc: • Nhà quản lý dữ liệu số • Giới học thuật chuyên ngành toán ứng dụng • Kỹ sư phát triển thuật toán và AI Từ khóa (Keywords): Đại số tuyến tính; Ma trận bậc thang; Pivot number; Reduced Row Echelon Form; Giải thuật toán; Cấu trúc ma trận; Toán học tính toán; Hệ thống số; Linear Algebra; Row Echelon Form; Pivot Number; Reduced Row Echelon Form; Matrix Computation; Mathematical Structures; Computational Mathematics; Numeric Systems Title: Decoding Mathematical Structures: Row Echelon and Reduced Row Echelon Forms Author: S.S DUYMT, 2026 Abstract: This study addresses the fundamental ambiguity in identifying and manipulating echelon matrices, a common technical hurdle for students and researchers in linear algebra. The core paradox lies in distinguishing clearly between the 'pivot number' (the first non-zero element) in a standard echelon matrix and the rigorous conditions required for a matrix to be in Reduced Row Echelon Form (RREF), which often leads to systematic errors in matrix computation. The work shifts the paradigm from theoretical observation to a systematic, algorithmic approach: identifying pivot numbers and executing formal reduction processes. It introduces concrete concepts regarding the transformation of matrices into RREF, offering significant implications for computational accuracy in algorithmic development. This study provides a rigorous framework, facilitating the standardization of matrix data processing in both academic research and practical engineering environments. Target Audience: • Data Governance Managers • Academic Researchers in Applied Mathematics • Algorithm and AI Engineers Keywords: Linear Algebra; Row Echelon Form; Pivot Number; Reduced Row Echelon Form; Matrix Computation; Mathematical Structures; Computational Mathematics; Numeric Systems",
+  "keywords": [
+    "Đại số tuyến tính",
+    "Ma trận bậc thang",
+    "Pivot number",
+    "Reduced Row Echelon Form",
+    "Giải thuật toán",
+    "Cấu trúc ma trận",
+    "Toán học tính toán",
+    "Hệ thống số",
+    "Linear Algebra",
+    "Row Echelon Form",
+    "Matrix Computation",
+    "Mathematical Structures",
+    "Computational Mathematics",
+    "Numeric Systems"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24096682"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24096682",
+    "https://zenodo.org/records/24096682"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Video</p>
+    <header class="article-header">
+      <h1 class="citation_title">Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-10">10 tháng 11 năm 2026</time> · Video</p>
+      <div class="actions"><a class="secondary" href="https://doi.org/10.5281/zenodo.24096682">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">Tên tài liệu: Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Nghiên cứu này giải quyết nghịch lý về sự mơ hồ trong việc nhận diện và thao tác ma trận bậc thang, một rào cản kỹ thuật thường gặp khi sinh viên và nghiên cứu sinh tiếp cận đại số tuyến tính. Mâu thuẫn cốt lõi nằm ở việc phân biệt rạch ròi giữa &#x27;pivot number&#x27; (số hạng đầu tiên khác 0) trong một ma trận thông thường và các điều kiện khắt khe cần thiết để chuyển đổi thành ma trận bậc thang rút gọn, dẫn đến các sai lầm hệ thống trong tính toán ma trận.</p>
+<p class="abstract">Tác giả đề xuất sự chuyển dịch mô hình từ việc tiếp cận lý thuyết thuần túy sang quy trình thực hành có tính hệ thống: xác định pivot number và áp dụng thuật toán chuyển đổi dạng. Công trình cung cấp các khái niệm nền tảng về &#x27;Reduced Row Echelon Form&#x27; và các biến thể, cho phép người dùng tối ưu hóa độ chính xác khi lập trình thuật toán toán học. Kết quả là một khung tham chiếu chuẩn xác, giúp chuẩn hóa cách xử lý dữ liệu ma trận trong môi trường nghiên cứu và tính toán thực tế.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Nhà quản lý dữ liệu số</p>
+<p class="abstract">• Giới học thuật chuyên ngành toán ứng dụng</p>
+<p class="abstract">• Kỹ sư phát triển thuật toán và AI</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Đại số tuyến tính; Ma trận bậc thang; Pivot number; Reduced Row Echelon Form; Giải thuật toán; Cấu trúc ma trận; Toán học tính toán; Hệ thống số; Linear Algebra; Row Echelon Form; Pivot Number; Reduced Row Echelon Form; Matrix Computation; Mathematical Structures; Computational Mathematics; Numeric Systems</p>
+<p class="abstract">Title: Decoding Mathematical Structures: Row Echelon and Reduced Row Echelon Forms</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This study addresses the fundamental ambiguity in identifying and manipulating echelon matrices, a common technical hurdle for students and researchers in linear algebra. The core paradox lies in distinguishing clearly between the &#x27;pivot number&#x27; (the first non-zero element) in a standard echelon matrix and the rigorous conditions required for a matrix to be in Reduced Row Echelon Form (RREF), which often leads to systematic errors in matrix computation. The work shifts the paradigm from theoretical observation to a systematic, algorithmic approach: identifying pivot numbers and executing formal reduction processes. It introduces concrete concepts regarding the transformation of matrices into RREF, offering significant implications for computational accuracy in algorithmic development. This study provides a rigorous framework, facilitating the standardization of matrix data processing in both academic research and practical engineering environments.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Data Governance Managers</p>
+<p class="abstract">• Academic Researchers in Applied Mathematics</p>
+<p class="abstract">• Algorithm and AI Engineers</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Linear Algebra; Row Echelon Form; Pivot Number; Reduced Row Echelon Form; Matrix Computation; Mathematical Structures; Computational Mathematics; Numeric Systems</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Đại số tuyến tính</li><li>Ma trận bậc thang</li><li>Pivot number</li><li>Reduced Row Echelon Form</li><li>Giải thuật toán</li><li>Cấu trúc ma trận</li><li>Toán học tính toán</li><li>Hệ thống số</li><li>Linear Algebra</li><li>Row Echelon Form</li><li>Matrix Computation</li><li>Mathematical Structures</li><li>Computational Mathematics</li><li>Numeric Systems</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Giải mã Cấu trúc Toán học: Ma trận bậc thang và Ma trận bậc thang rút gọn. Zenodo. <a href="https://doi.org/10.5281/zenodo.24096682">https://doi.org/10.5281/zenodo.24096682</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24096682">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24096682">10.5281/zenodo.24096682</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24096681">10.5281/zenodo.24096681</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24096682">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Video</dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/23909494/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tài liệu &quot;Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image&quot; do tác giả S.S. Duymt biên soạn là một tài liệu giảng dạy chuyên sâu, tiếp cận thuật toán Gauss–Jordan không phải như một chuỗi các phép biến đổi hàng rời rạc, mà như một quy trình giải mã cấu trúc của ánh…">
+  <meta name="citation_title" content="Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/03">
+  <meta name="citation_doi" content="10.5281/zenodo.23909494">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/23909494/Ma-tran-bac-thang-va-ma-tran-bac-thang-rut-gon-va-ung-dung-trong-Ker-va-Im-1.pdf">
+  <meta name="citation_keywords" content="Linear Algebra, Đại số tuyến tính, Gauss-Jordan Algorithm, RREF, Kernel, Image, Rank-Nullity Theorem, Structural Thinking, Toán học và Tư duy cấu trúc, S.S. Duymt.">
+  <meta name="DC.title" content="Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-03">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.23909494">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/23909494/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/23909494/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/23909494/",
+  "name": "Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image",
+  "headline": "Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-03",
+  "dateModified": "2026-11-03",
+  "inLanguage": "vi",
+  "abstract": "Tài liệu \"Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image\" do tác giả S.S. Duymt biên soạn là một tài liệu giảng dạy chuyên sâu, tiếp cận thuật toán Gauss–Jordan không phải như một chuỗi các phép biến đổi hàng rời rạc, mà như một quy trình giải mã cấu trúc của ánh xạ tuyến tính. Thay vì chỉ tập trung vào kỹ thuật tính toán, tài liệu nhấn mạnh triết lý sư phạm: \"Trước khi thực hiện phép biến đổi, phải hiểu cấu trúc mà phép biến đổi đang cố làm lộ ra\". RREF (Dạng bậc thang rút gọn) được định vị như một \"bản đồ cấu trúc\" cho phép đọc trực tiếp hạng (rank), biến tự do, Kernel và Image. 💡 Điểm nhấn cốt lõi: • Tư duy cấu trúc (Structural Thinking): Chuyển dịch từ \"tính toán máy móc\" sang \"đọc vị ma trận\". Chuỗi logic được thiết lập rõ ràng: $A \\to \\text{RREF}(A) \\to \\text{Pivot/Biến tự do} \\to \\{\\text{ker}(A), \\text{Im}(A)\\}$. • Cảnh báo sai lầm kinh điển: Tài liệu chỉ rõ lỗi sai phổ biến của sinh viên khi lấy cột của RREF làm cơ sở của Image, và khẳng định nguyên tắc vàng: Vị trí Pivot của RREF $\\neq$ Vector cột của RREF. Cơ sở của Image bắt buộc phải được lấy từ các cột Pivot của ma trận gốc. • Kết nối định lý: Minh họa trực quan Định lý Hạng - Không gian Kernel (Rank-Nullity Theorem) thông qua việc phân chia không gian đầu vào thành phần \"bị triệt tiêu\" (Kernel) và phần \"tạo ra đầu ra\" (Image). 🎯 Đối tượng hướng đến: Sinh viên khối ngành Kỹ thuật, CNTT, Toán ứng dụng; giảng viên giảng dạy Đại số tuyến tính; và những ai quan tâm đến phương pháp sư phạm nhấn mạnh bản chất cấu trúc thay vì ký hiệu thuần túy.",
+  "keywords": [
+    "Linear Algebra, Đại số tuyến tính, Gauss-Jordan Algorithm, RREF, Kernel, Image, Rank-Nullity Theorem, Structural Thinking, Toán học và Tư duy cấu trúc, S.S. Duymt."
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.23909494"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.23909494",
+    "https://zenodo.org/records/23909494"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/23909494/Ma-tran-bac-thang-va-ma-tran-bac-thang-rut-gon-va-ung-dung-trong-Ker-va-Im-1.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-03">03 tháng 11 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Ma-tran-bac-thang-va-ma-tran-bac-thang-rut-gon-va-ung-dung-trong-Ker-va-Im-1.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.23909494">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">Tài liệu &quot;Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image&quot; do tác giả S.S. Duymt biên soạn là một tài liệu giảng dạy chuyên sâu, tiếp cận thuật toán Gauss–Jordan không phải như một chuỗi các phép biến đổi hàng rời rạc, mà như một quy trình giải mã cấu trúc của ánh xạ tuyến tính.</p>
+<p class="abstract">Thay vì chỉ tập trung vào kỹ thuật tính toán, tài liệu nhấn mạnh triết lý sư phạm: &quot;Trước khi thực hiện phép biến đổi, phải hiểu cấu trúc mà phép biến đổi đang cố làm lộ ra&quot;. RREF (Dạng bậc thang rút gọn) được định vị như một &quot;bản đồ cấu trúc&quot; cho phép đọc trực tiếp hạng (rank), biến tự do, Kernel và Image.</p>
+<p class="abstract">💡 Điểm nhấn cốt lõi:</p>
+<p class="abstract">• Tư duy cấu trúc (Structural Thinking): Chuyển dịch từ &quot;tính toán máy móc&quot; sang &quot;đọc vị ma trận&quot;. Chuỗi logic được thiết lập rõ ràng: $A \to \text{RREF}(A) \to \text{Pivot/Biến tự do} \to \{\text{ker}(A), \text{Im}(A)\}$.</p>
+<p class="abstract">• Cảnh báo sai lầm kinh điển: Tài liệu chỉ rõ lỗi sai phổ biến của sinh viên khi lấy cột của RREF làm cơ sở của Image, và khẳng định nguyên tắc vàng: Vị trí Pivot của RREF $\neq$ Vector cột của RREF. Cơ sở của Image bắt buộc phải được lấy từ các cột Pivot của ma trận gốc.</p>
+<p class="abstract">• Kết nối định lý: Minh họa trực quan Định lý Hạng - Không gian Kernel (Rank-Nullity Theorem) thông qua việc phân chia không gian đầu vào thành phần &quot;bị triệt tiêu&quot; (Kernel) và phần &quot;tạo ra đầu ra&quot; (Image).</p>
+<p class="abstract">🎯 Đối tượng hướng đến:</p>
+<p class="abstract">Sinh viên khối ngành Kỹ thuật, CNTT, Toán ứng dụng; giảng viên giảng dạy Đại số tuyến tính; và những ai quan tâm đến phương pháp sư phạm nhấn mạnh bản chất cấu trúc thay vì ký hiệu thuần túy.</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Linear Algebra, Đại số tuyến tính, Gauss-Jordan Algorithm, RREF, Kernel, Image, Rank-Nullity Theorem, Structural Thinking, Toán học và Tư duy cấu trúc, S.S. Duymt.</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Từ Ma trận bất kỳ đến RREF: Thuật toán Gauss–Jordan và Cấu trúc của Kernel, Image. Zenodo. <a href="https://doi.org/10.5281/zenodo.23909494">https://doi.org/10.5281/zenodo.23909494</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/23909494">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.23909494">10.5281/zenodo.23909494</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.23909325">10.5281/zenodo.23909325</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/23909494">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Ma-tran-bac-thang-va-ma-tran-bac-thang-rut-gon-va-ung-dung-trong-Ker-va-Im-1.pdf">Ma trận bậc thang và ma trận bậc thang rút gọn và ứng dụng trong Ker và Im (1).pdf</a><br><span class="note">92,3 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

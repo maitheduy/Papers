@@ -1,0 +1,160 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử) | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24907913/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Bài viết sư phạm toán–tin lượng tử gồm 9 trang này xây dựng một cầu nối trực giác nhưng chặt chẽ từ câu đố logic kinh điển “hai người gác cửa” (một người luôn nói thật, một người luôn nói dối) đến thuật toán lượng tử đầu tiên của Deutsch và giao thức phân phối khóa lượng tử BB84. Được thiết kế theo…">
+  <meta name="citation_title" content="Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử)">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/06">
+  <meta name="citation_doi" content="10.5281/zenodo.24907913">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24907913/tu-loi-noi-doi-den-pha-luong-tu.pdf">
+  <meta name="citation_keywords" content="Thuật toán Deutsch; Mật mã lượng tử; Giao thức BB84; Phép toán XOR; Bật ngược pha; Pha tương đối; Cổng Hadamard; Câu đố hai người gác; Mô hình hộp đen; Cận dưới cổ điển; Định lý không nhân bản; Sư phạm tính toán lượng tử; Dr.rer.nat Mai Thế Duy; S.S DUYMT">
+  <meta name="DC.title" content="Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử)">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-06">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24907913">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24907913/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24907913/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24907913/",
+  "name": "Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử)",
+  "headline": "Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử) Tác giả: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026 Tóm tắt nội dung: Bài viết sư phạm toán–tin lượng tử gồm 9 trang này xây dựng một cầu nối trực giác nhưng chặt chẽ từ câu đố logic kinh điển “hai người gác cửa” (một người luôn nói thật, một người luôn nói dối) đến thuật toán lượng tử đầu tiên của Deutsch và giao thức phân phối khóa lượng tử BB84. Được thiết kế theo cấu trúc hai tầng đọc — Tầng 1 (Mạch chính) chỉ dùng phép cộng, nhân với ±1 và phân số đơn giản dành cho học sinh; Tầng 2 (Mục kỹ thuật) trình bày đầy đủ mô hình truy vấn, chứng minh toán học và cận dưới cổ điển — tài liệu cho thấy câu đố dân gian đã chứa sẵn cấu trúc đại số cốt lõi của tính toán lượng tử: phép cộng modulo 2 (XOR) và đẳng thức biến bit thành dấu biên độ (−1)^(a⊕b) = (−1)^a (−1)^b. Mạch lập luận và sư phạm của tài liệu được triển khai qua bốn chặng liên kết chặt chẽ: • Khai thác bất biến từ câu đố hai người gác và chiếc cầu XOR sang dấu (Mục 1–2): Khởi đầu từ bài toán “hiệp sĩ và kẻ nói dối” (Smullyan; phim Labyrinth), tác giả dẫn dắt người đọc giải bằng câu hỏi lồng nhau rồi đặt câu hỏi theo tinh thần Pólya: “khi đổi người được hỏi, điều gì giữ nguyên?”. Bằng cách mã hóa người nói thật (t = 0), kẻ nói dối (t = 1) và cửa an toàn s ∈ {0, 1}, câu trả lời lồng nhau được biểu diễn thành (s ⊕ t_2) ⊕ t_1 = s ⊕ (t_1 ⊕ t_2), làm lộ ra bất biến “đảo đúng một lần”. Đẳng thức (−1)^(a⊕b) = (−1)^a (−1)^b đóng vai trò chiếc cầu chuyển phép cộng bit (XOR) thành phép nhân dấu trong biên độ trạng thái lượng tử. • Xóa giả thiết đã biết: từ bài toán hộp đen đến thuật toán Deutsch (Mục 3): Khi xóa bỏ giả thiết “một thật, một dối” để đi tìm chính quan hệ f(0) ⊕ f(1) ∈ {0, 1} giữa hai người gác, bài viết làm rõ vì sao mô hình hộp đen cấm câu hỏi lồng nhau (chỉ cho phép truy vấn từng người gác độc lập) khiến thuật toán cổ điển cần 2 lần gọi. Ngược lại, thuật toán Deutsch dùng 1 lần gọi hộp đen lượng tử ở trạng thái chồng chập để gắn dấu (−1)^f(x) lên hai nhánh và cho giao thoa qua cổng Hadamard H, trích xuất trực tiếp pha tương đối (−1)^(f(0)⊕f(1)) với xác suất 1 — đồng thời chỉ rõ thuật toán không đọc đồng thời cả hai giá trị riêng lẻ mà giữ đúng bit quan hệ và đo lợi thế theo số lần gọi hộp đen. • Hình thức hóa kỹ thuật: hộp đen unita, bật ngược pha và cận dưới cổ điển (Mục 4 – Tầng 2): Trình bày đầy đủ mô hình truy vấn cổ điển và toán tử hộp đen unita U_f |x⟩|y⟩ = |x⟩|y ⊕ f(x)⟩; chứng minh Bổ đề bật ngược pha (phase kickback) dựa trên vector riêng |−⟩, Mệnh đề tính đúng đắn của mạch Deutsch cho trạng thái cuối (−1)^f(0) |c⟩|−⟩ với xác suất đo được c = f(0) ⊕ f(1) bằng 1, và Mệnh đề cận dưới cổ điển (mọi thuật toán cổ điển tất định cần ít nhất 2 lần gọi, còn thuật toán ngẫu nhiên 1 lần gọi có xác suất đúng không quá 1/2). • Mở cánh cửa sang mật mã lượng tử BB84 và hệ thống bài tập hợp nhất (Mục 5–6): Chỉ ra rằng hai trạng thái |+⟩ và |−⟩ xuất hiện ở đầu ra bài toán Deutsch chính là cơ sở X dùng để mã hóa bit trong giao thức chia sẻ khóa bí mật BB84 (Bennett & Brassard, 1984). Tài liệu minh họa giao thức 4 bước qua ví dụ 8 vòng, chứng minh tỷ lệ lỗi 1/4 khi kẻ nghe lén Eve tấn công “chặn và gửi lại” (được bảo vệ bởi định lý không nhân bản), và hợp nhất Deutsch với BB84 dưới cùng một đối tượng toán học: mã hóa một bit vào pha tương đối của |0⟩ và |1⟩ rồi giải đọc bằng cổng H. Phần cuối tổng kết chuỗi khái niệm xuyên suốt (Hình 3) cùng 5 bài tập thực hành củng cố tư duy đại số và xác suất. Đối tượng người đọc: • Học sinh THPT chuyên, sinh viên đại học các ngành Toán, Tin học, Vật lý và Kỹ thuật muốn tiếp cận tính toán lượng tử và mật mã lượng tử từ trực giác logic sơ cấp mà không bị rào cản ký hiệu phức tạp • Giáo viên, giảng viên và tác giả giáo trình tìm kiếm cách tiếp cận sư phạm kết nối câu đố logic cổ điển, phương pháp Pólya với thuật toán Deutsch và giao thức BB84 • Người tự học và bạn đọc quan tâm đến bản chất toán học của giao thoa lượng tử, hiện tượng bật ngược pha (phase kickback) và cơ chế phát hiện nghe lén trong truyền thông lượng tử Từ khóa (Keywords): Thuật toán Deutsch; Mật mã lượng tử; Giao thức BB84; Phép toán XOR; Bật ngược pha; Pha tương đối; Cổng Hadamard; Câu đố hai người gác; Mô hình hộp đen; Cận dưới cổ điển; Định lý không nhân bản; Sư phạm tính toán lượng tử; Dr.rer.nat Mai Thế Duy; S.S DUYMT BẢN TIẾNG ANH (Zenodo English Abstract): Title: From Lies to Quantum Phase: The Two-Guards Puzzle, Deutsch’s Algorithm, and a Gateway to Quantum Cryptography Author: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026 Abstract: This 9-page pedagogical paper builds a conceptually transparent yet mathematically rigorous bridge from the classic “two guards” logic puzzle (one truth-teller, one liar) to Deutsch’s pioneering quantum algorithm and the BB84 quantum key distribution protocol. Structured in two reading tiers—Tier 1 (Main Narrative), requiring only basic addition, multiplication by ±1, and simple fractions…",
+  "keywords": [
+    "Thuật toán Deutsch",
+    "Mật mã lượng tử",
+    "Giao thức BB84",
+    "Phép toán XOR",
+    "Bật ngược pha",
+    "Pha tương đối",
+    "Cổng Hadamard",
+    "Câu đố hai người gác",
+    "Mô hình hộp đen",
+    "Cận dưới cổ điển",
+    "Định lý không nhân bản",
+    "Sư phạm tính toán lượng tử",
+    "Dr.rer.nat Mai Thế Duy",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24907913"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24907913",
+    "https://zenodo.org/records/24907913"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24907913/tu-loi-noi-doi-den-pha-luong-tu.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử)</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-06">06 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="tu-loi-noi-doi-den-pha-luong-tu.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24907913">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử)</p>
+<p class="abstract">Tác giả: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Bài viết sư phạm toán–tin lượng tử gồm 9 trang này xây dựng một cầu nối trực giác nhưng chặt chẽ từ câu đố logic kinh điển “hai người gác cửa” (một người luôn nói thật, một người luôn nói dối) đến thuật toán lượng tử đầu tiên của Deutsch và giao thức phân phối khóa lượng tử BB84. Được thiết kế theo cấu trúc hai tầng đọc — Tầng 1 (Mạch chính) chỉ dùng phép cộng, nhân với ±1 và phân số đơn giản dành cho học sinh; Tầng 2 (Mục kỹ thuật) trình bày đầy đủ mô hình truy vấn, chứng minh toán học và cận dưới cổ điển — tài liệu cho thấy câu đố dân gian đã chứa sẵn cấu trúc đại số cốt lõi của tính toán lượng tử: phép cộng modulo 2 (XOR) và đẳng thức biến bit thành dấu biên độ (−1)^(a⊕b) = (−1)^a (−1)^b.</p>
+<p class="abstract">Mạch lập luận và sư phạm của tài liệu được triển khai qua bốn chặng liên kết chặt chẽ:</p>
+<p class="abstract">• Khai thác bất biến từ câu đố hai người gác và chiếc cầu XOR sang dấu (Mục 1–2): Khởi đầu từ bài toán “hiệp sĩ và kẻ nói dối” (Smullyan; phim Labyrinth), tác giả dẫn dắt người đọc giải bằng câu hỏi lồng nhau rồi đặt câu hỏi theo tinh thần Pólya: “khi đổi người được hỏi, điều gì giữ nguyên?”. Bằng cách mã hóa người nói thật (t = 0), kẻ nói dối (t = 1) và cửa an toàn s ∈ {0, 1}, câu trả lời lồng nhau được biểu diễn thành (s ⊕ t_2) ⊕ t_1 = s ⊕ (t_1 ⊕ t_2), làm lộ ra bất biến “đảo đúng một lần”. Đẳng thức (−1)^(a⊕b) = (−1)^a (−1)^b đóng vai trò chiếc cầu chuyển phép cộng bit (XOR) thành phép nhân dấu trong biên độ trạng thái lượng tử.</p>
+<p class="abstract">• Xóa giả thiết đã biết: từ bài toán hộp đen đến thuật toán Deutsch (Mục 3): Khi xóa bỏ giả thiết “một thật, một dối” để đi tìm chính quan hệ f(0) ⊕ f(1) ∈ {0, 1} giữa hai người gác, bài viết làm rõ vì sao mô hình hộp đen cấm câu hỏi lồng nhau (chỉ cho phép truy vấn từng người gác độc lập) khiến thuật toán cổ điển cần 2 lần gọi. Ngược lại, thuật toán Deutsch dùng 1 lần gọi hộp đen lượng tử ở trạng thái chồng chập để gắn dấu (−1)^f(x) lên hai nhánh và cho giao thoa qua cổng Hadamard H, trích xuất trực tiếp pha tương đối (−1)^(f(0)⊕f(1)) với xác suất 1 — đồng thời chỉ rõ thuật toán không đọc đồng thời cả hai giá trị riêng lẻ mà giữ đúng bit quan hệ và đo lợi thế theo số lần gọi hộp đen.</p>
+<p class="abstract">• Hình thức hóa kỹ thuật: hộp đen unita, bật ngược pha và cận dưới cổ điển (Mục 4 – Tầng 2): Trình bày đầy đủ mô hình truy vấn cổ điển và toán tử hộp đen unita U_f |x⟩|y⟩ = |x⟩|y ⊕ f(x)⟩; chứng minh Bổ đề bật ngược pha (phase kickback) dựa trên vector riêng |−⟩, Mệnh đề tính đúng đắn của mạch Deutsch cho trạng thái cuối (−1)^f(0) |c⟩|−⟩ với xác suất đo được c = f(0) ⊕ f(1) bằng 1, và Mệnh đề cận dưới cổ điển (mọi thuật toán cổ điển tất định cần ít nhất 2 lần gọi, còn thuật toán ngẫu nhiên 1 lần gọi có xác suất đúng không quá 1/2).</p>
+<p class="abstract">• Mở cánh cửa sang mật mã lượng tử BB84 và hệ thống bài tập hợp nhất (Mục 5–6): Chỉ ra rằng hai trạng thái |+⟩ và |−⟩ xuất hiện ở đầu ra bài toán Deutsch chính là cơ sở X dùng để mã hóa bit trong giao thức chia sẻ khóa bí mật BB84 (Bennett &amp; Brassard, 1984). Tài liệu minh họa giao thức 4 bước qua ví dụ 8 vòng, chứng minh tỷ lệ lỗi 1/4 khi kẻ nghe lén Eve tấn công “chặn và gửi lại” (được bảo vệ bởi định lý không nhân bản), và hợp nhất Deutsch với BB84 dưới cùng một đối tượng toán học: mã hóa một bit vào pha tương đối của |0⟩ và |1⟩ rồi giải đọc bằng cổng H. Phần cuối tổng kết chuỗi khái niệm xuyên suốt (Hình 3) cùng 5 bài tập thực hành củng cố tư duy đại số và xác suất.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Học sinh THPT chuyên, sinh viên đại học các ngành Toán, Tin học, Vật lý và Kỹ thuật muốn tiếp cận tính toán lượng tử và mật mã lượng tử từ trực giác logic sơ cấp mà không bị rào cản ký hiệu phức tạp</p>
+<p class="abstract">• Giáo viên, giảng viên và tác giả giáo trình tìm kiếm cách tiếp cận sư phạm kết nối câu đố logic cổ điển, phương pháp Pólya với thuật toán Deutsch và giao thức BB84</p>
+<p class="abstract">• Người tự học và bạn đọc quan tâm đến bản chất toán học của giao thoa lượng tử, hiện tượng bật ngược pha (phase kickback) và cơ chế phát hiện nghe lén trong truyền thông lượng tử</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Thuật toán Deutsch; Mật mã lượng tử; Giao thức BB84; Phép toán XOR; Bật ngược pha; Pha tương đối; Cổng Hadamard; Câu đố hai người gác; Mô hình hộp đen; Cận dưới cổ điển; Định lý không nhân bản; Sư phạm tính toán lượng tử; Dr.rer.nat Mai Thế Duy; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: From Lies to Quantum Phase: The Two-Guards Puzzle, Deutsch’s Algorithm, and a Gateway to Quantum Cryptography</p>
+<p class="abstract">Author: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 9-page pedagogical paper builds a conceptually transparent yet mathematically rigorous bridge from the classic “two guards” logic puzzle (one truth-teller, one liar) to Deutsch’s pioneering quantum algorithm and the BB84 quantum key distribution protocol. Structured in two reading tiers—Tier 1 (Main Narrative), requiring only basic addition, multiplication by ±1, and simple fractions for high school and introductory students, and Tier 2 (Technical Section), providing formal query models, proofs, and classical lower bounds—the work demonstrates that the familiar riddle already encodes the core algebraic machinery of quantum computation: modulo-2 addition (XOR) and the identity (−1)^(a⊕b) = (−1)^a (−1)^b that converts bits into amplitude signs.</p>
+<p class="abstract">The exposition unfolds across four tightly connected stages:</p>
+<p class="abstract">• Extracting the Invariant from the Two-Guards Puzzle and the Bit-to-Sign Bridge (Sections 1–2): Starting from the classic “knights and knaves” riddle (Smullyan; the film Labyrinth), the paper walks through the nested-question solution before posing a Pólya-style post-solution question: “What remains invariant when switching which guard is asked?” Encoding truth-teller (t = 0), liar (t = 1), and the safe door s ∈ {0, 1}, the nested reply evaluates to (s ⊕ t_2) ⊕ t_1 = s ⊕ (t_1 ⊕ t_2), revealing the single-inversion invariant. The identity (−1)^(a⊕b) = (−1)^a (−1)^b then serves as the conceptual bridge mapping binary XOR addition to multiplicative phase signs in quantum amplitudes.</p>
+<p class="abstract">• Dropping the Prior Assumption: From Black-Box Queries to Deutsch’s Algorithm (Section 3): Removing the “one truth-teller, one liar” promise shifts the goal to determining the relationship f(0) ⊕ f(1) ∈ {0, 1}. The paper explains why the black-box model forbids nested queries that touch both guards simultaneously, forcing classical algorithms to make two queries. By contrast, Deutsch’s algorithm invokes a quantum oracle once in uniform superposition to attach signs (−1)^f(x) to both paths and interferes them via a Hadamard gate H, extracting the relative phase (−1)^(f(0)⊕f(1)) with certainty. It also clarifies common misconceptions: the algorithm does not read both individual values simultaneously, nor is quantum advantage measured here by wall-clock hardware speed rather than query complexity.</p>
+<p class="abstract">• Technical Formalization: Unitary Oracles, Phase Kickback, and Classical Lower Bounds (Section 4 – Tier 2): Rigorously specifies classical and quantum query models via the unitary operator U_f |x⟩|y⟩ = |x⟩|y ⊕ f(x)⟩. Proves the Phase Kickback Lemma using the |−⟩ eigenstate, establishes circuit correctness showing that the final state (−1)^f(0) |c⟩|−⟩ yields c = f(0) ⊕ f(1) with probability 1, and proves the classical lower bound (at least 2 queries for any deterministic algorithm, and at most 1/2 success probability for a 1-query randomized algorithm under a uniform prior).</p>
+<p class="abstract">• Opening the Door to Quantum Cryptography (BB84) and Unified Exercises (Sections 5–6): Reveals that the output states |+⟩ and |−⟩ emerging from Deutsch’s algorithm are precisely the X-basis states used to encode bits in the BB84 quantum key distribution protocol (Bennett &amp; Brassard, 1984). Through an 8-round worked example and an analysis of intercept-resend eavesdropping (yielding a 1/4 raw-key error rate safeguarded by the no-cloning theorem), the paper unifies Deutsch’s algorithm and BB84 as instantiations of the exact same mathematical object: encoding a bit in the relative phase between |0⟩ and |1⟩ and reading it out via a Hadamard gate. Five structured exercises reinforce algebraic invariants, two-qubit oracle gates, randomized bounds, and eavesdropping error analysis.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• High school Olympiad students and undergraduate learners in Mathematics, Computer Science, Physics, and Engineering seeking an intuitive entry into quantum algorithms and quantum cryptography without heavy notational barriers</p>
+<p class="abstract">• Educators, lecturers, and curriculum designers looking for a Pólya-inspired pedagogical pathway connecting classical logic puzzles to Deutsch’s algorithm and BB84</p>
+<p class="abstract">• Independent learners and readers interested in the mathematical essence of quantum interference, phase kickback, and physical-layer eavesdropping detection</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Deutsch’s Algorithm; Quantum Cryptography; BB84 Protocol; XOR Algebra; Phase Kickback; Relative Phase; Hadamard Gate; Two-Guards Puzzle; Black-Box Query Model; Classical Lower Bound; No-Cloning Theorem; Quantum Computing Pedagogy; Dr.rer.nat Mai Thế Duy; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Thuật toán Deutsch</li><li>Mật mã lượng tử</li><li>Giao thức BB84</li><li>Phép toán XOR</li><li>Bật ngược pha</li><li>Pha tương đối</li><li>Cổng Hadamard</li><li>Câu đố hai người gác</li><li>Mô hình hộp đen</li><li>Cận dưới cổ điển</li><li>Định lý không nhân bản</li><li>Sư phạm tính toán lượng tử</li><li>Dr.rer.nat Mai Thế Duy</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Từ lời nói dối đến pha lượng tử (Câu đố hai người gác, thuật toán Deutsch và một cánh cửa sang mật mã lượng tử). Zenodo. <a href="https://doi.org/10.5281/zenodo.24907913">https://doi.org/10.5281/zenodo.24907913</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24907913">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24907913">10.5281/zenodo.24907913</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24907912">10.5281/zenodo.24907912</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24907913">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="tu-loi-noi-doi-den-pha-luong-tu.pdf">tu-loi-noi-doi-den-pha-luong-tu.pdf</a><br><span class="note">100,2 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24872281/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tên tài liệu: Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock — nhật ký xây dựng “Bản đồ công trình 3D · Kho PDF cục bộ” trong một đêm, 01:23 – 02:08, ngày 06/12/2026">
+  <meta name="citation_title" content="Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/05">
+  <meta name="citation_doi" content="10.5281/zenodo.24872281">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24872281/huong-dan-web-app-macos.pdf">
+  <meta name="citation_keywords" content="Web app macOS; Safari Add to Dock; IndexedDB; Bản đồ công trình 3D; Kho PDF cục bộ; Mạng cầu Fibonacci; PDF.js; SHA-256; GitHub Pages; Pake Tauri; Single-file HTML; Sư phạm toán học; S.S DUYMT">
+  <meta name="DC.title" content="Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-05">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24872281">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24872281/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24872281/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24872281/",
+  "name": "Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock",
+  "headline": "Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock — nhật ký xây dựng “Bản đồ công trình 3D · Kho PDF cục bộ” trong một đêm, 01:23 – 02:08, ngày 06/12/2026 Tác giả: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026 Tóm tắt nội dung: Chuyên đề thực hành gồm 12 trang (7 mục nội dung, 4 bài tập tự thực hành và 18 tài liệu tham khảo chuẩn kỹ thuật – toán học) ghi lại trọn vẹn quá trình có thật trong vòng 45 phút (01:23 – 02:08 đêm 06/12/2026) trên một chiếc MacBook: chuyển hóa một tệp HTML đóng cứng dữ liệu (437 KB chứa 191 bài và 406 mũi tên) thành ứng dụng Bản đồ công trình 3D · Kho PDF cục bộ chạy độc lập trong Dock của macOS. Với triết lý sư phạm “hiểu vì sao mình bấm nút ấy, chứ không chỉ bấm theo”, mỗi bước đều tách rõ hai phần: Thao tác và Ý nghĩa hệ thống. Nội dung tài liệu được tổ chức chặt chẽ qua bốn trụ cột kỹ thuật, toán học và thực hành: • Khái niệm nền tảng: Safari Web App (macOS Sonoma 14+) và Kho IndexedDB theo origin (Mục 1–2): Giải thích bản chất của web app trên macOS (gói ứng dụng độc lập lưu tại ~/Applications, chạy bằng WebKit tách biệt hoàn toàn lịch sử, cookie và dữ liệu với trình duyệt Safari, gần với chuẩn PWA) và đối chiếu với ứng dụng gốc. Làm rõ cơ chế cơ sở dữ liệu trình duyệt IndexedDB gắn với bộ ba origin (giao thức – tên miền – cổng), dẫn tới hệ quả bảo mật quan trọng nhất: tệp PDF không bao giờ rời khỏi máy người dùng; GitHub chỉ lưu duy nhất tệp giao diện HTML, còn mọi trao đổi dữ liệu giữa các máy hoặc trình duyệt thực hiện qua tệp sao lưu JSON. • Kiến trúc ba lớp của một tệp HTML duy nhất và Toán học quả cầu Fibonacci (Mục 3): Phân tích ba lớp cấu trúc bên trong ứng dụng: (1) Lớp lưu trữ gồm 4 kho IndexedDB (papers, files, relations, topics) kết hợp navigator.storage.persist(); (2) Lớp đọc PDF dùng PDF.js quét tối đa 8 trang đầu để gợi ý phần tóm tắt và dùng Web Cryptography API tính dấu vân tay SHA-256 chống nạp trùng tệp khác tên; (3) Lớp hiển thị 3D trên \u003ccanvas> phân bố đều $N$ bài viết lên mặt cầu bằng mạng Fibonacci (Vogel–González) với góc vàng $\\varphi = \\pi(3-\\sqrt{5}) \\approx 2,399963\\text{ rad}$ ($137,508^\\circ$), tọa độ $y_i = 1 - \\frac{2(i+1/2)}{N}$, $r_i = \\sqrt{1-y_i^2}$ và phép chiếu phối cảnh $f = 780/(780-z)$. • Quy trình 11 bước qua ba giai đoạn A–B–C (Mục 4): Hướng dẫn chi tiết từ việc tách dữ liệu khỏi mã nguồn và kiểm thử tự động trên Chrome không giao diện (Giai đoạn A, Bước 1–3, bổ sung quản lý chủ đề gắn tay và khớp tiền tố từ khóa fractal* theo ID bất biến); đưa index.html lên GitHub Pages có HTTPS để kích hoạt đầy đủ Web Crypto và lưu trữ bền vững (Giai đoạn B, Bước 4–6); đến đóng gói bằng Safari $\\to$ File $\\to$ Add to Dock thành biểu tượng M, xin cấp quyền persist, kéo thả PDF và nối mũi tên tri thức (nét liền/nét đứt kèm ghi chú), sao lưu JSON mã hóa Base64 và cập nhật giao diện không cần cài lại app (Giai đoạn C, Bước 7–11). • So sánh ba con đường đóng gói, Bài học thực chiến và Bài tập thực hành (Mục 5–7): Đối chiếu Safari Add to Dock, Chrome “Cài đặt ứng dụng” và công cụ Pake (nền Tauri, tạo tệp .app/.dmg chạy hoàn toàn không cần mạng với --use-local-file). Đúc kết 5 bài học từ nhật ký thật (kiểm thử kỹ trước khi kết luận; mỗi app một kho riêng; tách biệt giao diện mạng – tri thức cục bộ; đường link là danh tính; đặt đúng câu hỏi cốt lõi), cảnh báo 3 lỗi thường gặp của người mới và 4 bài tập thực hành kiểm chứng origin, tọa độ Fibonacci ($N=5$) và Web Application Manifest. Tài liệu được biên dịch bằng XeLaTeX, trình bày mạch lạc theo dòng thời gian thực nghiệm, kết hợp các hộp nhật ký thật, trích đoạn mã nguồn JavaScript/JSON và câu lệnh Terminal sẵn sàng tái lập. Đối tượng người đọc: • Sinh viên, học viên cao học và nhà nghiên cứu trên macOS muốn tự xây dựng công cụ quản lý tài liệu PDF cục bộ, lập bản đồ trích dẫn và tư duy nghiên cứu bảo mật riêng tư mà không cần nền tảng kỹ sư phần mềm • Giảng viên Toán học và Tin học tìm kiếm tài liệu giảng dạy kết hợp lập trình web tối giản (single-file HTML, IndexedDB, SHA-256, WebKit) với ứng dụng toán học trực quan (mạng cầu Fibonacci, chiếu phối cảnh 3D) • Người dùng MacBook quan tâm đến quy trình triển khai GitHub Pages và đóng gói ứng dụng desktop gọn nhẹ qua Safari Add to Dock hoặc Pake/Tauri Từ khóa (Keywords): Web app macOS; Safari Add to Dock; IndexedDB; Bản đồ công trình 3D; Kho PDF cục bộ; Mạng cầu Fibonacci; PDF.js; SHA-256; GitHub Pages; Pake Tauri; Single-file HTML; Sư phạm toán học; S.S DUYMT BẢN TIẾNG ANH (Zenodo English Abstract): Title: A Guide to Creating a Web App on macOS: From a Single HTML File to a Dock Icon — Overnight Log of Building “3D Research Map · Local PDF Repository” (01:23–02:08, December 6, 2026) Author: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026 Abstract: This 12-page hands-on technical and pedagogical monograph (comprising seven sections, four practical exercises, and 18 technical and mathematical references) documents an authentic 45-minute development session (01:23–02:08 on December 6, 2026) on macOS…",
+  "keywords": [
+    "Web app macOS",
+    "Safari Add to Dock",
+    "IndexedDB",
+    "Bản đồ công trình 3D",
+    "Kho PDF cục bộ",
+    "Mạng cầu Fibonacci",
+    "PDF.js",
+    "SHA-256",
+    "GitHub Pages",
+    "Pake Tauri",
+    "Single-file HTML",
+    "Sư phạm toán học",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24872281"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24872281",
+    "https://zenodo.org/records/24872281"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24872281/huong-dan-web-app-macos.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-05">05 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="huong-dan-web-app-macos.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24872281">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock — nhật ký xây dựng “Bản đồ công trình 3D · Kho PDF cục bộ” trong một đêm, 01:23 – 02:08, ngày 06/12/2026</p>
+<p class="abstract">Tác giả: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Chuyên đề thực hành gồm 12 trang (7 mục nội dung, 4 bài tập tự thực hành và 18 tài liệu tham khảo chuẩn kỹ thuật – toán học) ghi lại trọn vẹn quá trình có thật trong vòng 45 phút (01:23 – 02:08 đêm 06/12/2026) trên một chiếc MacBook: chuyển hóa một tệp HTML đóng cứng dữ liệu (437 KB chứa 191 bài và 406 mũi tên) thành ứng dụng Bản đồ công trình 3D · Kho PDF cục bộ chạy độc lập trong Dock của macOS. Với triết lý sư phạm “hiểu vì sao mình bấm nút ấy, chứ không chỉ bấm theo”, mỗi bước đều tách rõ hai phần: Thao tác và Ý nghĩa hệ thống.</p>
+<p class="abstract">Nội dung tài liệu được tổ chức chặt chẽ qua bốn trụ cột kỹ thuật, toán học và thực hành:</p>
+<p class="abstract">• Khái niệm nền tảng: Safari Web App (macOS Sonoma 14+) và Kho IndexedDB theo origin (Mục 1–2): Giải thích bản chất của web app trên macOS (gói ứng dụng độc lập lưu tại ~/Applications, chạy bằng WebKit tách biệt hoàn toàn lịch sử, cookie và dữ liệu với trình duyệt Safari, gần với chuẩn PWA) và đối chiếu với ứng dụng gốc. Làm rõ cơ chế cơ sở dữ liệu trình duyệt IndexedDB gắn với bộ ba origin (giao thức – tên miền – cổng), dẫn tới hệ quả bảo mật quan trọng nhất: tệp PDF không bao giờ rời khỏi máy người dùng; GitHub chỉ lưu duy nhất tệp giao diện HTML, còn mọi trao đổi dữ liệu giữa các máy hoặc trình duyệt thực hiện qua tệp sao lưu JSON.</p>
+<p class="abstract">• Kiến trúc ba lớp của một tệp HTML duy nhất và Toán học quả cầu Fibonacci (Mục 3): Phân tích ba lớp cấu trúc bên trong ứng dụng: (1) Lớp lưu trữ gồm 4 kho IndexedDB (papers, files, relations, topics) kết hợp navigator.storage.persist(); (2) Lớp đọc PDF dùng PDF.js quét tối đa 8 trang đầu để gợi ý phần tóm tắt và dùng Web Cryptography API tính dấu vân tay SHA-256 chống nạp trùng tệp khác tên; (3) Lớp hiển thị 3D trên &lt;canvas&gt; phân bố đều $N$ bài viết lên mặt cầu bằng mạng Fibonacci (Vogel–González) với góc vàng $\varphi = \pi(3-\sqrt{5}) \approx 2,399963\text{ rad}$ ($137,508^\circ$), tọa độ $y_i = 1 - \frac{2(i+1/2)}{N}$, $r_i = \sqrt{1-y_i^2}$ và phép chiếu phối cảnh $f = 780/(780-z)$.</p>
+<p class="abstract">• Quy trình 11 bước qua ba giai đoạn A–B–C (Mục 4): Hướng dẫn chi tiết từ việc tách dữ liệu khỏi mã nguồn và kiểm thử tự động trên Chrome không giao diện (Giai đoạn A, Bước 1–3, bổ sung quản lý chủ đề gắn tay và khớp tiền tố từ khóa fractal* theo ID bất biến); đưa index.html lên GitHub Pages có HTTPS để kích hoạt đầy đủ Web Crypto và lưu trữ bền vững (Giai đoạn B, Bước 4–6); đến đóng gói bằng Safari $\to$ File $\to$ Add to Dock thành biểu tượng M, xin cấp quyền persist, kéo thả PDF và nối mũi tên tri thức (nét liền/nét đứt kèm ghi chú), sao lưu JSON mã hóa Base64 và cập nhật giao diện không cần cài lại app (Giai đoạn C, Bước 7–11).</p>
+<p class="abstract">• So sánh ba con đường đóng gói, Bài học thực chiến và Bài tập thực hành (Mục 5–7): Đối chiếu Safari Add to Dock, Chrome “Cài đặt ứng dụng” và công cụ Pake (nền Tauri, tạo tệp .app/.dmg chạy hoàn toàn không cần mạng với --use-local-file). Đúc kết 5 bài học từ nhật ký thật (kiểm thử kỹ trước khi kết luận; mỗi app một kho riêng; tách biệt giao diện mạng – tri thức cục bộ; đường link là danh tính; đặt đúng câu hỏi cốt lõi), cảnh báo 3 lỗi thường gặp của người mới và 4 bài tập thực hành kiểm chứng origin, tọa độ Fibonacci ($N=5$) và Web Application Manifest.</p>
+<p class="abstract">Tài liệu được biên dịch bằng XeLaTeX, trình bày mạch lạc theo dòng thời gian thực nghiệm, kết hợp các hộp nhật ký thật, trích đoạn mã nguồn JavaScript/JSON và câu lệnh Terminal sẵn sàng tái lập.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Sinh viên, học viên cao học và nhà nghiên cứu trên macOS muốn tự xây dựng công cụ quản lý tài liệu PDF cục bộ, lập bản đồ trích dẫn và tư duy nghiên cứu bảo mật riêng tư mà không cần nền tảng kỹ sư phần mềm</p>
+<p class="abstract">• Giảng viên Toán học và Tin học tìm kiếm tài liệu giảng dạy kết hợp lập trình web tối giản (single-file HTML, IndexedDB, SHA-256, WebKit) với ứng dụng toán học trực quan (mạng cầu Fibonacci, chiếu phối cảnh 3D)</p>
+<p class="abstract">• Người dùng MacBook quan tâm đến quy trình triển khai GitHub Pages và đóng gói ứng dụng desktop gọn nhẹ qua Safari Add to Dock hoặc Pake/Tauri</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Web app macOS; Safari Add to Dock; IndexedDB; Bản đồ công trình 3D; Kho PDF cục bộ; Mạng cầu Fibonacci; PDF.js; SHA-256; GitHub Pages; Pake Tauri; Single-file HTML; Sư phạm toán học; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: A Guide to Creating a Web App on macOS: From a Single HTML File to a Dock Icon — Overnight Log of Building “3D Research Map · Local PDF Repository” (01:23–02:08, December 6, 2026)</p>
+<p class="abstract">Author: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 12-page hands-on technical and pedagogical monograph (comprising seven sections, four practical exercises, and 18 technical and mathematical references) documents an authentic 45-minute development session (01:23–02:08 on December 6, 2026) on macOS: transforming a static 437 KB HTML file with hardcoded arrays (191 papers and 406 citation edges) into an interactive 3D Research Map · Local PDF Repository running as a standalone Dock application. Guided by the principle “understand why each button is pressed, not merely how to press it,” every step pairs concrete Actions with their underlying System Meaning.</p>
+<p class="abstract">The guide structures its engineering and mathematical exposition across four pillars:</p>
+<p class="abstract">• Foundational Concepts: Safari Web Apps (macOS Sonoma 14+) and Origin-Bound IndexedDB (Sections 1–2): Explains how macOS Safari Web Apps operate as isolated WebKit bundles in ~/Applications with separate cookies, history, and storage (closely aligned with Progressive Web Apps), contrasting them with native apps (Swift/Xcode, Tauri, Pake). Clarifies how IndexedDB binds strictly to an application’s origin (protocol–domain–port), establishing the central architectural invariant: PDFs never leave the user’s machine; GitHub hosts only the single HTML interface, while cross-device migration relies on self-contained JSON backups.</p>
+<p class="abstract">• Single-File Three-Layer Architecture and Spherical Fibonacci Geometry (Section 3): Details the application’s three internal layers inside one HTML file: (1) Storage layer using four IndexedDB object stores (papers, files, relations, topics) safeguarded by navigator.storage.persist() (WHATWG Storage Standard); (2) PDF ingestion layer combining Mozilla’s PDF.js (scanning up to eight opening pages for abstract/summary suggestions) with Web Cryptography API SHA-256 hashing to deduplicate identical PDFs regardless of filename; and (3) 3D Canvas rendering layer distributing $N$ papers uniformly over a sphere via a Fibonacci lattice (Vogel–González) with golden angle $\varphi = \pi(3-\sqrt{5}) \approx 2.399963\text{ rad}$ ($137.508^\circ$), $y_i = 1 - \frac{2(i+1/2)}{N}$, $r_i = \sqrt{1-y_i^2}$, yaw/pitch rotation, and perspective projection $f = 780/(780-z)$.</p>
+<p class="abstract">• Eleven-Step Workflow Across Three Phases A–B–C (Section 4): Walks systematically through Phase A (Steps 1–3)—decoupling data from source code, headless Chrome automated testing, and ID-linked topic management with prefix wildcard matching (fractal*); Phase B (Steps 4–6)—deploying index.html to GitHub Pages over HTTPS (required for Web Crypto and persistent storage); and Phase C (Steps 7–11)—installing the site via Safari $\to$ File $\to$ Add to Dock (generating the M icon), requesting persistent storage, importing PDFs and annotating citation arrows, exporting Base64-embedded JSON backups, and updating the interface seamlessly without reinstalling the app as long as the origin remains unchanged.</p>
+<p class="abstract">• Comparing Three Packaging Paths, Field Lessons, and Student Exercises (Sections 5–7): Compares Safari Add to Dock, Chrome “Install App”, and Pake (Tauri-based .app/.dmg packaging capable of full offline execution via --use-local-file). Distills five lessons from the live timestamped log (test thoroughly before concluding; each app maintains its own store; network UI vs. local knowledge ownership; URL as identity; asking the right conceptual questions), highlights three common beginner pitfalls, and concludes with four structured exercises verifying origin isolation, Fibonacci lattice norms ($N=5$), and Web Application Manifest integration.</p>
+<p class="abstract">Typeset in XeLaTeX, the guide blends timestamped empirical logs, JavaScript/JSON snippets, and Terminal commands into a reproducible blueprint for academic tool-making.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• University students, graduate researchers, and faculty on macOS who want to build private, local-first PDF repositories and 3D citation knowledge maps without software engineering backgrounds</p>
+<p class="abstract">• Mathematics and Computer Science educators seeking pedagogical material uniting minimal web engineering (single-file HTML, IndexedDB, SHA-256, WebKit) with applied mathematics (spherical Fibonacci lattices and 3D perspective geometry)</p>
+<p class="abstract">• Mac users interested in GitHub Pages deployment and lightweight desktop app packaging via Safari Add to Dock or Pake/Tauri</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">macOS Web App; Safari Add to Dock; IndexedDB; 3D Research Map; Local PDF Repository; Fibonacci Sphere Lattice; PDF.js; SHA-256; GitHub Pages; Pake Tauri; Single-File HTML; Mathematics Pedagogy; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Web app macOS</li><li>Safari Add to Dock</li><li>IndexedDB</li><li>Bản đồ công trình 3D</li><li>Kho PDF cục bộ</li><li>Mạng cầu Fibonacci</li><li>PDF.js</li><li>SHA-256</li><li>GitHub Pages</li><li>Pake Tauri</li><li>Single-file HTML</li><li>Sư phạm toán học</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Hướng dẫn tạo một web app trên macOS: Từ một tệp HTML đến biểu tượng trong Dock. Zenodo. <a href="https://doi.org/10.5281/zenodo.24872281">https://doi.org/10.5281/zenodo.24872281</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24872281">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24872281">10.5281/zenodo.24872281</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24872280">10.5281/zenodo.24872280</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24872281">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="huong-dan-web-app-macos.pdf">huong-dan-web-app-macos.pdf</a><br><span class="note">135,2 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

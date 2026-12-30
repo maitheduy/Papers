@@ -1,0 +1,144 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP &amp; Code Mode) | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/25624795/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tham luận nghiên cứu (11 trang, gồm Tóm tắt điều hành, 8 mục đánh số 1–8 và 12 tài liệu tham khảo) phân tích nghịch lý khi tích hợp hàng loạt công cụ qua chuẩn MCP (Model Context Protocol): việc bắt AI đọc trước toàn bộ mô tả công cụ và gọi từng công cụ một qua các lượt trung gian tạo ra «thuế ngữ…">
+  <meta name="citation_title" content="Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP &amp; Code Mode)">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/25">
+  <meta name="citation_doi" content="10.5281/zenodo.25624795">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/25624795/Nghich-ly-hop-do-nghe-day.pdf">
+  <meta name="citation_keywords" content="MCP, Model Context Protocol, Code Mode, thuế ngữ cảnh, hộp đồ nghề ba tầng, tìm rồi chạy, tác tử AI, quyền tự hành quá mức, OWASP LLM06, Luật Trí tuệ nhân tạo Việt Nam, quản trị AI, S.S DUYMT, Dr.rer.nat Mai The Duy">
+  <meta name="DC.title" content="Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP &amp; Code Mode)">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-25">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25624795">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/25624795/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/25624795/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/25624795/",
+  "name": "Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP & Code Mode)",
+  "headline": "Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP & Code Mode)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "vi",
+  "abstract": "PHẦN TIẾNG VIỆT Tên tác phẩm: Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP & Code Mode) Tác giả: S.S. DUYMT (Dr.rer.nat Mai Thế Duy), tháng 12 năm 2026. Nội dung: Tham luận nghiên cứu (11 trang, gồm Tóm tắt điều hành, 8 mục đánh số 1–8 và 12 tài liệu tham khảo) phân tích nghịch lý khi tích hợp hàng loạt công cụ qua chuẩn MCP (Model Context Protocol): việc bắt AI đọc trước toàn bộ mô tả công cụ và gọi từng công cụ một qua các lượt trung gian tạo ra «thuế ngữ cảnh», làm giảm cả hiệu suất chi phí lẫn độ chính xác của mô hình. Bài viết đề xuất một kiến trúc sử dụng và quản trị gồm cả phần kỹ thuật lẫn phần thể chế: - Nghịch lý, giải cấu trúc và định nghĩa (Mục 1–3): Dẫn chứng cấu hình 58 công cụ tốn 55.000 token đầu phiên của Anthropic (chuyển sang tìm công cụ theo nhu cầu giúp Claude Opus 4 tăng độ chính xác từ 49% lên 74%, Opus 4.5 từ 79,5% lên 88,1%); phá bỏ ba giả định cũ bằng nguyên lý tách «tầm với» khỏi «đọc trước», giao bước trung chuyển cho mã lệnh (CodeAct, Cloudflare Code Mode), và giữ chuẩn MCP nhưng đổi hình dạng công cụ; phân biệt rạch ròi bốn khái niệm (Tầm với, Tải nền, Tìm rồi chạy, Code Mode) cùng cặp thao tác Tắt vs Ngắt kết nối. - Mô hình định lượng và giới hạn phản biện (Mục 4–5): Mô hình hóa xác suất làm đúng giữa «đọc hết» và «tìm rồi chạy» (chỉ ra ngưỡng quá nhiều và vùng hòa quanh 10–12 công cụ) cũng như tổng token đầu vào (gọi tuần tự tăng theo bình phương số lượt gọi k, còn Code Mode phụ thuộc số lần sửa mã n). Thẳng thắn chỉ ra năm điểm cần thận trọng trước các con số truyền thông của hãng (phân biệt ví dụ 98,7% với phép đo thực nghiệm 37%) và rủi ro quyền tự hành quá mức (OWASP LLM06:2025) khi AI chạy mã hàng loạt khiến con người mất tầm nhìn với dữ liệu trung gian. - Kiến trúc hộp đồ nghề ba tầng, kiểm chứng và kết luận (Mục 6–8): Đề xuất quy tắc xếp tầng tính được từ nhật ký 30 ngày theo ngưỡng theta_i = d_i / (d_i + h) gồm ba tầng (Gỡ, Khi cần, Luôn bật); quy tắc duyệt hậu quả trước mọi thao tác ghi qua «bản kê ghi» (phù hợp khuyến nghị OWASP và Điều 4 Luật Trí tuệ nhân tạo Việt Nam số 134/2025/QH15 có hiệu lực từ 01/3/2026); hướng dẫn thao tác chi tiết trong Claude và Claude Code; ma trận 8 chiều quản trị, cách giảm thiểu điểm nghẽn cấp hai và thiết kế thí điểm đối chứng 4 tuần trên 40 việc thật với ba giả thuyết bác bỏ được (H1, H2, H3). Kết luận rằng khi công cụ gần như vô hạn, thứ khan hiếm là sự chú ý của mô hình khi chọn việc và của con người khi duyệt việc. Đối tượng đọc: Người dùng AI hằng ngày, giảng viên, lãnh đạo đơn vị, cùng kỹ sư phát triển tác tử AI, sinh viên công nghệ và người phụ trách quản trị rủi ro – vận hành AI trong tổ chức. Từ khóa: MCP, Model Context Protocol, Code Mode, thuế ngữ cảnh, hộp đồ nghề ba tầng, tìm rồi chạy, tác tử AI, quyền tự hành quá mức, OWASP LLM06, Luật Trí tuệ nhân tạo Việt Nam, quản trị AI, S.S DUYMT, Dr.rer.nat Mai The Duy ---------------------------------------- ENGLISH VERSION Title: The Paradox of the Full Toolbox: The More Tools You Plug In, the Harder It Is for AI to Work (Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc — Research Paper · MCP & Code Mode) Author: S.S. DUYMT (Dr.rer.nat Mai Thế Duy), December 2026. Content: This 11-page Vietnamese research paper—comprising an Executive Summary, Sections 1–8, and 12 technical/legal/academic references—examines a central paradox in MCP (Model Context Protocol) tool integration: pre-loading all tool descriptions into the prompt and executing sequential tool-by-tool roundtrips imposes a severe \"context tax\" that degrades both token efficiency and task accuracy. The paper proposes a technical and institutional governance architecture: - Paradox, Deconstruction, and Definitions (Sections 1–3): Cites Anthropic's 58-tool benchmark (55,000 upfront tokens; switching to on-demand tool search raised accuracy from 49% to 74% on Claude Opus 4 and 79.5% to 88.1% on Opus 4.5); dismantles three outdated assumptions by separating reachability from pre-reading, delegating data routing and loops to isolated code execution (CodeAct, Cloudflare Code Mode), and keeping the MCP protocol while reshaping exposed tools; and clarifies key distinctions (Reach vs. Baseline Load, MCP vs. Code Mode, Search-then-Run vs. Code Mode, Disable vs. Disconnect). - Quantitative Model and Critical Limits (Sections 4–5): Models task success probability for preload-all vs. search-then-run (identifying a degradation peak and crossover around 10–12 tools) alongside input-token scaling (quadratic growth in sequential tool calls k vs. dependence on code-repair iterations n). Highlights five caveats against vendor-reported numbers (distinguishing the illustrative 98.7% figure from the empirical 37% benchmark reduction) and flags Excessive Agency risks (OWASP LLM06:2025) when bulk code execution obscures intermediate actions from human oversight. - Three-Tier Toolbox Architecture, Falsifiable Trial, and Conclusion (Sections 6–8): Establishes a…",
+  "keywords": [
+    "MCP, Model Context Protocol, Code Mode, thuế ngữ cảnh, hộp đồ nghề ba tầng, tìm rồi chạy, tác tử AI, quyền tự hành quá mức, OWASP LLM06, Luật Trí tuệ nhân tạo Việt Nam, quản trị AI, S.S DUYMT, Dr.rer.nat Mai The Duy"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25624795"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25624795",
+    "https://zenodo.org/records/25624795"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/25624795/Nghich-ly-hop-do-nghe-day.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP &amp; Code Mode)</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-25">25 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Nghich-ly-hop-do-nghe-day.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.25624795">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">PHẦN TIẾNG VIỆT</p>
+<p class="abstract">Tên tác phẩm:</p>
+<p class="abstract">Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP &amp; Code Mode)</p>
+<p class="abstract">Tác giả:</p>
+<p class="abstract">S.S. DUYMT (Dr.rer.nat Mai Thế Duy), tháng 12 năm 2026.</p>
+<p class="abstract">Nội dung:</p>
+<p class="abstract">Tham luận nghiên cứu (11 trang, gồm Tóm tắt điều hành, 8 mục đánh số 1–8 và 12 tài liệu tham khảo) phân tích nghịch lý khi tích hợp hàng loạt công cụ qua chuẩn MCP (Model Context Protocol): việc bắt AI đọc trước toàn bộ mô tả công cụ và gọi từng công cụ một qua các lượt trung gian tạo ra «thuế ngữ cảnh», làm giảm cả hiệu suất chi phí lẫn độ chính xác của mô hình. Bài viết đề xuất một kiến trúc sử dụng và quản trị gồm cả phần kỹ thuật lẫn phần thể chế:</p>
+<p class="abstract">- Nghịch lý, giải cấu trúc và định nghĩa (Mục 1–3): Dẫn chứng cấu hình 58 công cụ tốn 55.000 token đầu phiên của Anthropic (chuyển sang tìm công cụ theo nhu cầu giúp Claude Opus 4 tăng độ chính xác từ 49% lên 74%, Opus 4.5 từ 79,5% lên 88,1%); phá bỏ ba giả định cũ bằng nguyên lý tách «tầm với» khỏi «đọc trước», giao bước trung chuyển cho mã lệnh (CodeAct, Cloudflare Code Mode), và giữ chuẩn MCP nhưng đổi hình dạng công cụ; phân biệt rạch ròi bốn khái niệm (Tầm với, Tải nền, Tìm rồi chạy, Code Mode) cùng cặp thao tác Tắt vs Ngắt kết nối.</p>
+<p class="abstract">- Mô hình định lượng và giới hạn phản biện (Mục 4–5): Mô hình hóa xác suất làm đúng giữa «đọc hết» và «tìm rồi chạy» (chỉ ra ngưỡng quá nhiều và vùng hòa quanh 10–12 công cụ) cũng như tổng token đầu vào (gọi tuần tự tăng theo bình phương số lượt gọi k, còn Code Mode phụ thuộc số lần sửa mã n). Thẳng thắn chỉ ra năm điểm cần thận trọng trước các con số truyền thông của hãng (phân biệt ví dụ 98,7% với phép đo thực nghiệm 37%) và rủi ro quyền tự hành quá mức (OWASP LLM06:2025) khi AI chạy mã hàng loạt khiến con người mất tầm nhìn với dữ liệu trung gian.</p>
+<p class="abstract">- Kiến trúc hộp đồ nghề ba tầng, kiểm chứng và kết luận (Mục 6–8): Đề xuất quy tắc xếp tầng tính được từ nhật ký 30 ngày theo ngưỡng theta_i = d_i / (d_i + h) gồm ba tầng (Gỡ, Khi cần, Luôn bật); quy tắc duyệt hậu quả trước mọi thao tác ghi qua «bản kê ghi» (phù hợp khuyến nghị OWASP và Điều 4 Luật Trí tuệ nhân tạo Việt Nam số 134/2025/QH15 có hiệu lực từ 01/3/2026); hướng dẫn thao tác chi tiết trong Claude và Claude Code; ma trận 8 chiều quản trị, cách giảm thiểu điểm nghẽn cấp hai và thiết kế thí điểm đối chứng 4 tuần trên 40 việc thật với ba giả thuyết bác bỏ được (H1, H2, H3). Kết luận rằng khi công cụ gần như vô hạn, thứ khan hiếm là sự chú ý của mô hình khi chọn việc và của con người khi duyệt việc.</p>
+<p class="abstract">Đối tượng đọc:</p>
+<p class="abstract">Người dùng AI hằng ngày, giảng viên, lãnh đạo đơn vị, cùng kỹ sư phát triển tác tử AI, sinh viên công nghệ và người phụ trách quản trị rủi ro – vận hành AI trong tổ chức.</p>
+<p class="abstract">Từ khóa:</p>
+<p class="abstract">MCP, Model Context Protocol, Code Mode, thuế ngữ cảnh, hộp đồ nghề ba tầng, tìm rồi chạy, tác tử AI, quyền tự hành quá mức, OWASP LLM06, Luật Trí tuệ nhân tạo Việt Nam, quản trị AI, S.S DUYMT, Dr.rer.nat Mai The Duy</p>
+<p class="abstract">----------------------------------------</p>
+<p class="abstract">ENGLISH VERSION</p>
+<p class="abstract">Title:</p>
+<p class="abstract">The Paradox of the Full Toolbox: The More Tools You Plug In, the Harder It Is for AI to Work (Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc — Research Paper · MCP &amp; Code Mode)</p>
+<p class="abstract">Author:</p>
+<p class="abstract">S.S. DUYMT (Dr.rer.nat Mai Thế Duy), December 2026.</p>
+<p class="abstract">Content:</p>
+<p class="abstract">This 11-page Vietnamese research paper—comprising an Executive Summary, Sections 1–8, and 12 technical/legal/academic references—examines a central paradox in MCP (Model Context Protocol) tool integration: pre-loading all tool descriptions into the prompt and executing sequential tool-by-tool roundtrips imposes a severe &quot;context tax&quot; that degrades both token efficiency and task accuracy. The paper proposes a technical and institutional governance architecture:</p>
+<p class="abstract">- Paradox, Deconstruction, and Definitions (Sections 1–3): Cites Anthropic&#x27;s 58-tool benchmark (55,000 upfront tokens; switching to on-demand tool search raised accuracy from 49% to 74% on Claude Opus 4 and 79.5% to 88.1% on Opus 4.5); dismantles three outdated assumptions by separating reachability from pre-reading, delegating data routing and loops to isolated code execution (CodeAct, Cloudflare Code Mode), and keeping the MCP protocol while reshaping exposed tools; and clarifies key distinctions (Reach vs. Baseline Load, MCP vs. Code Mode, Search-then-Run vs. Code Mode, Disable vs. Disconnect).</p>
+<p class="abstract">- Quantitative Model and Critical Limits (Sections 4–5): Models task success probability for preload-all vs. search-then-run (identifying a degradation peak and crossover around 10–12 tools) alongside input-token scaling (quadratic growth in sequential tool calls k vs. dependence on code-repair iterations n). Highlights five caveats against vendor-reported numbers (distinguishing the illustrative 98.7% figure from the empirical 37% benchmark reduction) and flags Excessive Agency risks (OWASP LLM06:2025) when bulk code execution obscures intermediate actions from human oversight.</p>
+<p class="abstract">- Three-Tier Toolbox Architecture, Falsifiable Trial, and Conclusion (Sections 6–8): Establishes a computable 30-day log-based tiering rule theta_i = d_i / (d_i + h) assigning connectors to Remove, On-Demand, or Always-On; introduces a two-step write-approval rule via human-readable &quot;write manifests&quot; (aligning with OWASP least-privilege guidance and Article 4 of Vietnam&#x27;s AI Law No. 134/2025/QH15, effective March 1, 2026); provides concrete controls for Claude and Claude Code, an 8-dimension governance framework, second-order bottleneck mitigations, and a 4-week controlled pilot protocol over 40 real tasks testing three falsifiable hypotheses (H1–H3). Concludes that when tools approach infinity, the true scarce resource is attention—the model&#x27;s attention when selecting actions and human attention when approving consequences.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">Everyday AI users, university lecturers, institutional leaders, AI agent developers, computer science students, and AI governance/operations practitioners.</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">MCP, Model Context Protocol, Code Mode, context bloat, progressive tool discovery, AI agents, excessive agency, OWASP LLM06, Vietnam AI Law, human-in-the-loop approval, AI governance, S.S DUYMT, Dr.rer.nat Mai The Duy</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>MCP, Model Context Protocol, Code Mode, thuế ngữ cảnh, hộp đồ nghề ba tầng, tìm rồi chạy, tác tử AI, quyền tự hành quá mức, OWASP LLM06, Luật Trí tuệ nhân tạo Việt Nam, quản trị AI, S.S DUYMT, Dr.rer.nat Mai The Duy</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Nghịch lý hộp đồ nghề đầy: Càng cắm nhiều công cụ, AI càng khó làm việc (Tham luận nghiên cứu · MCP &amp; Code Mode). Zenodo. <a href="https://doi.org/10.5281/zenodo.25624795">https://doi.org/10.5281/zenodo.25624795</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/25624795">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.25624795">10.5281/zenodo.25624795</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.25624794">10.5281/zenodo.25624794</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/25624795">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Nghich-ly-hop-do-nghe-day.pdf">Nghich-ly-hop-do-nghe-day.pdf</a><br><span class="note">137,4 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài giảng: Ker và Image của ma trận | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24182666/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Bài giảng này tháo gỡ một nghịch lý sư phạm cố hữu khi người học tiếp cận đại số tuyến tính: thói quen xem việc tìm hạt nhân ($\ker A$) và ảnh ($\operatorname{Im} A$) của ma trận như hai bài toán tính toán kỹ thuật tách biệt, thuần túy biến đổi cơ học để ra đáp án. Tác giả chỉ ra rằng cách tiếp cận…">
+  <meta name="citation_title" content="Bài giảng: Ker và Image của ma trận">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/13">
+  <meta name="citation_doi" content="10.5281/zenodo.24182666">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24182666/Bai-tap-Im-va-Ker.pdf">
+  <meta name="citation_keywords" content="Kernel; Image; Hạt nhân; Ảnh của ma trận; Đại số tuyến tính; Thuật toán Gauss-Jordan; RREF; Định lý Rank-Nullity; Biến tự do; Cột Pivot; Structural Anchoring; Phép biến đổi tuyến tính; Matrix Null Space; Column Space; Linear Algebra; Gauss-Jordan Elimination; Rank-Nullity Theorem; Free Variables; Pivot Columns; Linear Transformation">
+  <meta name="DC.title" content="Bài giảng: Ker và Image của ma trận">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-13">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24182666">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24182666/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24182666/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24182666/",
+  "name": "Bài giảng: Ker và Image của ma trận",
+  "headline": "Bài giảng: Ker và Image của ma trận",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-13",
+  "dateModified": "2026-11-13",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Bài giảng: Ker và Image của ma trận Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Bài giảng này tháo gỡ một nghịch lý sư phạm cố hữu khi người học tiếp cận đại số tuyến tính: thói quen xem việc tìm hạt nhân ($\\ker A$) và ảnh ($\\operatorname{Im} A$) của ma trận như hai bài toán tính toán kỹ thuật tách biệt, thuần túy biến đổi cơ học để ra đáp án. Tác giả chỉ ra rằng cách tiếp cận số học này đã che giấu bản chất cốt lõi: ma trận không đơn thuần là một bảng số, mà là một phép biến đổi tuyến tính kết nối không gian nguồn và không gian đích ($A: \\mathbb{R}^n \\to \\mathbb{R}^m$). Dưới lăng kính của phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và nguyên lý Kiến trúc đi trước (Architecture First), bài giảng tái cấu trúc toàn bộ dòng chảy tri thức của bài toán: • Bản chất của Phép Biến đổi: Khẳng định $\\ker A$ và $\\operatorname{Im} A$ là hai mặt thống nhất của cùng một cấu trúc ánh xạ: $\\ker A$ đo lường những gì bị triệt tiêu/biến mất, $\\operatorname{Im} A$ đo lường những gì có thể được sinh ra ở đầu ra, và $\\operatorname{rank}(A)$ đo lường số lượng hướng độc lập thực sự sống sót sau biến đổi. • Giải mã Thuật toán Gauss–Jordan và RREF: Phép khử không sinh ra kernel hay image; nó chỉ là thao tác thay đổi biểu diễn để làm cấu trúc ẩn hiện hình. Cấu trúc cột pivot của ma trận bậc thang rút gọn phơi bày sự phân rã nhị phân hoàn hảo: các cột pivot quyết định vị trí cơ sở của $\\operatorname{Im} A$, trong khi các cột không pivot sinh ra các biến tự do tham số hóa $\\ker A$. • Hóa giải Lỗi sai Kinh điển: Phân tích lý do toán học vì sao hệ vectơ cơ sở của $\\operatorname{Im} A$ bắt buộc phải được trích xuất từ ma trận gốc ban đầu thay vì lấy trực tiếp từ các cột của RREF (do phép biến đổi sơ cấp theo hàng bảo toàn không gian nghiệm và quan hệ tuyến tính, nhưng không bảo toàn chính các vectơ cột trong không gian đích). • Nguyên lý Bảo toàn Thông tin Tuyến tính: Kết nối trực quan kết quả tính toán với định lý Rank–Nullity ($\\dim(\\mathbb{R}^n) = \\operatorname{rank}(A) + \\operatorname{nullity}(A)$) thông qua mô hình bảo toàn: Không gian đầu vào = Phần thông tin bị triệt tiêu + Phần thông tin còn lại trong Image. Đối tượng người đọc: • Giảng viên, giáo viên toán và chuyên gia sư phạm đại số tuyến tính • Sinh viên đại học các ngành Toán học, Trí tuệ nhân tạo, Khoa học dữ liệu và Kỹ thuật • Người học và kỹ sư công nghệ muốn củng cố tư duy toán học cấu trúc và trực giác không gian Từ khóa (Keywords): Kernel; Image; Hạt nhân; Ảnh của ma trận; Đại số tuyến tính; Thuật toán Gauss-Jordan; RREF; Định lý Rank-Nullity; Biến tự do; Cột Pivot; Structural Anchoring; Phép biến đổi tuyến tính; Kernel; Image; Matrix Null Space; Column Space; Linear Algebra; Gauss-Jordan Elimination; RREF; Rank-Nullity Theorem; Free Variables; Pivot Columns; Structural Anchoring; Linear Transformation BẢN TIẾNG ANH (Zenodo English Abstract): Title: Lecture: Kernel and Image of a Matrix Author: S.S DUYMT, 2026 Abstract: This lecture resolves an entrenched pedagogical paradox in linear algebra education: the prevailing tendency of students to treat the determination of the kernel ($\\ker A$) and image ($\\operatorname{Im} A$) of a matrix as two isolated, mechanical row-reduction routines executed solely to generate numerical outputs. The author demonstrates that this procedural perspective obscures the foundational mathematical essence: a matrix is fundamentally a linear transformation mapping between coordinate vector spaces ($A: \\mathbb{R}^n \\to \\mathbb{R}^m$). Anchored in the Structural Anchoring pedagogical methodology and the Architecture First philosophical framework, the lecture systematically demystifies the structural mechanics of linear mappings: • The Dual Facets of Transformation: Unifies $\\ker A$ and $\\operatorname{Im} A$ as two intrinsic perspectives of a single mapping: the kernel encapsulates what is annihilated/lost, the image defines what can be generated, and the matrix rank quantifies the dimensionality of independent directions that survive the transformation. • Deconstructing Gauss–Jordan and RREF: Reframes row reduction not as an end in itself, but as a coordinate transformation that makes latent structures visible (change of representation \\neq change of structure). The pivot architecture of the Reduced Row Echelon Form (RREF) exposes an exact operational duality: pivot columns dictate image basis locations, whereas non-pivot columns yield the free variables parameterizing the kernel. • Resolving a Common Epistemological Error: Provides the rigorous theoretical rationale for extracting the basis vectors of $\\operatorname{Im} A$ strictly from the original matrix rather than from the RREF columns, emphasizing that elementary row operations preserve row spaces and solution manifolds, but distort column vectors within the codomain. • Linear Information Conservation: Connects empirical calculation directly to the Rank–Nullity Theorem ($\\dim(\\mathbb{R}^n) = \\operatorname{rank}(A) +…",
+  "keywords": [
+    "Kernel",
+    "Image",
+    "Hạt nhân",
+    "Ảnh của ma trận",
+    "Đại số tuyến tính",
+    "Thuật toán Gauss-Jordan",
+    "RREF",
+    "Định lý Rank-Nullity",
+    "Biến tự do",
+    "Cột Pivot",
+    "Structural Anchoring",
+    "Phép biến đổi tuyến tính",
+    "Matrix Null Space",
+    "Column Space",
+    "Linear Algebra",
+    "Gauss-Jordan Elimination",
+    "Rank-Nullity Theorem",
+    "Free Variables",
+    "Pivot Columns",
+    "Linear Transformation"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24182666"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24182666",
+    "https://zenodo.org/records/24182666"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24182666/Bai-tap-Im-va-Ker.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Bài giảng: Ker và Image của ma trận</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-13">13 tháng 11 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Bai-tap-Im-va-Ker.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24182666">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Bài giảng: Ker và Image của ma trận</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Bài giảng này tháo gỡ một nghịch lý sư phạm cố hữu khi người học tiếp cận đại số tuyến tính: thói quen xem việc tìm hạt nhân ($\ker A$) và ảnh ($\operatorname{Im} A$) của ma trận như hai bài toán tính toán kỹ thuật tách biệt, thuần túy biến đổi cơ học để ra đáp án. Tác giả chỉ ra rằng cách tiếp cận số học này đã che giấu bản chất cốt lõi: ma trận không đơn thuần là một bảng số, mà là một phép biến đổi tuyến tính kết nối không gian nguồn và không gian đích ($A: \mathbb{R}^n \to \mathbb{R}^m$).</p>
+<p class="abstract">Dưới lăng kính của phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và nguyên lý Kiến trúc đi trước (Architecture First), bài giảng tái cấu trúc toàn bộ dòng chảy tri thức của bài toán:</p>
+<p class="abstract">• Bản chất của Phép Biến đổi: Khẳng định $\ker A$ và $\operatorname{Im} A$ là hai mặt thống nhất của cùng một cấu trúc ánh xạ: $\ker A$ đo lường những gì bị triệt tiêu/biến mất, $\operatorname{Im} A$ đo lường những gì có thể được sinh ra ở đầu ra, và $\operatorname{rank}(A)$ đo lường số lượng hướng độc lập thực sự sống sót sau biến đổi.</p>
+<p class="abstract">• Giải mã Thuật toán Gauss–Jordan và RREF: Phép khử không sinh ra kernel hay image; nó chỉ là thao tác thay đổi biểu diễn để làm cấu trúc ẩn hiện hình. Cấu trúc cột pivot của ma trận bậc thang rút gọn phơi bày sự phân rã nhị phân hoàn hảo: các cột pivot quyết định vị trí cơ sở của $\operatorname{Im} A$, trong khi các cột không pivot sinh ra các biến tự do tham số hóa $\ker A$.</p>
+<p class="abstract">• Hóa giải Lỗi sai Kinh điển: Phân tích lý do toán học vì sao hệ vectơ cơ sở của $\operatorname{Im} A$ bắt buộc phải được trích xuất từ ma trận gốc ban đầu thay vì lấy trực tiếp từ các cột của RREF (do phép biến đổi sơ cấp theo hàng bảo toàn không gian nghiệm và quan hệ tuyến tính, nhưng không bảo toàn chính các vectơ cột trong không gian đích).</p>
+<p class="abstract">• Nguyên lý Bảo toàn Thông tin Tuyến tính: Kết nối trực quan kết quả tính toán với định lý Rank–Nullity ($\dim(\mathbb{R}^n) = \operatorname{rank}(A) + \operatorname{nullity}(A)$) thông qua mô hình bảo toàn: Không gian đầu vào = Phần thông tin bị triệt tiêu + Phần thông tin còn lại trong Image.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Giảng viên, giáo viên toán và chuyên gia sư phạm đại số tuyến tính</p>
+<p class="abstract">• Sinh viên đại học các ngành Toán học, Trí tuệ nhân tạo, Khoa học dữ liệu và Kỹ thuật</p>
+<p class="abstract">• Người học và kỹ sư công nghệ muốn củng cố tư duy toán học cấu trúc và trực giác không gian</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Kernel; Image; Hạt nhân; Ảnh của ma trận; Đại số tuyến tính; Thuật toán Gauss-Jordan; RREF; Định lý Rank-Nullity; Biến tự do; Cột Pivot; Structural Anchoring; Phép biến đổi tuyến tính; Kernel; Image; Matrix Null Space; Column Space; Linear Algebra; Gauss-Jordan Elimination; RREF; Rank-Nullity Theorem; Free Variables; Pivot Columns; Structural Anchoring; Linear Transformation</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Lecture: Kernel and Image of a Matrix</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This lecture resolves an entrenched pedagogical paradox in linear algebra education: the prevailing tendency of students to treat the determination of the kernel ($\ker A$) and image ($\operatorname{Im} A$) of a matrix as two isolated, mechanical row-reduction routines executed solely to generate numerical outputs. The author demonstrates that this procedural perspective obscures the foundational mathematical essence: a matrix is fundamentally a linear transformation mapping between coordinate vector spaces ($A: \mathbb{R}^n \to \mathbb{R}^m$).</p>
+<p class="abstract">Anchored in the Structural Anchoring pedagogical methodology and the Architecture First philosophical framework, the lecture systematically demystifies the structural mechanics of linear mappings:</p>
+<p class="abstract">• The Dual Facets of Transformation: Unifies $\ker A$ and $\operatorname{Im} A$ as two intrinsic perspectives of a single mapping: the kernel encapsulates what is annihilated/lost, the image defines what can be generated, and the matrix rank quantifies the dimensionality of independent directions that survive the transformation.</p>
+<p class="abstract">• Deconstructing Gauss–Jordan and RREF: Reframes row reduction not as an end in itself, but as a coordinate transformation that makes latent structures visible (change of representation \neq change of structure). The pivot architecture of the Reduced Row Echelon Form (RREF) exposes an exact operational duality: pivot columns dictate image basis locations, whereas non-pivot columns yield the free variables parameterizing the kernel.</p>
+<p class="abstract">• Resolving a Common Epistemological Error: Provides the rigorous theoretical rationale for extracting the basis vectors of $\operatorname{Im} A$ strictly from the original matrix rather than from the RREF columns, emphasizing that elementary row operations preserve row spaces and solution manifolds, but distort column vectors within the codomain.</p>
+<p class="abstract">• Linear Information Conservation: Connects empirical calculation directly to the Rank–Nullity Theorem ($\dim(\mathbb{R}^n) = \operatorname{rank}(A) + \operatorname{nullity}(A)$), framing dimensionality as an information-conservation law: Input Space = Collapsed Information (Kernel) + Preserved Information (Image).</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• University lecturers, academic researchers, and educators in Linear Algebra and Mathematics</p>
+<p class="abstract">• Undergraduate and graduate students in Computer Science, Artificial Intelligence, Data Science, and Engineering</p>
+<p class="abstract">• Systems engineers and autonomous learners seeking structural, geometric intuition behind linear algebraic algorithms</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Kernel; Image; Matrix Null Space; Column Space; Linear Algebra; Gauss-Jordan Elimination; RREF; Rank-Nullity Theorem; Free Variables; Pivot Columns; Structural Anchoring; Linear Transformation</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Kernel</li><li>Image</li><li>Hạt nhân</li><li>Ảnh của ma trận</li><li>Đại số tuyến tính</li><li>Thuật toán Gauss-Jordan</li><li>RREF</li><li>Định lý Rank-Nullity</li><li>Biến tự do</li><li>Cột Pivot</li><li>Structural Anchoring</li><li>Phép biến đổi tuyến tính</li><li>Matrix Null Space</li><li>Column Space</li><li>Linear Algebra</li><li>Gauss-Jordan Elimination</li><li>Rank-Nullity Theorem</li><li>Free Variables</li><li>Pivot Columns</li><li>Linear Transformation</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Bài giảng: Ker và Image của ma trận. Zenodo. <a href="https://doi.org/10.5281/zenodo.24182666">https://doi.org/10.5281/zenodo.24182666</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24182666">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24182666">10.5281/zenodo.24182666</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24182665">10.5281/zenodo.24182665</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24182666">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Bai-tap-Im-va-Ker.pdf">Bài tập Im và Ker.pdf</a><br><span class="note">108,3 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24461116/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Công trình chuyên khảo và tiểu luận học thuật toàn diện gồm 50 trang này giải quyết triệt để bài toán tính lũy thừa bậc cao của ma trận ($A^n$ với $n \ge 0$, đặc biệt với các số mũ khổng lồ như $n = 2026$) trong chương trình đại số tuyến tính đại học và các kỳ thi Olympic toán học. Tác giả phê phán…">
+  <meta name="citation_title" content="Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/23">
+  <meta name="citation_doi" content="10.5281/zenodo.24461116">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24461116/Luy-thua-ma-tran-va-de-thi-Olympic.pdf">
+  <meta name="citation_keywords" content="Lũy thừa ma trận; Đại số tuyến tính; Toán tử chiếu; Chéo hóa; Định lý Cayley-Hamilton; Đa thức tối tiểu; Dạng chuẩn Jordan; Toán tử lũy linh; Nội suy Hermite; Dãy truy hồi; Ma trận Olympic; Structural Anchoring; Architecture First">
+  <meta name="DC.title" content="Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-23">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24461116">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://maitheduy.github.io/Papers/papers/24461116/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24461116/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24461116/",
+  "name": "Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic",
+  "headline": "Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-23",
+  "dateModified": "2026-11-23",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Công trình chuyên khảo và tiểu luận học thuật toàn diện gồm 50 trang này giải quyết triệt để bài toán tính lũy thừa bậc cao của ma trận ($A^n$ với $n \\ge 0$, đặc biệt với các số mũ khổng lồ như $n = 2026$) trong chương trình đại số tuyến tính đại học và các kỳ thi Olympic toán học. Tác giả phê phán lối học vẹt công thức và thói quen nhân ma trận cơ học rồi đoán mò quy luật, đồng thời đặt ra câu hỏi bản chất: “Điều gì trong cấu trúc nội tại của ma trận cho phép dự đoán đúng quy luật, tái tạo công thức và xác định chính xác điều kiện khả dụng của từng phương pháp?”. Dưới góc nhìn của phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), tài liệu kết nối và hợp nhất các công cụ đại số tưởng chừng rời rạc thành một bức tranh toàn cảnh: • Bản chất của Phân rã Không gian và Toán tử Chiếu: Khởi phát từ nhận xét trực giác trên ma trận đối xứng cấp hai $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$, phép biến đổi được giải cấu trúc thành hai hướng độc lập: hướng tổng ($e_+ = (1, 1)^\\top$ được nhân với $3$) và hướng hiệu ($e_- = (1, -1)^\\top$ được giữ nguyên). Từ đó, tác giả xây dựng hệ toán tử chiếu phổ ($P^2 = P, Q^2 = Q, PQ = QP = 0, P + Q = I$) để thu được công thức lũy thừa trực tiếp trong một dòng: $A^n = 3^n P + Q$. • Ba Con Đường Hợp Nhất tại Đa Thức Tối Tiểu ($m_A$): Chứng minh sự tương đương sâu sắc giữa ba trường phái tiếp cận: (1) Chiếu phổ phân rã không gian; (2) Chéo hóa ma trận qua cơ sở vectơ riêng ($A = SDS^{-1} \\implies A^n = SD^n S^{-1}$); và (3) Rút gọn phần dư đa thức qua Định lý Cayley–Hamilton ($x^n = q(x)m_A(x) + r(x) \\implies A^n = r(A)$). • Giải Mã Nghiệm Lặp, Dạng Chuẩn Jordan và Nội Suy Hermite: Phân tích bản chất của các ma trận khiếm khuyết không thể chéo hóa thông qua khai triển nhị thức trên phần lũy linh: $(aI + N)^n = \\sum_{j=0}^{r-1} \\binom{n}{j} a^{n-j} N^j$. Tác giả chứng minh rằng sự xuất hiện của các hệ số nhị thức $\\binom{n}{j}$ và nhân tử $n a^{n-1}$ chính là dấu vết giải tích của đạo hàm cấp cao trong phép nội suy Hermite tại các nghiệm bội của đa thức tối tiểu. • Hệ Thống 7 Chuyên Đề Olympic và Bảng Lựa Chọn Phương Pháp: Cung cấp lời giải chi tiết cho 7 dạng toán Olympic kinh điển (ma trận toàn số một $J_m$, nhiễu hạng một $\\lambda I + uv^\\top$, ma trận tam giác có khối Jordan, ma trận đối hợp $A^2 = I$, chu kỳ bậc lũy thừa từ vết và định thức, cấp số nhân ma trận cyclotomic $A^2 + A + I = 0$). Toàn bộ kết quả đều được đối chiếu bằng thuật toán nhân bình phương liên tiếp (binary exponentiation) độ chính xác tuyệt đối trên Python. Tài liệu là một cẩm nang mẫu mực cho sinh viên và giảng viên, đúc kết phương châm: Công thức là kết quả, cấu trúc mới là nguyên nhân. Không học cách tính trước; hãy học cách nhìn thấy cấu trúc bất biến mà phép tính đang che giấu. Đối tượng người đọc: • Giảng viên, giáo viên bồi dưỡng học sinh giỏi và nhà nghiên cứu phương pháp giảng dạy Đại số tuyến tính • Đội tuyển sinh viên thi Olympic Toán học sinh viên toàn quốc, học sinh THPT chuyên toán • Sinh viên đại học các ngành Toán học, Trí tuệ nhân tạo, Khoa học dữ liệu, Khoa học máy tính và Vật lý lý thuyết Từ khóa (Keywords): Lũy thừa ma trận; Đại số tuyến tính; Toán tử chiếu; Chéo hóa; Định lý Cayley-Hamilton; Đa thức tối tiểu; Dạng chuẩn Jordan; Toán tử lũy linh; Nội suy Hermite; Dãy truy hồi; Ma trận Olympic; Structural Anchoring; Architecture First BẢN TIẾNG ANH (Zenodo English Abstract): Title: Linear Algebra Essay: Decoding Matrix Exponentiation — From Projection Operators and Diagonalization to Olympic Techniques Author: S.S DUYMT, 2026 Abstract: This comprehensive 50-page mathematical treatise systematically resolves the computation of high-order matrix powers ($A^n$ for $n \\ge 0$, particularly for large exponents such as $n = 2026$) across tertiary linear algebra curricula and competitive collegiate mathematics olympiads. The author critiques the pedagogical habit of rote formulaic memorization and empirical guessing from small powers, posing the core architectural question: “What intrinsic structural invariant within a matrix allows us to rigorously predict power laws, reconstruct explicit formulas, and determine the precise boundary conditions of each technique?”. Anchored in the Structural Anchoring pedagogical methodology and the Architecture First philosophical framework, the monograph synthesizes seemingly fragmented algebraic techniques into an integrated continuum: • Geometric Invariance and Spectral Projectors: Beginning with a concrete symmetric prototype $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$, the transformation is decomposed into decoupled coordinate axes: the sum direction $e_+ = (1, 1)^\\top$ (dilated by $3$) and the difference direction $e_- = (1, -1)^\\top$ (conserved invariant). From this, an idempotent spectral…",
+  "keywords": [
+    "Lũy thừa ma trận",
+    "Đại số tuyến tính",
+    "Toán tử chiếu",
+    "Chéo hóa",
+    "Định lý Cayley-Hamilton",
+    "Đa thức tối tiểu",
+    "Dạng chuẩn Jordan",
+    "Toán tử lũy linh",
+    "Nội suy Hermite",
+    "Dãy truy hồi",
+    "Ma trận Olympic",
+    "Structural Anchoring",
+    "Architecture First"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24461116"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24461116",
+    "https://zenodo.org/records/24461116"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24461116/Luy-thua-ma-tran-va-de-thi-Olympic.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Sách</p>
+    <header class="article-header">
+      <h1 class="citation_title">Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-23">23 tháng 11 năm 2026</time> · Sách</p>
+      <div class="actions"><a class="primary" href="Luy-thua-ma-tran-va-de-thi-Olympic.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24461116">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Công trình chuyên khảo và tiểu luận học thuật toàn diện gồm 50 trang này giải quyết triệt để bài toán tính lũy thừa bậc cao của ma trận ($A^n$ với $n \ge 0$, đặc biệt với các số mũ khổng lồ như $n = 2026$) trong chương trình đại số tuyến tính đại học và các kỳ thi Olympic toán học. Tác giả phê phán lối học vẹt công thức và thói quen nhân ma trận cơ học rồi đoán mò quy luật, đồng thời đặt ra câu hỏi bản chất: “Điều gì trong cấu trúc nội tại của ma trận cho phép dự đoán đúng quy luật, tái tạo công thức và xác định chính xác điều kiện khả dụng của từng phương pháp?”.</p>
+<p class="abstract">Dưới góc nhìn của phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), tài liệu kết nối và hợp nhất các công cụ đại số tưởng chừng rời rạc thành một bức tranh toàn cảnh:</p>
+<p class="abstract">• Bản chất của Phân rã Không gian và Toán tử Chiếu: Khởi phát từ nhận xét trực giác trên ma trận đối xứng cấp hai $A = \begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 2 \end{pmatrix}$, phép biến đổi được giải cấu trúc thành hai hướng độc lập: hướng tổng ($e_+ = (1, 1)^\top$ được nhân với $3$) và hướng hiệu ($e_- = (1, -1)^\top$ được giữ nguyên). Từ đó, tác giả xây dựng hệ toán tử chiếu phổ ($P^2 = P, Q^2 = Q, PQ = QP = 0, P + Q = I$) để thu được công thức lũy thừa trực tiếp trong một dòng: $A^n = 3^n P + Q$.</p>
+<p class="abstract">• Ba Con Đường Hợp Nhất tại Đa Thức Tối Tiểu ($m_A$): Chứng minh sự tương đương sâu sắc giữa ba trường phái tiếp cận: (1) Chiếu phổ phân rã không gian; (2) Chéo hóa ma trận qua cơ sở vectơ riêng ($A = SDS^{-1} \implies A^n = SD^n S^{-1}$); và (3) Rút gọn phần dư đa thức qua Định lý Cayley–Hamilton ($x^n = q(x)m_A(x) + r(x) \implies A^n = r(A)$).</p>
+<p class="abstract">• Giải Mã Nghiệm Lặp, Dạng Chuẩn Jordan và Nội Suy Hermite: Phân tích bản chất của các ma trận khiếm khuyết không thể chéo hóa thông qua khai triển nhị thức trên phần lũy linh: $(aI + N)^n = \sum_{j=0}^{r-1} \binom{n}{j} a^{n-j} N^j$. Tác giả chứng minh rằng sự xuất hiện của các hệ số nhị thức $\binom{n}{j}$ và nhân tử $n a^{n-1}$ chính là dấu vết giải tích của đạo hàm cấp cao trong phép nội suy Hermite tại các nghiệm bội của đa thức tối tiểu.</p>
+<p class="abstract">• Hệ Thống 7 Chuyên Đề Olympic và Bảng Lựa Chọn Phương Pháp: Cung cấp lời giải chi tiết cho 7 dạng toán Olympic kinh điển (ma trận toàn số một $J_m$, nhiễu hạng một $\lambda I + uv^\top$, ma trận tam giác có khối Jordan, ma trận đối hợp $A^2 = I$, chu kỳ bậc lũy thừa từ vết và định thức, cấp số nhân ma trận cyclotomic $A^2 + A + I = 0$). Toàn bộ kết quả đều được đối chiếu bằng thuật toán nhân bình phương liên tiếp (binary exponentiation) độ chính xác tuyệt đối trên Python.</p>
+<p class="abstract">Tài liệu là một cẩm nang mẫu mực cho sinh viên và giảng viên, đúc kết phương châm: Công thức là kết quả, cấu trúc mới là nguyên nhân. Không học cách tính trước; hãy học cách nhìn thấy cấu trúc bất biến mà phép tính đang che giấu.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Giảng viên, giáo viên bồi dưỡng học sinh giỏi và nhà nghiên cứu phương pháp giảng dạy Đại số tuyến tính</p>
+<p class="abstract">• Đội tuyển sinh viên thi Olympic Toán học sinh viên toàn quốc, học sinh THPT chuyên toán</p>
+<p class="abstract">• Sinh viên đại học các ngành Toán học, Trí tuệ nhân tạo, Khoa học dữ liệu, Khoa học máy tính và Vật lý lý thuyết</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Lũy thừa ma trận; Đại số tuyến tính; Toán tử chiếu; Chéo hóa; Định lý Cayley-Hamilton; Đa thức tối tiểu; Dạng chuẩn Jordan; Toán tử lũy linh; Nội suy Hermite; Dãy truy hồi; Ma trận Olympic; Structural Anchoring; Architecture First</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Linear Algebra Essay: Decoding Matrix Exponentiation — From Projection Operators and Diagonalization to Olympic Techniques</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This comprehensive 50-page mathematical treatise systematically resolves the computation of high-order matrix powers ($A^n$ for $n \ge 0$, particularly for large exponents such as $n = 2026$) across tertiary linear algebra curricula and competitive collegiate mathematics olympiads. The author critiques the pedagogical habit of rote formulaic memorization and empirical guessing from small powers, posing the core architectural question: “What intrinsic structural invariant within a matrix allows us to rigorously predict power laws, reconstruct explicit formulas, and determine the precise boundary conditions of each technique?”.</p>
+<p class="abstract">Anchored in the Structural Anchoring pedagogical methodology and the Architecture First philosophical framework, the monograph synthesizes seemingly fragmented algebraic techniques into an integrated continuum:</p>
+<p class="abstract">• Geometric Invariance and Spectral Projectors: Beginning with a concrete symmetric prototype $A = \begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 2 \end{pmatrix}$, the transformation is decomposed into decoupled coordinate axes: the sum direction $e_+ = (1, 1)^\top$ (dilated by $3$) and the difference direction $e_- = (1, -1)^\top$ (conserved invariant). From this, an idempotent spectral projection algebra ($P^2 = P, Q^2 = Q, PQ = QP = 0, P + Q = I$) is constructed, yielding matrix powers in a single line: $A^n = 3^n P + Q$.</p>
+<p class="abstract">• Unification under the Minimal Polynomial ($m_A$): Demonstrates that three classical paradigms—(1) spectral decomposition onto invariant subspaces, (2) similarity transformations to eigenvector bases ($A = SDS^{-1} \implies A^n = SD^n S^{-1}$), and (3) polynomial remaindering modulo the minimal polynomial ($x^n = q(x)m_A(x) + r(x) \implies A^n = r(A)$)—are dual expressions of the identical algebraic reality.</p>
+<p class="abstract">• Defective Matrices, Jordan Blocks, and Hermite Interpolation: Deconstructs non-diagonalizable matrices via binomial expansion on commuting nilpotent operators: $(aI + N)^n = \sum_{j=0}^{r-1} \binom{n}{j} a^{n-j} N^j$. The author demonstrates that polynomial factors such as $n a^{n-1}$ and binomial coefficients $\binom{n}{j}$ represent the algebraic signature of higher-order derivatives in Hermite interpolation at repeated roots of the minimal polynomial.</p>
+<p class="abstract">• Seven Olympic Problem Modules and Algorithmic Validation: Solves seven canonical advanced competitive problems (all-ones matrices $J_m$, rank-one perturbations $\lambda I + uv^\top$, upper-triangular Jordan block structures, involutions $A^2 = I$, matrix cyclotomic sums $A^2 + A + I = 0$, and matrix order determination from trace and determinant). The theoretical formulas are cross-verified against arbitrary-precision integer binary exponentiation algorithms implemented in Python.</p>
+<p class="abstract">The treatise delivers an enduring pedagogical thesis for higher mathematics: Formulas are mere effects; structure is the underlying cause. Do not prioritize computational mechanics; master the structural invariants that matrix operators embody.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Mathematics educators, university lecturers, and collegiate mathematics olympiad coaches</p>
+<p class="abstract">• Undergraduate and advanced high school competitors in Mathematical Olympiads</p>
+<p class="abstract">• University students and researchers in Mathematics, Artificial Intelligence, Data Science, Quantum Mechanics, and Theoretical Computer Science</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Matrix Powers; Matrix Exponentiation; Linear Algebra; Projection Operators; Spectral Decomposition; Diagonalization; Cayley-Hamilton Theorem; Minimal Polynomial; Jordan Canonical Form; Nilpotent Operator; Hermite Interpolation; Mathematical Olympiad; Structural Anchoring; Architecture First</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Lũy thừa ma trận</li><li>Đại số tuyến tính</li><li>Toán tử chiếu</li><li>Chéo hóa</li><li>Định lý Cayley-Hamilton</li><li>Đa thức tối tiểu</li><li>Dạng chuẩn Jordan</li><li>Toán tử lũy linh</li><li>Nội suy Hermite</li><li>Dãy truy hồi</li><li>Ma trận Olympic</li><li>Structural Anchoring</li><li>Architecture First</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Tiểu luận Đại số tuyến tính: Giải mã lũy thừa ma trận — Từ toán tử chiếu và chéo hóa đến kỹ thuật Olympic. Zenodo. <a href="https://doi.org/10.5281/zenodo.24461116">https://doi.org/10.5281/zenodo.24461116</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24461116">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24461116">10.5281/zenodo.24461116</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24461115">10.5281/zenodo.24461115</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24461116">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Sách</dd><dt>Toàn văn</dt><dd><a href="Luy-thua-ma-tran-va-de-thi-Olympic.pdf">Luỹ thừa ma trận và đề thi Olympic.pdf</a><br><span class="note">306,4 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24751294/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tên tài liệu: CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization (Bài 4 / 4 trong Chuỗi Văn minh học)">
+  <meta name="citation_title" content="CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/02">
+  <meta name="citation_doi" content="10.5281/zenodo.24751294">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24751294/CIVIMO-CORE-Ontology-Specification-v0-1.pdf">
+  <meta name="citation_keywords" content="CIVIMO-CORE Ontology Specification; Civilimology; Văn minh học; Semantic Contract; 45 khái niệm cốt lõi; Persistent Identifiers; CIVIMO-KG Schema; Claim Model; Provenance Model; RDF Turtle; OWL 2; JSON-LD; SHACL; PROV-O; Research Ontology Baseline; S.S DUYMT">
+  <meta name="DC.title" content="CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-02">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24751294">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://maitheduy.github.io/Papers/papers/24751294/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24751294/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24751294/",
+  "name": "CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization",
+  "headline": "CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization (Bài 4 / 4 trong Chuỗi Văn minh học) Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Tài liệu đặc tả kỹ thuật gồm 40 trang này (gồm thông tin chuẩn hóa, 27 trang nội dung chuẩn tắc §0–§26 và 5 phụ lục tham chiếu §A–§E) là tác phẩm thứ tư và hoàn tất pha thiết kế khái niệm trong chuỗi Văn minh học của tác giả (tiếp nối Tuyên ngôn, Foundations v0.1 và CIVIMO-CORE v0.1). Nếu Bài 3 đặt ra bộ xương khái niệm, thì Bài 4 đóng vai trò bản đặc tả kỹ thuật (Research Ontology Baseline) tạo lập semantic contract hoàn chỉnh cho toàn bộ ngành Văn minh học dưới không gian tên https://civilimology.org/ontology/core# (civ:): • Đặc tả Chuẩn 13 Trường cho 45 Khái niệm (C01–C45), Định danh Vĩnh viễn và Quan hệ Chuẩn (§0–§5): 1. Kiến trúc Ontology và Định danh Bất biến: Chuẩn hóa $O_C = (V, R, A, S, P)$ tương thích RDFS, OWL 2, SHACL và PROV-O; quy định C01–C45 là persistent identifiers (tuyệt đối không tái sử dụng ID; khái niệm bị loại bỏ phải đánh dấu Status = Deprecated theo chuẩn OBO Foundry). 2. Bảng chuẩn 45 bản ghi đầy đủ 13 trường: Mỗi khái niệm (C01–C45, thuộc 7 lớp A–G) được đặc tả tường minh cả ở bảng tổng hợp lẫn 45 phiếu chi tiết gồm: ID, Preferred Label, Definition, Parent, Part-of, Relations, Domain, Axiom, Proposition, Observable, Formal Variable, Epistemic Status, Provenance. 3. Ràng buộc Ngữ nghĩa & Tập 23 Quan hệ chuẩn: Thiết lập 10 ràng buộc phi tương đương (semantic constraints, không phải mệnh đề thực nghiệm) và chuẩn hóa tập 23 quan hệ tối thiểu (is-a, part-of, enables, governs, verifies, repairs, supports, refutes, v.v.). • Lược đồ Đồ thị Tri thức (CIVIMO-KG), Mô hình Claim – Provenance và Cầu nối Hình thức hóa (§6–§16): 1. Lược đồ Đồ thị 7 trường và Khung Kiểm chứng Tri thức: Mở rộng Node Types lên 13 kiểu nút (bổ sung Indicator và Measurement) và cấu trúc cạnh từ bộ ba RDF thành bộ bảy mở rộng (subject, predicate, object, provenance, epistemic_status, evidence, temporal_scope). Chuẩn hóa Claim Model 6 thành phần, Epistemic Status Model 10 trạng thái đóng (bảo toàn ranh giới P1–P10 ≠ A1–A8) và Provenance Model 8 câu hỏi ánh xạ trực tiếp sang PROV-O và nguyên tắc FAIR. 2. Backbone Đa đường và Liên kết Mô hình Hình thức: Khẳng định CIVIMO-KG là đồ thị nhân quả đa nhánh (multi-path causal knowledge graph: Failure → Learning → Adaptation → Resilience vs. Failure → Denial → Repetition → Failure). Ánh xạ trực tiếp các khái niệm C01–C45 vào Formal State Model ($\\mathbf{C}_t = [H_t, K_t, T_t, I_t, E_t, V_t]^\\top$, chỉ rõ các hàm dẫn xuất $f_C, f_P, f_G, f_R, f_M$ chưa được giả định là đã biết), mô hình phản hồi 7 bước của Civilizational Intelligence, Transition Model, Failure–Resilience Model và Proposition Graph khóa P1–P10 ở trạng thái Hypothesis. • Biểu diễn Máy đọc (RDF/OWL/JSON-LD), 10 Quy tắc Bất biến, Tự kiểm toán ISSUE 1–5 và Ba Artifact Tiếp theo (§17–§26, Phụ lục A–E): 1. Một Ontology – Nhiều Biểu diễn (One Ontology → Multiple Representations): Cung cấp mã mẫu thực thi cho RDF/Turtle (civimo-core.ttl), OWL 2 Constraint (nhấn mạnh Conceptual NonIdentity ≠ Ontological Disjointness khi dùng owl:disjointWith), JSON-LD 1.1 Context (civimo-core.context.jsonld) và JSON-LD Claim Example (claim-P1.jsonld), nghiêm cấm xây dựng các hệ thống định nghĩa song song mâu thuẫn nhau. 2. 10 Quy tắc Bất biến và Ba Artifact Triển khai: Xác lập kiến trúc 6 tầng (FOUNDATIONS → CIVIMO-CORE → CIVIMO-KG → CIVIMO-FORMAL → CIVIMO-EVIDENCE → CIVIMO-THEORY) cùng 10 quy tắc bất biến kiểm tra được bằng SHACL (không đổi định nghĩa mà không tăng version; không biến giả thuyết thành sự thật; không đánh đồng Capability với Maturity hay AI với Trí tuệ văn minh; không xóa provenance). Tuyên bố dừng viết thêm ontology bằng văn xuôi để chuyển sang xây dựng 3 artifact độc lập: CIVIMO-KG Schema v0.1, CIVIMO-CORE.owl và CIVIMO-CORE.jsonld. 3. Kiểm toán kỹ thuật minh bạch cho v0.2: Đối chiếu chéo chính bảng chuẩn với semantic contract để chỉ ra 5 vấn đề mở (ISSUE 1–5, kèm 5 phụ lục A–E): phân rã trường Parent (is-a vs. part-of vs. anchoredIn), tách epistemicStatus khỏi constructType, chuẩn hóa 46 quan hệ ngoài tập, tách vị từ ràng buộc ngữ nghĩa khỏi vị từ giả thuyết thực nghiệm (P1, P2, P10) và giải quyết OWL punning / tính bền vững của namespace. Tài liệu đánh dấu bước chuyển mang tính quyết định của toàn chuỗi: từ “nói về Văn minh học” sang “xây dựng hạ tầng khoa học tính toán được cho Văn minh học”. Đối tượng người đọc: • Kỹ sư tri thức, kiến trúc sư dữ liệu, nhà phát triển Semantic Web (RDF/Turtle, OWL 2, SHACL, JSON-LD, PROV-O, Protégé) trực tiếp triển khai CIVIMO-KG Schema, CIVIMO-CORE.owl và CIVIMO-CORE.jsonld • Các nhà khoa học dữ liệu và chuyên gia quản trị dữ liệu nghiên cứu mở (FAIR Data, nanopublications, persistent identifiers) quan tâm đến hạ tầng biểu diễn giả thuyết và nguồn gốc tri thức khoa học • Các nhà nghiên cứu liên ngành trong Văn minh học cần bản tham chiếu đầy đủ 13 trường của 45 khái niệm…",
+  "keywords": [
+    "CIVIMO-CORE Ontology Specification",
+    "Civilimology",
+    "Văn minh học",
+    "Semantic Contract",
+    "45 khái niệm cốt lõi",
+    "Persistent Identifiers",
+    "CIVIMO-KG Schema",
+    "Claim Model",
+    "Provenance Model",
+    "RDF Turtle",
+    "OWL 2",
+    "JSON-LD",
+    "SHACL",
+    "PROV-O",
+    "Research Ontology Baseline",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24751294"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24751294",
+    "https://zenodo.org/records/24751294"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24751294/CIVIMO-CORE-Ontology-Specification-v0-1.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bản thảo nghiên cứu (Preprint)</p>
+    <header class="article-header">
+      <h1 class="citation_title">CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-02">02 tháng 12 năm 2026</time> · Bản thảo nghiên cứu (Preprint)</p>
+      <div class="actions"><a class="primary" href="CIVIMO-CORE-Ontology-Specification-v0-1.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24751294">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization (Bài 4 / 4 trong Chuỗi Văn minh học)</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Tài liệu đặc tả kỹ thuật gồm 40 trang này (gồm thông tin chuẩn hóa, 27 trang nội dung chuẩn tắc §0–§26 và 5 phụ lục tham chiếu §A–§E) là tác phẩm thứ tư và hoàn tất pha thiết kế khái niệm trong chuỗi Văn minh học của tác giả (tiếp nối Tuyên ngôn, Foundations v0.1 và CIVIMO-CORE v0.1). Nếu Bài 3 đặt ra bộ xương khái niệm, thì Bài 4 đóng vai trò bản đặc tả kỹ thuật (Research Ontology Baseline) tạo lập semantic contract hoàn chỉnh cho toàn bộ ngành Văn minh học dưới không gian tên https://civilimology.org/ontology/core# (civ:):</p>
+<p class="abstract">• Đặc tả Chuẩn 13 Trường cho 45 Khái niệm (C01–C45), Định danh Vĩnh viễn và Quan hệ Chuẩn (§0–§5):</p>
+<p class="abstract">1. Kiến trúc Ontology và Định danh Bất biến: Chuẩn hóa $O_C = (V, R, A, S, P)$ tương thích RDFS, OWL 2, SHACL và PROV-O; quy định C01–C45 là persistent identifiers (tuyệt đối không tái sử dụng ID; khái niệm bị loại bỏ phải đánh dấu Status = Deprecated theo chuẩn OBO Foundry).</p>
+<p class="abstract">2. Bảng chuẩn 45 bản ghi đầy đủ 13 trường: Mỗi khái niệm (C01–C45, thuộc 7 lớp A–G) được đặc tả tường minh cả ở bảng tổng hợp lẫn 45 phiếu chi tiết gồm: ID, Preferred Label, Definition, Parent, Part-of, Relations, Domain, Axiom, Proposition, Observable, Formal Variable, Epistemic Status, Provenance.</p>
+<p class="abstract">3. Ràng buộc Ngữ nghĩa &amp; Tập 23 Quan hệ chuẩn: Thiết lập 10 ràng buộc phi tương đương (semantic constraints, không phải mệnh đề thực nghiệm) và chuẩn hóa tập 23 quan hệ tối thiểu (is-a, part-of, enables, governs, verifies, repairs, supports, refutes, v.v.).</p>
+<p class="abstract">• Lược đồ Đồ thị Tri thức (CIVIMO-KG), Mô hình Claim – Provenance và Cầu nối Hình thức hóa (§6–§16):</p>
+<p class="abstract">1. Lược đồ Đồ thị 7 trường và Khung Kiểm chứng Tri thức: Mở rộng Node Types lên 13 kiểu nút (bổ sung Indicator và Measurement) và cấu trúc cạnh từ bộ ba RDF thành bộ bảy mở rộng (subject, predicate, object, provenance, epistemic_status, evidence, temporal_scope). Chuẩn hóa Claim Model 6 thành phần, Epistemic Status Model 10 trạng thái đóng (bảo toàn ranh giới P1–P10 ≠ A1–A8) và Provenance Model 8 câu hỏi ánh xạ trực tiếp sang PROV-O và nguyên tắc FAIR.</p>
+<p class="abstract">2. Backbone Đa đường và Liên kết Mô hình Hình thức: Khẳng định CIVIMO-KG là đồ thị nhân quả đa nhánh (multi-path causal knowledge graph: Failure → Learning → Adaptation → Resilience vs. Failure → Denial → Repetition → Failure). Ánh xạ trực tiếp các khái niệm C01–C45 vào Formal State Model ($\mathbf{C}_t = [H_t, K_t, T_t, I_t, E_t, V_t]^\top$, chỉ rõ các hàm dẫn xuất $f_C, f_P, f_G, f_R, f_M$ chưa được giả định là đã biết), mô hình phản hồi 7 bước của Civilizational Intelligence, Transition Model, Failure–Resilience Model và Proposition Graph khóa P1–P10 ở trạng thái Hypothesis.</p>
+<p class="abstract">• Biểu diễn Máy đọc (RDF/OWL/JSON-LD), 10 Quy tắc Bất biến, Tự kiểm toán ISSUE 1–5 và Ba Artifact Tiếp theo (§17–§26, Phụ lục A–E):</p>
+<p class="abstract">1. Một Ontology – Nhiều Biểu diễn (One Ontology → Multiple Representations): Cung cấp mã mẫu thực thi cho RDF/Turtle (civimo-core.ttl), OWL 2 Constraint (nhấn mạnh Conceptual NonIdentity ≠ Ontological Disjointness khi dùng owl:disjointWith), JSON-LD 1.1 Context (civimo-core.context.jsonld) và JSON-LD Claim Example (claim-P1.jsonld), nghiêm cấm xây dựng các hệ thống định nghĩa song song mâu thuẫn nhau.</p>
+<p class="abstract">2. 10 Quy tắc Bất biến và Ba Artifact Triển khai: Xác lập kiến trúc 6 tầng (FOUNDATIONS → CIVIMO-CORE → CIVIMO-KG → CIVIMO-FORMAL → CIVIMO-EVIDENCE → CIVIMO-THEORY) cùng 10 quy tắc bất biến kiểm tra được bằng SHACL (không đổi định nghĩa mà không tăng version; không biến giả thuyết thành sự thật; không đánh đồng Capability với Maturity hay AI với Trí tuệ văn minh; không xóa provenance). Tuyên bố dừng viết thêm ontology bằng văn xuôi để chuyển sang xây dựng 3 artifact độc lập: CIVIMO-KG Schema v0.1, CIVIMO-CORE.owl và CIVIMO-CORE.jsonld.</p>
+<p class="abstract">3. Kiểm toán kỹ thuật minh bạch cho v0.2: Đối chiếu chéo chính bảng chuẩn với semantic contract để chỉ ra 5 vấn đề mở (ISSUE 1–5, kèm 5 phụ lục A–E): phân rã trường Parent (is-a vs. part-of vs. anchoredIn), tách epistemicStatus khỏi constructType, chuẩn hóa 46 quan hệ ngoài tập, tách vị từ ràng buộc ngữ nghĩa khỏi vị từ giả thuyết thực nghiệm (P1, P2, P10) và giải quyết OWL punning / tính bền vững của namespace.</p>
+<p class="abstract">Tài liệu đánh dấu bước chuyển mang tính quyết định của toàn chuỗi: từ “nói về Văn minh học” sang “xây dựng hạ tầng khoa học tính toán được cho Văn minh học”.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Kỹ sư tri thức, kiến trúc sư dữ liệu, nhà phát triển Semantic Web (RDF/Turtle, OWL 2, SHACL, JSON-LD, PROV-O, Protégé) trực tiếp triển khai CIVIMO-KG Schema, CIVIMO-CORE.owl và CIVIMO-CORE.jsonld</p>
+<p class="abstract">• Các nhà khoa học dữ liệu và chuyên gia quản trị dữ liệu nghiên cứu mở (FAIR Data, nanopublications, persistent identifiers) quan tâm đến hạ tầng biểu diễn giả thuyết và nguồn gốc tri thức khoa học</p>
+<p class="abstract">• Các nhà nghiên cứu liên ngành trong Văn minh học cần bản tham chiếu đầy đủ 13 trường của 45 khái niệm (C01–C45), ánh xạ biến hình thức và cơ chế kiểm chứng các mệnh đề P1–P10</p>
+<p class="abstract">• Nghiên cứu sinh và giảng viên lĩnh vực Ontology Engineering, Hệ thống phức tạp và Quản trị AI tìm kiếm một ca nghiên cứu hoàn chỉnh về thiết kế semantic contract khoa học từ triết lý đến đặc tả kỹ thuật</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">CIVIMO-CORE Ontology Specification; Civilimology; Văn minh học; Semantic Contract; 45 khái niệm cốt lõi; Persistent Identifiers; CIVIMO-KG Schema; Claim Model; Provenance Model; RDF Turtle; OWL 2; JSON-LD; SHACL; PROV-O; Research Ontology Baseline; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: CIVIMO-CORE Ontology Specification v0.1: Civilimology Core Ontology — Knowledge Graph — Formalization (Part 4 / 4 of the Civilimology Series)</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 40-page technical specification (comprising document metadata, 27 pages of normative specification §0–§26, and five informative reference appendices §A–§E) serves as the fourth installment completing the conceptual-design phase of the author’s Civilimology series (building directly upon the Manifesto, Foundations v0.1, and CIVIMO-CORE v0.1). Acting as a Research Ontology Baseline under the namespace https://civilimology.org/ontology/core# (civ:), it establishes the complete semantic contract for Civilizational Science:</p>
+<p class="abstract">• 13-Field Standard Specification for 45 Core Concepts (C01–C45), Persistent IDs, and Standard Relations (§0–§5):</p>
+<p class="abstract">1. Ontology Structure and Persistent Identifiers: Formalizes $O_C = (V, R, A, S, P)$ aligned with W3C RDFS, OWL 2, SHACL, and PROV-O; enforces C01–C45 as permanent identifiers (never reassigned; retired terms marked Status = Deprecated following OBO Foundry principles).</p>
+<p class="abstract">2. Complete 13-Field Records for All 45 Concepts: Specifies every concept across Classes A–G in both a master summary table and 45 full records covering ID, Preferred Label, Definition, Parent, Part-of, Relations, Domain, Axiom, Proposition, Observable, Formal Variable, Epistemic Status, and Provenance.</p>
+<p class="abstract">3. Core Semantic Rules and 23 Standard Relations: Establishes 10 non-equivalence constraints (explicitly treated as semantic constraints rather than empirical hypotheses) alongside a minimal vocabulary of 23 standard relations (is-a, part-of, enables, governs, verifies, repairs, supports, refutes, etc.).</p>
+<p class="abstract">• CIVIMO-KG Schema, Claim/Provenance Models, and Formalization Bridges (§6–§16):</p>
+<p class="abstract">1. Seven-Tuple Knowledge Graph and Epistemic Infrastructure: Expands Node Types from 11 to 13 (adding Indicator and Measurement) and extends RDF triples to 7-tuples (subject, predicate, object, provenance, epistemic_status, evidence, temporal_scope). Formalizes a 6-part Claim Model, a closed 10-value Epistemic Status Model preserving P1–P10 ≠ A1–A8, and an 8-question Provenance Model (Knowledge = Claim + Evidence + Provenance + Status) mapped to PROV-O and FAIR principles.</p>
+<p class="abstract">2. Multi-Path Causal Backbone and Formal Models: Requires CIVIMO-KG to operate as a multi-path causal knowledge graph (Failure → Learning → Adaptation → Resilience vs. Failure → Denial → Repetition → Failure); maps C01–C45 into the formal state vector $\mathbf{C}_t = [H_t, K_t, T_t, I_t, E_t, V_t]^\top$ (explicitly leaving derived functions $f_C, f_P, f_G, f_R, f_M$ unknown and $M_t$ as a latent hypothesis); and models Civilizational Intelligence, Transitions, Failure–Resilience trajectories, and the 10-node Proposition Graph (P1–P10 locked as Hypothesis).</p>
+<p class="abstract">• Machine-Readable Serializations (RDF/OWL/JSON-LD), 10 Invariant Rules, Self-Audit (ISSUE 1–5), and Next Artifacts (§17–§26, Appendices A–E):</p>
+<p class="abstract">1. One Ontology → Multiple Representations: Provides concrete serialization blueprints for RDF/Turtle (civimo-core.ttl), OWL 2 constraints (distinguishing Conceptual NonIdentity ≠ Ontological Disjointness when applying owl:disjointWith), JSON-LD 1.1 Context (civimo-core.context.jsonld), and a JSON-LD Claim Example (claim-P1.jsonld), prohibiting parallel diverging ontologies.</p>
+<p class="abstract">2. Ten Invariant Rules and Engineering Artifacts: Defines the six-layer architecture (FOUNDATIONS → CIVIMO-CORE → CIVIMO-KG → CIVIMO-FORMAL → CIVIMO-EVIDENCE → CIVIMO-THEORY) governed by 10 SHACL-checkable invariant rules (no silent redefinition without versioning, no turning hypotheses into facts, no conflating Capability with Maturity or AI with CI, no deleting provenance). Calls an end to prose-only ontology drafting and mandates three independent engineering deliverables: CIVIMO-KG Schema v0.1, CIVIMO-CORE.owl, and CIVIMO-CORE.jsonld.</p>
+<p class="abstract">3. Transparent Self-Audit for v0.2: Cross-checks the 45-concept table against its own semantic contract, openly documenting five open technical issues (ISSUE 1–5, detailed across Appendices A–E): disaggregating Parent (is-a vs. part-of vs. anchoredIn), separating epistemicStatus from constructType, harmonizing 46 out-of-vocabulary relation names, separating semantic-constraint predicates from empirical-hypothesis predicates (P1, P2, P10), and addressing OWL 2 punning and long-term namespace persistence.</p>
+<p class="abstract">This specification marks the decisive transition across the series: from “talking about Civilimology” to “building computable scientific infrastructure for Civilimology.”</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Knowledge engineers, semantic web developers, and data architects (RDF/Turtle, OWL 2, SHACL, JSON-LD, PROV-O, Protégé) ready to implement CIVIMO-KG Schema, CIVIMO-CORE.owl, and CIVIMO-CORE.jsonld</p>
+<p class="abstract">• Research data scientists and open-science infrastructure specialists (FAIR principles, nanopublications, persistent identifiers) focused on provenance-preserving claim representation</p>
+<p class="abstract">• Interdisciplinary Civilimology researchers requiring the complete 13-field reference specification for C01–C45, formal variable mappings, and hypothesis-testing hooks for P1–P10</p>
+<p class="abstract">• Faculty and graduate students in ontology engineering, complex systems, and AI governance seeking a worked end-to-end case study in designing a rigorous scientific semantic contract</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">CIVIMO-CORE Ontology Specification; Civilimology; Semantic Contract; 45 Core Concepts; Persistent Identifiers; CIVIMO-KG Schema; Claim Model; Provenance Model; RDF Turtle; OWL 2; JSON-LD; SHACL; PROV-O; Research Ontology Baseline; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>CIVIMO-CORE Ontology Specification</li><li>Civilimology</li><li>Văn minh học</li><li>Semantic Contract</li><li>45 khái niệm cốt lõi</li><li>Persistent Identifiers</li><li>CIVIMO-KG Schema</li><li>Claim Model</li><li>Provenance Model</li><li>RDF Turtle</li><li>OWL 2</li><li>JSON-LD</li><li>SHACL</li><li>PROV-O</li><li>Research Ontology Baseline</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). CIVIMO-CORE Ontology Specification v0.1 — Civilimology Core Ontology — Knowledge Graph — Formalization. Zenodo. <a href="https://doi.org/10.5281/zenodo.24751294">https://doi.org/10.5281/zenodo.24751294</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24751294">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24751294">10.5281/zenodo.24751294</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24751293">10.5281/zenodo.24751293</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24751294">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bản thảo nghiên cứu (Preprint)</dd><dt>Toàn văn</dt><dd><a href="CIVIMO-CORE-Ontology-Specification-v0-1.pdf">CIVIMO-CORE_Ontology_Specification_v0.1.pdf</a><br><span class="note">304,3 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

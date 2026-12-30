@@ -1,0 +1,124 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/23632932/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tài liệu &quot;SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trúc&quot; là phụ lục chính thức của Tuyên ngôn SBBS 3.0, do tác giả SS. DuyMT biên soạn. Công trình này khám phá sự cộng sinh chiến lược giữa SBBS 3.0 (giao thức kỷ luật kiến trúc phần mềm) và MCP (Model Context Protocol - chuẩn mở để AI…">
+  <meta name="citation_title" content="SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/10/25">
+  <meta name="citation_doi" content="10.5281/zenodo.23632932">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/23632932/Phu-luc-SBBS3-0-with-MCP.pdf">
+  <meta name="citation_keywords" content="SBBS 3.0, MCP, Model Context Protocol, Smart Box, Composable Intelligence, AI Agent Architecture, Wire-Adapter, Connection Planner, Human-in-the-Loop, Software Design Discipline, SS. DuyMT.">
+  <meta name="DC.title" content="SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-10-25">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.23632932">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/23632932/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/23632932/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/23632932/",
+  "name": "SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú",
+  "headline": "SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-10-25",
+  "dateModified": "2026-10-25",
+  "inLanguage": "vi",
+  "abstract": "Tài liệu \"SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trúc\" là phụ lục chính thức của Tuyên ngôn SBBS 3.0, do tác giả SS. DuyMT biên soạn. Công trình này khám phá sự cộng sinh chiến lược giữa SBBS 3.0 (giao thức kỷ luật kiến trúc phần mềm) và MCP (Model Context Protocol - chuẩn mở để AI Agent kết nối với công cụ và dữ liệu). Luận điểm cốt lõi của phụ lục: Hai hệ thống không cạnh tranh mà bổ trợ cho nhau. MCP trả lời câu hỏi \"AI nói chuyện với hệ thống bằng cách nào?\" (lớp vận chuyển và khám phá lúc chạy), trong khi SBBS trả lời \"Hệ thống phải được thiết kế ra sao để AI kết nối an toàn?\" (lớp kỷ luật lúc thiết kế). Tác giả đúc kết: \"MCP cho AI một cánh cửa chung để bước vào mọi hệ thống. SBBS bảo đảm đằng sau cánh cửa ấy là một căn nhà có kiến trúc.\" 💡 Đóng góp kỹ thuật nổi bật: • Bản đồ ánh xạ khái niệm: Thiết lập sự tương đồng giữa Smart Box $\\leftrightarrow$ MCP Server, Capability $\\leftrightarrow$ Tools, và Contract $\\leftrightarrow$ Tool Schema. • Giải quyết điểm căng thẳng thực tế: Đề xuất sử dụng Connection Planner làm cổng kiểm chứng 6 lớp (Semantic, Contract, Schema, Rules, Authorization, Policy) để chặn đứng sự mơ hồ khi AI chọn tool bằng ngôn ngữ tự nhiên. • Kiến trúc Wire-Adapter-MCP: Lớp chuyển đổi mỏng, giúp công bố Contract dưới dạng MCP Tool mà tuyệt đối không làm rò rỉ business logic vào lõi nghiệp vụ (Smart Box). • Mở rộng quy trình: Bổ sung Phase 7B (Build Exposure Adapter) vào quy trình 12 giai đoạn của SBBS 3.0, kèm theo Compliance Checklist dành cho hệ thống có tích hợp Agent bên ngoài. Đối tượng hướng đến: Các Kiến trúc sư phần mềm, AI Agent Developer, Tech Lead và nhà nghiên cứu đang tìm cách tích hợp AI Agent vào hệ thống doanh nghiệp một cách an toàn, có kiểm soát và tuân thủ nguyên tắc Composable Intelligence.",
+  "keywords": [
+    "SBBS 3.0, MCP, Model Context Protocol, Smart Box, Composable Intelligence, AI Agent Architecture, Wire-Adapter, Connection Planner, Human-in-the-Loop, Software Design Discipline, SS. DuyMT."
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.23632932"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.23632932",
+    "https://zenodo.org/records/23632932"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/23632932/Phu-luc-SBBS3-0-with-MCP.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-10-25">25 tháng 10 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Phu-luc-SBBS3-0-with-MCP.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.23632932">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">Tài liệu &quot;SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trúc&quot; là phụ lục chính thức của Tuyên ngôn SBBS 3.0, do tác giả SS. DuyMT biên soạn. Công trình này khám phá sự cộng sinh chiến lược giữa SBBS 3.0 (giao thức kỷ luật kiến trúc phần mềm) và MCP (Model Context Protocol - chuẩn mở để AI Agent kết nối với công cụ và dữ liệu).</p>
+<p class="abstract">Luận điểm cốt lõi của phụ lục: Hai hệ thống không cạnh tranh mà bổ trợ cho nhau. MCP trả lời câu hỏi &quot;AI nói chuyện với hệ thống bằng cách nào?&quot; (lớp vận chuyển và khám phá lúc chạy), trong khi SBBS trả lời &quot;Hệ thống phải được thiết kế ra sao để AI kết nối an toàn?&quot; (lớp kỷ luật lúc thiết kế). Tác giả đúc kết: &quot;MCP cho AI một cánh cửa chung để bước vào mọi hệ thống. SBBS bảo đảm đằng sau cánh cửa ấy là một căn nhà có kiến trúc.&quot;</p>
+<p class="abstract">💡 Đóng góp kỹ thuật nổi bật:</p>
+<p class="abstract">• Bản đồ ánh xạ khái niệm: Thiết lập sự tương đồng giữa Smart Box $\leftrightarrow$ MCP Server, Capability $\leftrightarrow$ Tools, và Contract $\leftrightarrow$ Tool Schema.</p>
+<p class="abstract">• Giải quyết điểm căng thẳng thực tế: Đề xuất sử dụng Connection Planner làm cổng kiểm chứng 6 lớp (Semantic, Contract, Schema, Rules, Authorization, Policy) để chặn đứng sự mơ hồ khi AI chọn tool bằng ngôn ngữ tự nhiên.</p>
+<p class="abstract">• Kiến trúc Wire-Adapter-MCP: Lớp chuyển đổi mỏng, giúp công bố Contract dưới dạng MCP Tool mà tuyệt đối không làm rò rỉ business logic vào lõi nghiệp vụ (Smart Box).</p>
+<p class="abstract">• Mở rộng quy trình: Bổ sung Phase 7B (Build Exposure Adapter) vào quy trình 12 giai đoạn của SBBS 3.0, kèm theo Compliance Checklist dành cho hệ thống có tích hợp Agent bên ngoài.</p>
+<p class="abstract">Đối tượng hướng đến:</p>
+<p class="abstract">Các Kiến trúc sư phần mềm, AI Agent Developer, Tech Lead và nhà nghiên cứu đang tìm cách tích hợp AI Agent vào hệ thống doanh nghiệp một cách an toàn, có kiểm soát và tuân thủ nguyên tắc Composable Intelligence.</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>SBBS 3.0, MCP, Model Context Protocol, Smart Box, Composable Intelligence, AI Agent Architecture, Wire-Adapter, Connection Planner, Human-in-the-Loop, Software Design Discipline, SS. DuyMT.</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). SBBS 3.0 × MCP: Khi Giao thức Kết nối gặp Kỷ luật Kiến trú. Zenodo. <a href="https://doi.org/10.5281/zenodo.23632932">https://doi.org/10.5281/zenodo.23632932</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/23632932">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.23632932">10.5281/zenodo.23632932</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.23632931">10.5281/zenodo.23632931</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/23632932">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Phu-luc-SBBS3-0-with-MCP.pdf">Phụ lục SBBS3.0 with MCP.pdf</a><br><span class="note">85,7 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

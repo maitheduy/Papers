@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3) | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/25110758/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tên tài liệu: TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)">
+  <meta name="citation_title" content="TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/12">
+  <meta name="citation_doi" content="10.5281/zenodo.25110758">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/25110758/tu-arxiv-den-pdf-tieng-viet.pdf">
+  <meta name="citation_keywords" content="Dịch bài báo arXiv; Rosettex; Codex CLI; MCP Server; TeX Live; XeLaTeX; uv; macOS Terminal; Dịch thuật toán học; Bộ thuật ngữ terms.md; arXiv:1512.02049v3; Bandt và Peña; Hướng dẫn thực hành; S.S. DUYMT">
+  <meta name="DC.title" content="TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-12">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25110758">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/25110758/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/25110758/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/25110758/",
+  "name": "TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)",
+  "headline": "TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3) Tác giả: S.S. DUYMT (Tường thuật từ phiên thực hành ngày 11/12/2026; Bản 2.0, ngày 12/12/2026) Tóm tắt nội dung: Tài liệu hướng dẫn thực hành dài 17 trang (trang bìa, 2 trang mục lục, 13 trang nội dung gồm 12 mục chi tiết cùng gợi ý phim tham khảo cho lớp học và danh mục 8 tài liệu tham khảo) này cung cấp quy trình từng bước trên máy Mac (macOS) cho người chưa từng dùng Terminal để dịch một bài báo toán học từ mã nguồn TeX trên arXiv sang tiếng Việt và biên dịch lại thành tệp PDF hoàn chỉnh. Quy trình phối hợp ba công cụ: Codex CLI (trợ lý lập trình của OpenAI chạy trong Terminal), Rosettex (công cụ dịch tài liệu TeX của Nguyễn Kim Huy, bản fork đối chiếu của Mai Thế Duy, chạy như máy chủ MCP cục bộ) và bộ biên dịch TeX Live. Toàn bộ thông số, đường dẫn và nhật ký đều được tường thuật từ phiên thực hành thực tế ngày 11/12/2026 với ca chạy thử Swin Transformer (arXiv:2103.14030, 130/130 đoạn) và ca chính bài báo toán học của Christoph Bandt và Helena Peña (arXiv:1512.02049v3, 79/79 đoạn trong 9 phút 48 giây). Nội dung hướng dẫn được thiết kế trực quan theo lộ trình sáu bước kèm hướng dẫn tùy biến, xử lý lỗi và mã nguồn LaTeX tái sử dụng: • Tổng quan, chuẩn bị và làm quen Terminal (Mục 1–2): Trình bày kiến trúc tổng thể (arXiv → Codex → Rosettex → TeX Live → PDF tiếng Việt), bảng lộ trình sáu bước kèm dấu hiệu hoàn thành, danh sách kiểm tra trước khi bắt đầu (macOS, Internet, tài khoản ChatGPT không cần API key), quy ước đọc các hộp màu trong tài liệu và hướng dẫn làm quen Terminal trong 5 phút (mở Spotlight, hiểu dấu nhắc %, thư mục ~, tổ hợp phím dừng Control + C và phím Esc trong Codex). • Cài đặt môi trường và kết nối Codex với Rosettex (Mục 3–6, Bước 1–4): Hướng dẫn tuần tự cài trình quản lý gói uv của Astral để cô lập môi trường Python (Bước 1); cài đặt Rosettex 1.0.10 từ PyPI, chạy rosettex setup nhận diện TeX Live 2026 và rosettex doctor kiểm tra 15/15 cấu hình ngôn ngữ gồm tiếng Việt (Bước 2); cài Codex CLI, tìm đường dẫn rosettex-mcp và đăng ký máy chủ MCP qua lệnh codex mcp add (Bước 3); cuối cùng khởi tạo thư mục làm việc ~/Documents/Rosettex, đăng nhập ChatGPT và gọi công cụ MCP doctor ngay trong Codex để xác nhận kết nối (Bước 4). • Dịch bài báo Bandt–Peña, nhật ký chạy thật và đối chiếu toán học (Mục 7–8, Bước 5–6): Giải thích cấu trúc mã arXiv:1512.02049v3 (nhấn mạnh việc giữ hậu tố phiên bản v3), cung cấp nguyên văn prompt điều khiển Codex và phân tích tác dụng từng câu lệnh (ép dùng MCP, dựng lại từ TeX, giữ công thức, cố định 4 thuật ngữ gồm “độ đo tự đồng dạng”, “toán tử chuyển”, “phổ”, “hàm riêng đa thức”, tự chạy check/sửa lỗi và xuất PDF). Phần nhật ký thực tế ghi lại quá trình Rosettex tạo bảng thuật ngữ terms.md, sửa needs_repair tới khi đạt 79/79 đoạn không lỗi và dựng PDF không tràn khung. Bước 6 hướng dẫn mở thư mục kết quả, hiểu cấu trúc thư mục -work, mẹo đổi thuật ngữ đồng bộ và danh sách rà soát nội dung toán học song song với bản tiếng Anh (định lý, giả thiết, lượng từ “với mọi”/“tồn tại”, chiều bất đẳng thức, đánh số phương trình–trích dẫn). • Dịch bài báo tùy chọn, xử lý sự cố, tra cứu nhanh và gói LaTeX hướng dẫn (Mục 9–12): Cung cấp mẫu prompt dùng lại cho bài báo bất kỳ, nguyên tắc chọn 3–8 thuật ngữ cốt lõi và hướng dẫn xử lý khi chỉ có tệp PDF (dùng Option + Command + C lấy đường dẫn, lưu ý PDF scan cần OCR trước). Mục 10–11 tổng hợp bảng xử lý vướng mắc thường gặp (kể cả cách cài bản fork maitheduy/rosettex từ GitHub bằng uv tool install --force), bảng lệnh tra cứu nhanh và bảng phím tắt. Mục 12 hướng dẫn biên dịch chính tài liệu hướng dẫn này bằng XeLaTeX/BibTeX (hoặc latexmk) với bộ phông sẵn có trong TeX Live và liệt kê các môi trường LaTeX của gói rosettex-guide.sty để cộng đồng tái sử dụng, khép lại bằng gợi ý thảo luận lớp học qua bộ phim The Man Who Knew Infinity. Đối tượng người đọc: • Sinh viên, học viên cao học và giảng viên toán học hoặc khoa học–kỹ thuật dùng máy Mac muốn đọc nhanh bài báo arXiv bằng tiếng Việt mà vẫn giữ nguyên công thức, đánh số định lý và bố cục LaTeX • Người mới chưa từng sử dụng Terminal cần tài liệu cầm tay chỉ việc rõ từng lệnh, kết quả mong đợi và cách khắc phục lỗi khi cài uv, Rosettex và Codex CLI • Giảng viên, người hướng dẫn nhóm học thuật (có thể in phát cho cả nhóm thực hành) hoặc tác giả tài liệu kỹ thuật muốn tái sử dụng gói định dạng rosettex-guide.sty Từ khóa (Keywords): Dịch bài báo arXiv; Rosettex; Codex CLI; MCP Server; TeX Live; XeLaTeX; uv; macOS Terminal; Dịch thuật toán học; Bộ thuật ngữ terms.md; arXiv:1512.02049v3; Bandt và Peña; Hướng dẫn thực hành; S.S. DUYMT --- BẢN TIẾNG ANH (Zenodo English Abstract): Title: From arXiv to Vietnamese PDF: Step-by-Step Mathematical Paper Translation Using Codex and Rosettex on macOS (From a Clean Machine to a Rebuilt PDF) Author: S.S. DUYMT…",
+  "keywords": [
+    "Dịch bài báo arXiv",
+    "Rosettex",
+    "Codex CLI",
+    "MCP Server",
+    "TeX Live",
+    "XeLaTeX",
+    "uv",
+    "macOS Terminal",
+    "Dịch thuật toán học",
+    "Bộ thuật ngữ terms.md",
+    "arXiv:1512.02049v3",
+    "Bandt và Peña",
+    "Hướng dẫn thực hành",
+    "S.S. DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25110758"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25110758",
+    "https://zenodo.org/records/25110758"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/25110758/tu-arxiv-den-pdf-tieng-viet.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-12">12 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="tu-arxiv-den-pdf-tieng-viet.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.25110758">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3)</p>
+<p class="abstract">Tác giả: S.S. DUYMT (Tường thuật từ phiên thực hành ngày 11/12/2026; Bản 2.0, ngày 12/12/2026)</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Tài liệu hướng dẫn thực hành dài 17 trang (trang bìa, 2 trang mục lục, 13 trang nội dung gồm 12 mục chi tiết cùng gợi ý phim tham khảo cho lớp học và danh mục 8 tài liệu tham khảo) này cung cấp quy trình từng bước trên máy Mac (macOS) cho người chưa từng dùng Terminal để dịch một bài báo toán học từ mã nguồn TeX trên arXiv sang tiếng Việt và biên dịch lại thành tệp PDF hoàn chỉnh. Quy trình phối hợp ba công cụ: Codex CLI (trợ lý lập trình của OpenAI chạy trong Terminal), Rosettex (công cụ dịch tài liệu TeX của Nguyễn Kim Huy, bản fork đối chiếu của Mai Thế Duy, chạy như máy chủ MCP cục bộ) và bộ biên dịch TeX Live. Toàn bộ thông số, đường dẫn và nhật ký đều được tường thuật từ phiên thực hành thực tế ngày 11/12/2026 với ca chạy thử Swin Transformer (arXiv:2103.14030, 130/130 đoạn) và ca chính bài báo toán học của Christoph Bandt và Helena Peña (arXiv:1512.02049v3, 79/79 đoạn trong 9 phút 48 giây).</p>
+<p class="abstract">Nội dung hướng dẫn được thiết kế trực quan theo lộ trình sáu bước kèm hướng dẫn tùy biến, xử lý lỗi và mã nguồn LaTeX tái sử dụng:</p>
+<p class="abstract">• Tổng quan, chuẩn bị và làm quen Terminal (Mục 1–2): Trình bày kiến trúc tổng thể (arXiv → Codex → Rosettex → TeX Live → PDF tiếng Việt), bảng lộ trình sáu bước kèm dấu hiệu hoàn thành, danh sách kiểm tra trước khi bắt đầu (macOS, Internet, tài khoản ChatGPT không cần API key), quy ước đọc các hộp màu trong tài liệu và hướng dẫn làm quen Terminal trong 5 phút (mở Spotlight, hiểu dấu nhắc %, thư mục ~, tổ hợp phím dừng Control + C và phím Esc trong Codex).</p>
+<p class="abstract">• Cài đặt môi trường và kết nối Codex với Rosettex (Mục 3–6, Bước 1–4): Hướng dẫn tuần tự cài trình quản lý gói uv của Astral để cô lập môi trường Python (Bước 1); cài đặt Rosettex 1.0.10 từ PyPI, chạy rosettex setup nhận diện TeX Live 2026 và rosettex doctor kiểm tra 15/15 cấu hình ngôn ngữ gồm tiếng Việt (Bước 2); cài Codex CLI, tìm đường dẫn rosettex-mcp và đăng ký máy chủ MCP qua lệnh codex mcp add (Bước 3); cuối cùng khởi tạo thư mục làm việc ~/Documents/Rosettex, đăng nhập ChatGPT và gọi công cụ MCP doctor ngay trong Codex để xác nhận kết nối (Bước 4).</p>
+<p class="abstract">• Dịch bài báo Bandt–Peña, nhật ký chạy thật và đối chiếu toán học (Mục 7–8, Bước 5–6): Giải thích cấu trúc mã arXiv:1512.02049v3 (nhấn mạnh việc giữ hậu tố phiên bản v3), cung cấp nguyên văn prompt điều khiển Codex và phân tích tác dụng từng câu lệnh (ép dùng MCP, dựng lại từ TeX, giữ công thức, cố định 4 thuật ngữ gồm “độ đo tự đồng dạng”, “toán tử chuyển”, “phổ”, “hàm riêng đa thức”, tự chạy check/sửa lỗi và xuất PDF). Phần nhật ký thực tế ghi lại quá trình Rosettex tạo bảng thuật ngữ terms.md, sửa needs_repair tới khi đạt 79/79 đoạn không lỗi và dựng PDF không tràn khung. Bước 6 hướng dẫn mở thư mục kết quả, hiểu cấu trúc thư mục -work, mẹo đổi thuật ngữ đồng bộ và danh sách rà soát nội dung toán học song song với bản tiếng Anh (định lý, giả thiết, lượng từ “với mọi”/“tồn tại”, chiều bất đẳng thức, đánh số phương trình–trích dẫn).</p>
+<p class="abstract">• Dịch bài báo tùy chọn, xử lý sự cố, tra cứu nhanh và gói LaTeX hướng dẫn (Mục 9–12): Cung cấp mẫu prompt dùng lại cho bài báo bất kỳ, nguyên tắc chọn 3–8 thuật ngữ cốt lõi và hướng dẫn xử lý khi chỉ có tệp PDF (dùng Option + Command + C lấy đường dẫn, lưu ý PDF scan cần OCR trước). Mục 10–11 tổng hợp bảng xử lý vướng mắc thường gặp (kể cả cách cài bản fork maitheduy/rosettex từ GitHub bằng uv tool install --force), bảng lệnh tra cứu nhanh và bảng phím tắt. Mục 12 hướng dẫn biên dịch chính tài liệu hướng dẫn này bằng XeLaTeX/BibTeX (hoặc latexmk) với bộ phông sẵn có trong TeX Live và liệt kê các môi trường LaTeX của gói rosettex-guide.sty để cộng đồng tái sử dụng, khép lại bằng gợi ý thảo luận lớp học qua bộ phim The Man Who Knew Infinity.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Sinh viên, học viên cao học và giảng viên toán học hoặc khoa học–kỹ thuật dùng máy Mac muốn đọc nhanh bài báo arXiv bằng tiếng Việt mà vẫn giữ nguyên công thức, đánh số định lý và bố cục LaTeX</p>
+<p class="abstract">• Người mới chưa từng sử dụng Terminal cần tài liệu cầm tay chỉ việc rõ từng lệnh, kết quả mong đợi và cách khắc phục lỗi khi cài uv, Rosettex và Codex CLI</p>
+<p class="abstract">• Giảng viên, người hướng dẫn nhóm học thuật (có thể in phát cho cả nhóm thực hành) hoặc tác giả tài liệu kỹ thuật muốn tái sử dụng gói định dạng rosettex-guide.sty</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Dịch bài báo arXiv; Rosettex; Codex CLI; MCP Server; TeX Live; XeLaTeX; uv; macOS Terminal; Dịch thuật toán học; Bộ thuật ngữ terms.md; arXiv:1512.02049v3; Bandt và Peña; Hướng dẫn thực hành; S.S. DUYMT</p>
+<p class="abstract">---</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: From arXiv to Vietnamese PDF: Step-by-Step Mathematical Paper Translation Using Codex and Rosettex on macOS (From a Clean Machine to a Rebuilt PDF)</p>
+<p class="abstract">Author: S.S. DUYMT (Report from the December 11, 2026 Practice Session; Version 2.0, December 12, 2026)</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 17-page hands-on macOS guide (comprising a cover page, two-page table of contents, 13 content pages across 12 structured sections, a classroom film prompt, and eight references) provides a beginner-friendly, zero-Terminal-experience walkthrough for translating English arXiv mathematics papers into Vietnamese and recompiling them into publication-grade PDFs directly from TeX source—preserving equations, theorem numbering, figures, and citations. The workflow orchestrates OpenAI&#x27;s Codex CLI in Terminal, Rosettex (developed by Nguyễn Kim Huy, with Mai Thế Duy&#x27;s GitHub fork referenced for comparison) operating as a local Model Context Protocol (MCP) server, and TeX Live. Every command, output, and log is documented from a real December 11, 2026 practice session using Rosettex 1.0.10, covering a dry run on Swin Transformer (arXiv:2103.14030, 130/130 segments) and a full mathematical case study on Christoph Bandt and Helena Peña&#x27;s paper (arXiv:1512.02049v3, 79/79 segments compiled with zero overfull boxes in 9 minutes 48 seconds).</p>
+<p class="abstract">The manual guides readers through a six-step pipeline alongside customization templates, troubleshooting, and reusable LaTeX source documentation:</p>
+<p class="abstract">• Overview, Preparation, and 5-Minute Terminal Primer (Sections 1–2): Explains the end-to-end architecture (arXiv → Codex → Rosettex → TeX Live → Vietnamese PDF), summarizes the six-step milestone checklist, lists prerequisites (macOS, Internet, ChatGPT account without an API key), defines color-coded callout boxes, and introduces essential Terminal navigation (Spotlight, `%` prompt, `~` home path, `Control + C`, and `Esc` inside Codex).</p>
+<p class="abstract">• Installing Tools and Connecting Codex to Rosettex (Sections 3–6, Steps 1–4): Walks through installing Astral&#x27;s `uv` package manager for isolated Python tooling (Step 1); installing Rosettex 1.0.10 from PyPI, running `rosettex setup` to detect TeX Live 2026, and verifying 15/15 language configurations including Vietnamese via `rosettex doctor` (Step 2); installing Codex CLI, locating `rosettex-mcp`, and registering it via `codex mcp add` (Step 3); and launching `codex` inside `~/Documents/Rosettex`, signing in with ChatGPT, and invoking MCP `doctor` inside Codex (Step 4).</p>
+<p class="abstract">• Translating Bandt–Peña, Execution Log, and Mathematical Proofreading (Sections 7–8, Steps 5–6): Unpacks arXiv ID versioning (`1512.02049v3`), presents the exact Codex prompt with a clause-by-clause rationale (enforcing MCP tool use, TeX-source reconstruction, fixed terminology for &quot;self-similar measure,&quot; &quot;transfer operator,&quot; &quot;spectrum,&quot; and &quot;polynomial eigenfunction,&quot; iterative `check`/repair, and explicit output path), and chronicles the actual log (`terms.md`, `out/01.txt`, resolving `needs_repair` to 79/79 segments, ending at `state: done, stage: built`). Step 6 explains the `-work` folder structure, global glossary updates, and essential human mathematical verification (checking theorem hypotheses, quantifiers, inequality directions, and numbering against the English original).</p>
+<p class="abstract">• Custom Papers, Troubleshooting, Quick Reference, and Guide Styling Package (Sections 9–12): Provides a reusable prompt template, guidance on selecting 3–8 core glossary terms, and PDF-only translation instructions (using `Option + Command + C`, noting OCR is needed for scanned PDFs). Sections 10–11 compile a troubleshooting table (including installing the `maitheduy/rosettex` GitHub fork via `uv tool install --force`), a quick-reference command cheat sheet, and a macOS/Codex shortcut table. Section 12 documents how to compile the manual itself with XeLaTeX/BibTeX or `latexmk`, details TeX Live font fallbacks, lists the custom environments of `rosettex-guide.sty` for creating future guides, and suggests a classroom seminar discussion anchored in the film The Man Who Knew Infinity.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Students, graduate researchers, and mathematics or STEM lecturers on macOS wishing to read arXiv papers rapidly in Vietnamese while preserving mathematical typesetting and equation numbering</p>
+<p class="abstract">• Command-line beginners seeking an explicit, error-resilient walkthrough with expected outputs for `uv`, Rosettex, and Codex CLI</p>
+<p class="abstract">• Study-group leaders or technical authors interested in running workshops or reusing the `rosettex-guide.sty` LaTeX template</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">arXiv Paper Translation; Rosettex; Codex CLI; MCP Server; TeX Live; XeLaTeX; uv; macOS Terminal; Mathematical Translation; Terminology Glossary; arXiv:1512.02049v3; Bandt and Peña; Practical Guide; S.S. DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Dịch bài báo arXiv</li><li>Rosettex</li><li>Codex CLI</li><li>MCP Server</li><li>TeX Live</li><li>XeLaTeX</li><li>uv</li><li>macOS Terminal</li><li>Dịch thuật toán học</li><li>Bộ thuật ngữ terms.md</li><li>arXiv:1512.02049v3</li><li>Bandt và Peña</li><li>Hướng dẫn thực hành</li><li>S.S. DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). TỪ ARXIV ĐẾN PDF TIẾNG VIỆT — Dịch bài báo toán học bằng Codex và Rosettex — từng bước, từ máy trắng đến tệp PDF (Hướng dẫn thực hành trên Mac · Ca thực hành: Christoph Bandt và Helena Peña, arXiv:1512.02049v3). Zenodo. <a href="https://doi.org/10.5281/zenodo.25110758">https://doi.org/10.5281/zenodo.25110758</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/25110758">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.25110758">10.5281/zenodo.25110758</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.25110757">10.5281/zenodo.25110757</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/25110758">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="tu-arxiv-den-pdf-tieng-viet.pdf">tu-arxiv-den-pdf-tieng-viet.pdf</a><br><span class="note">146,3 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

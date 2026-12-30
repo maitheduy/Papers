@@ -1,0 +1,178 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0) | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24781354/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tên tài liệu: Bài 3: Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)">
+  <meta name="citation_title" content="Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/03">
+  <meta name="citation_doi" content="10.5281/zenodo.24781354">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24781354/Bai3-Neighbor-Graph-Finite-Type-LaTeX.pdf">
+  <meta name="citation_keywords" content="Đồ thị lân cận; Neighbor Graph; Finite Type; Infinite Type; Bandt–Mesing; Ánh xạ hàng xóm; Automaton hữu hạn; Ngôn ngữ chính quy; Điều kiện tập mở (OSC); Cấu trúc Graph-Directed; Số chiều biên; Twindragon; Ví dụ Kenyon; Post-critically Finite; Hình học Fractal; S.S DUYMT">
+  <meta name="DC.title" content="Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-03">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24781354">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24781354/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24781354/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24781354/",
+  "name": "Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)",
+  "headline": "Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Bài 3: Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0) Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Tài liệu chuyên khảo gồm 13 trang này (gồm Mục lục, 12 mục nội dung và 23 tài liệu tham khảo) là Bài 3 trong chuỗi tài liệu bổ trợ thuộc Chương trình nghiên cứu Tiling trong Hình học Fractal (nối tiếp Bài 1 về Tọa độ Barycentric, DOI 10.5281/zenodo.24777873, và Bài 2 về Điều kiện Tập mở OSC, DOI 10.5281/zenodo.24780399). Nếu Bài 1 cung cấp ngôn ngữ tọa độ và Bài 2 cung cấp luật tách rời, thì Bài 3 dựng nên “cỗ máy tính toán”: đồ thị lân cận (neighbor graph) của Bandt và Mesing (2009), biến các câu hỏi hình học về một tập fractal vô hạn thành bài toán tổ hợp và ngôn ngữ chính quy trên một automaton hữu hạn: • Từ Họ Bandt–Graf đến Đồ thị Lân cận và Thuật toán Số học Chính xác (Mục 1–5): 1. Chuẩn hóa cặp mảnh và Phép đệ quy sinh hàng xóm: Định nghĩa ánh xạ hàng xóm $h = f_{\\mathbf{i}}^{-1} f_{\\mathbf{j}}$ (F_i ∩ F_j ≠ ∅) và phép đệ quy $\\Phi_{kl}(h) = f_k^{-1} h f_l$ (Mệnh đề 2.2 cho thấy đồng dạng cùng tỉ số sinh đẳng cự; cùng ma trận tuyến tính sinh tịnh tiến). 2. Định lý Khớp Hàng xóm Thật và Đọc OSC: Chứng minh bổ đề chặn $|h(0)| \\le 2b$ (Bổ đề 3.1), bổ đề khoảng cách tăng theo cấp số nhân (Bổ đề 3.2) và Định lý 3.4 (một ánh xạ sinh từ id nằm trong đồ thị $\\mathcal{G}$ sau khi lọc nhánh cụt khi và chỉ khi $F \\cap h(F) \\neq \\emptyset$), dẫn tới Hệ quả 3.5: với tập finite type, OSC đúng khi và chỉ khi không có cạnh nào của $\\mathcal{G}$ quay về gốc id. 3. Thuật toán 6 bước và Thí nghiệm Python: Trình bày quy trình dựng $\\mathcal{G}$ bắt buộc dùng số học chính xác (lưu vectơ tịnh tiến trong $\\mathbb{Z}$-module hoặc ma trận tọa độ barycentric để kiểm tra chính xác đẳng thức $g = \\mathrm{id}$). Kiểm chứng trên tam giác Sierpiński, Hexagasket, hai hình vuông “đi ngược từ đồ thị ra IFS” của Bandt–Mesing (một trường hợp phân nhánh vô hạn với $\\lambda = \\frac{1+i}{2}\\tau$ có biên Cantor; một trường hợp có trùng khít $f_{211} = f_{133}$ không thỏa OSC với $d \\approx 1.85$), và twindragon (6 đỉnh ngoài id, bán kính phổ $\\rho \\approx 1.695621$ bằng nghiệm thực của $x^3 - x^2 - 2 = 0$, khớp chính xác số chiều biên $2\\log\\rho/\\log 2 \\approx 1.523627$). • Ngôn ngữ Chính quy, Số chiều Biên và Phân loại Topo Biên của Tile (Mục 6–7): 1. Đồng nhất địa chỉ như Automaton hữu hạn: Trình bày Định lý 6.1 (các cặp địa chỉ trùng điểm $\\pi(\\mathbf{s}) = \\pi(\\mathbf{t})$ lập thành một ngôn ngữ chính quy trên bảng chữ $S^2$ được chấp nhận bởi automaton $\\mathcal{G}$) và Định lý 6.2 (ngôn ngữ chính quy $L_h$ của từng tập biên $F \\cap h(F)$). 2. Cấu trúc Graph-Directed và Số chiều Biên: Dẫn ra công thức Mauldin–Williams cho số chiều Hausdorff của biên $\\dim_{\\mathrm{H}}(F \\cap h(F)) = \\frac{\\log \\rho(M)}{-\\log r}$ (minh họa qua tam giác tự affine 30–60–90 và biên twindragon). 3. Phân loại Đỉnh và Bài toán Tile có phải Đĩa không: Phân biệt chu trình terminal với chu trình bội và ba loại đỉnh (terminal → biên hữu hạn; intermediate → biên vô hạn đếm được; multiple → biên không đếm được — Định lý 7.2); đặc trưng tập post-critically finite (Kigami) qua chu trình terminal (Mệnh đề 7.3); và tóm tắt tiêu chuẩn ngôn ngữ chính quy của Bandt–Mesing để máy tính tự kiểm tra một tile phẳng (như reptile tinh thể học của Gelbrich) có đồng phôi với đĩa hay không. • Biên giới Infinite Type, Đính chính Học thuật cho Bài 1–2, Dòng thời gian và Bài tập Nghiên cứu (Mục 8–12): 1. Hai khái niệm finite type và Thí nghiệm trên Ví dụ Kenyon: Phân biệt khái niệm rộng của Ngai–Wang / Lau–Ngai với khái niệm chặt của Bandt–Mesing. Thử nghiệm thuật toán chính xác $\\mathbb{Q} + \\mathbb{Q}t$ tới độ sâu 12 trên lưới vuông $3\\times 3$ dịch cột thứ ba của Kenyon: $t = \\frac{1}{2}$ dừng ở 12 đỉnh (finite type), còn $t = \\sqrt{2}-1$ và $t = 1/\\sqrt{5}$ tăng tuyến tính lên 122 và 126 ứng viên (infinite type). 2. Đính chính khoa học cho Bài 1 và Bài 2: Thẳng thắn đính chính nhận định ở Bài 1–2 rằng ví dụ 1D của Bandt–Graf với $c$ vô tỉ ($1 \u003c c \u003c 2$) là “mầm của infinite type” — thực tế ba mảnh rời nhau hoàn toàn nên đồ thị lân cận tầm thường (finite type); hiện tượng Bandt–Graf chỉ ra là tính không rời rạc của nhóm sinh bởi $\\mathcal{F}$, còn ví dụ đúng cho infinite type theo Bandt–Mesing là ví dụ của Kenyon. 3. Dòng thời gian 1936–2026, Góc Điện ảnh và 5 Bài tập Nghiên cứu: Hệ thống hóa tiến trình từ Turing (1936), Hutchinson (1981), Thurston (1990), Bandt–Graf (1992), Kenyon (1995), Ngai–Wang (2001), Bandt–Mesing (2009) đến Bandt (2023) và Bandt–Barnsley (2024); kèm 4 phim thảo luận (The Imitation Game, N Is a Number, The Colours of Infinity, Dimensions) và 5 bài tập nghiên cứu từ tự tay tính đến bài toán mở về “đồ thị tự đồng dạng” mô tả $\\mathcal{G}$ khi $t$ vô tỉ. Tài liệu kết lại bằng triển vọng của toàn chương trình nghiên cứu: khi finite type trao cho ta cỗ máy automaton hữu hạn để đọc toàn bộ câu chuyện của một…",
+  "keywords": [
+    "Đồ thị lân cận",
+    "Neighbor Graph",
+    "Finite Type",
+    "Infinite Type",
+    "Bandt–Mesing",
+    "Ánh xạ hàng xóm",
+    "Automaton hữu hạn",
+    "Ngôn ngữ chính quy",
+    "Điều kiện tập mở (OSC)",
+    "Cấu trúc Graph-Directed",
+    "Số chiều biên",
+    "Twindragon",
+    "Ví dụ Kenyon",
+    "Post-critically Finite",
+    "Hình học Fractal",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24781354"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24781354",
+    "https://zenodo.org/records/24781354"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24781354/Bai3-Neighbor-Graph-Finite-Type-LaTeX.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-03">03 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Bai3-Neighbor-Graph-Finite-Type-LaTeX.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24781354">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Bài 3: Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Tài liệu chuyên khảo gồm 13 trang này (gồm Mục lục, 12 mục nội dung và 23 tài liệu tham khảo) là Bài 3 trong chuỗi tài liệu bổ trợ thuộc Chương trình nghiên cứu Tiling trong Hình học Fractal (nối tiếp Bài 1 về Tọa độ Barycentric, DOI 10.5281/zenodo.24777873, và Bài 2 về Điều kiện Tập mở OSC, DOI 10.5281/zenodo.24780399). Nếu Bài 1 cung cấp ngôn ngữ tọa độ và Bài 2 cung cấp luật tách rời, thì Bài 3 dựng nên “cỗ máy tính toán”: đồ thị lân cận (neighbor graph) của Bandt và Mesing (2009), biến các câu hỏi hình học về một tập fractal vô hạn thành bài toán tổ hợp và ngôn ngữ chính quy trên một automaton hữu hạn:</p>
+<p class="abstract">• Từ Họ Bandt–Graf đến Đồ thị Lân cận và Thuật toán Số học Chính xác (Mục 1–5):</p>
+<p class="abstract">1. Chuẩn hóa cặp mảnh và Phép đệ quy sinh hàng xóm: Định nghĩa ánh xạ hàng xóm $h = f_{\mathbf{i}}^{-1} f_{\mathbf{j}}$ (F_i ∩ F_j ≠ ∅) và phép đệ quy $\Phi_{kl}(h) = f_k^{-1} h f_l$ (Mệnh đề 2.2 cho thấy đồng dạng cùng tỉ số sinh đẳng cự; cùng ma trận tuyến tính sinh tịnh tiến).</p>
+<p class="abstract">2. Định lý Khớp Hàng xóm Thật và Đọc OSC: Chứng minh bổ đề chặn $|h(0)| \le 2b$ (Bổ đề 3.1), bổ đề khoảng cách tăng theo cấp số nhân (Bổ đề 3.2) và Định lý 3.4 (một ánh xạ sinh từ id nằm trong đồ thị $\mathcal{G}$ sau khi lọc nhánh cụt khi và chỉ khi $F \cap h(F) \neq \emptyset$), dẫn tới Hệ quả 3.5: với tập finite type, OSC đúng khi và chỉ khi không có cạnh nào của $\mathcal{G}$ quay về gốc id.</p>
+<p class="abstract">3. Thuật toán 6 bước và Thí nghiệm Python: Trình bày quy trình dựng $\mathcal{G}$ bắt buộc dùng số học chính xác (lưu vectơ tịnh tiến trong $\mathbb{Z}$-module hoặc ma trận tọa độ barycentric để kiểm tra chính xác đẳng thức $g = \mathrm{id}$). Kiểm chứng trên tam giác Sierpiński, Hexagasket, hai hình vuông “đi ngược từ đồ thị ra IFS” của Bandt–Mesing (một trường hợp phân nhánh vô hạn với $\lambda = \frac{1+i}{2}\tau$ có biên Cantor; một trường hợp có trùng khít $f_{211} = f_{133}$ không thỏa OSC với $d \approx 1.85$), và twindragon (6 đỉnh ngoài id, bán kính phổ $\rho \approx 1.695621$ bằng nghiệm thực của $x^3 - x^2 - 2 = 0$, khớp chính xác số chiều biên $2\log\rho/\log 2 \approx 1.523627$).</p>
+<p class="abstract">• Ngôn ngữ Chính quy, Số chiều Biên và Phân loại Topo Biên của Tile (Mục 6–7):</p>
+<p class="abstract">1. Đồng nhất địa chỉ như Automaton hữu hạn: Trình bày Định lý 6.1 (các cặp địa chỉ trùng điểm $\pi(\mathbf{s}) = \pi(\mathbf{t})$ lập thành một ngôn ngữ chính quy trên bảng chữ $S^2$ được chấp nhận bởi automaton $\mathcal{G}$) và Định lý 6.2 (ngôn ngữ chính quy $L_h$ của từng tập biên $F \cap h(F)$).</p>
+<p class="abstract">2. Cấu trúc Graph-Directed và Số chiều Biên: Dẫn ra công thức Mauldin–Williams cho số chiều Hausdorff của biên $\dim_{\mathrm{H}}(F \cap h(F)) = \frac{\log \rho(M)}{-\log r}$ (minh họa qua tam giác tự affine 30–60–90 và biên twindragon).</p>
+<p class="abstract">3. Phân loại Đỉnh và Bài toán Tile có phải Đĩa không: Phân biệt chu trình terminal với chu trình bội và ba loại đỉnh (terminal → biên hữu hạn; intermediate → biên vô hạn đếm được; multiple → biên không đếm được — Định lý 7.2); đặc trưng tập post-critically finite (Kigami) qua chu trình terminal (Mệnh đề 7.3); và tóm tắt tiêu chuẩn ngôn ngữ chính quy của Bandt–Mesing để máy tính tự kiểm tra một tile phẳng (như reptile tinh thể học của Gelbrich) có đồng phôi với đĩa hay không.</p>
+<p class="abstract">• Biên giới Infinite Type, Đính chính Học thuật cho Bài 1–2, Dòng thời gian và Bài tập Nghiên cứu (Mục 8–12):</p>
+<p class="abstract">1. Hai khái niệm finite type và Thí nghiệm trên Ví dụ Kenyon: Phân biệt khái niệm rộng của Ngai–Wang / Lau–Ngai với khái niệm chặt của Bandt–Mesing. Thử nghiệm thuật toán chính xác $\mathbb{Q} + \mathbb{Q}t$ tới độ sâu 12 trên lưới vuông $3\times 3$ dịch cột thứ ba của Kenyon: $t = \frac{1}{2}$ dừng ở 12 đỉnh (finite type), còn $t = \sqrt{2}-1$ và $t = 1/\sqrt{5}$ tăng tuyến tính lên 122 và 126 ứng viên (infinite type).</p>
+<p class="abstract">2. Đính chính khoa học cho Bài 1 và Bài 2: Thẳng thắn đính chính nhận định ở Bài 1–2 rằng ví dụ 1D của Bandt–Graf với $c$ vô tỉ ($1 &lt; c &lt; 2$) là “mầm của infinite type” — thực tế ba mảnh rời nhau hoàn toàn nên đồ thị lân cận tầm thường (finite type); hiện tượng Bandt–Graf chỉ ra là tính không rời rạc của nhóm sinh bởi $\mathcal{F}$, còn ví dụ đúng cho infinite type theo Bandt–Mesing là ví dụ của Kenyon.</p>
+<p class="abstract">3. Dòng thời gian 1936–2026, Góc Điện ảnh và 5 Bài tập Nghiên cứu: Hệ thống hóa tiến trình từ Turing (1936), Hutchinson (1981), Thurston (1990), Bandt–Graf (1992), Kenyon (1995), Ngai–Wang (2001), Bandt–Mesing (2009) đến Bandt (2023) và Bandt–Barnsley (2024); kèm 4 phim thảo luận (The Imitation Game, N Is a Number, The Colours of Infinity, Dimensions) và 5 bài tập nghiên cứu từ tự tay tính đến bài toán mở về “đồ thị tự đồng dạng” mô tả $\mathcal{G}$ khi $t$ vô tỉ.</p>
+<p class="abstract">Tài liệu kết lại bằng triển vọng của toàn chương trình nghiên cứu: khi finite type trao cho ta cỗ máy automaton hữu hạn để đọc toàn bộ câu chuyện của một fractal vô hạn, thách thức tiếp theo ở vùng infinite type là tìm ra “cách kể hữu hạn mới” cho những đồ thị vô hạn.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Sinh viên đại học, học viên cao học, nghiên cứu sinh ngành Toán học (Hình học Fractal, Hệ động lực, Tô-pô, Lý thuyết Đồ thị) và Khoa học máy tính lý thuyết (Automata, Ngôn ngữ hình thức)</p>
+<p class="abstract">• Các nhà nghiên cứu về Iterated Function Systems (IFS), self-affine tilings, finite type / infinite type fractals, post-critically finite fractals và thuật toán tính số chiều biên</p>
+<p class="abstract">• Giảng viên toán – tin học muốn sử dụng bài giảng kết hợp chứng minh chặt chẽ, cài đặt số học chính xác (Python fractions.Fraction), bài tập nghiên cứu và góc điện ảnh về Alan Turing – Paul Erdős</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Đồ thị lân cận; Neighbor Graph; Finite Type; Infinite Type; Bandt–Mesing; Ánh xạ hàng xóm; Automaton hữu hạn; Ngôn ngữ chính quy; Điều kiện tập mở (OSC); Cấu trúc Graph-Directed; Số chiều biên; Twindragon; Ví dụ Kenyon; Post-critically Finite; Hình học Fractal; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Part 3: Neighbor Graphs and Finite Type — When an Infinite Fractal Is Narrated by a Finite Automaton (Supplementary Note — Tiling in Fractal Geometry Research Programme, Version 1.0)</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 13-page monograph (comprising a table of contents, 12 structured sections, and 23 references) is Part 3 of the supplementary series in the Tiling in Fractal Geometry research programme (following Part 1 on Barycentric Coordinates, DOI 10.5281/zenodo.24777873, and Part 2 on the Open Set Condition, DOI 10.5281/zenodo.24780399). Where Part 1 supplied the coordinate language and Part 2 established the separation law, Part 3 builds the computational engine: the neighbor graph ($\mathcal{G}$) of Bandt and Mesing (2009), converting geometric questions about infinite fractals into finite, machine-decidable problems in combinatorics and regular languages:</p>
+<p class="abstract">• From the Bandt–Graf Family to Neighbor Graphs and Exact-Arithmetic Algorithms (Sections 1–5):</p>
+<p class="abstract">1. Pair Normalization and Recursive Neighbor Generation: Defines neighbor maps $h = f_{\mathbf{i}}^{-1} f_{\mathbf{j}}$ (F_i ∩ F_j ≠ ∅) and the inner-automorphism recursion $\Phi_{kl}(h) = f_k^{-1} h f_l$ (Proposition 2.2: equal similarity ratios yield isometries; shared linear parts yield translations).</p>
+<p class="abstract">2. True-Neighbor Characterization and Reading OSC: Proves the bounding lemma $|h(0)| \le 2b$ (Lemma 3.1), exponential separation growth (Lemma 3.2), and Theorem 3.4—showing that after pruning vertices without infinite paths, the vertices of $\mathcal{G}$ are precisely the true neighbors satisfying $F \cap h(F) \neq \emptyset$—yielding Corollary 3.5: for finite-type sets, OSC holds iff no edge in $\mathcal{G}$ returns to id.</p>
+<p class="abstract">3. Six-Step Algorithm and Python Verification: Details an exact-arithmetic construction pipeline (storing translations in $\mathbb{Z}$-modules or barycentric integer-column-sum matrices to avoid floating-point errors on the equality test $g = \mathrm{id}$). Verifies results on the Sierpiński triangle, Hexagasket, Bandt–Mesing’s inverse-designed squares (infinite-branching Cantor boundaries at $\lambda = \frac{1+i}{2}\tau$, and a finite-type non-OSC exact-overlap square $f_{211} = f_{133}$ with $d \approx 1.85$), and the twindragon (6 non-root vertices, spectral radius $\rho \approx 1.695621$ solving $x^3 - x^2 - 2 = 0$, matching $\dim_{\mathrm{H}} \partial T = 2\log\rho/\log 2 \approx 1.523627$).</p>
+<p class="abstract">• Regular Languages, Boundary Dimension, and Topological Classification (Sections 6–7):</p>
+<p class="abstract">1. Address Identification as a Finite Automaton: Presents Theorem 6.1 (equivalent address pairs $\pi(\mathbf{s}) = \pi(\mathbf{t})$ form a regular language over $S^2$ accepted by the finite automaton $\mathcal{G}$) and Theorem 6.2 (boundary addresses $F \cap h(F)$ form regular languages $L_h$).</p>
+<p class="abstract">2. Graph-Directed Structure and Boundary Dimension: Derives the Mauldin–Williams boundary dimension $\dim_{\mathrm{H}}(F \cap h(F)) = \frac{\log \rho(M)}{-\log r}$ (illustrated on Bandt–Mesing’s 30–60–90 self-affine triangle and the twindragon boundary).</p>
+<p class="abstract">3. Vertex/Cycle Taxonomy and Disk-Homeomorphism Testing: Classifies cycles (terminal vs. multiple) and vertices (terminal → finite boundary; intermediate → countably infinite; multiple → uncountable, Theorem 7.2); characterizes post-critically finite (Kigami) attractors via terminal cycles (Proposition 7.3); and summarizes Bandt–Mesing’s regular-language decision procedure for testing whether a planar tile (such as Gelbrich’s crystallographic reptiles) is homeomorphic to a disk.</p>
+<p class="abstract">• The Infinite Type Frontier, Academic Erratum to Parts 1–2, Timeline, and Research Exercises (Sections 8–12):</p>
+<p class="abstract">1. Two Notions of Finite Type and Kenyon’s Shifted Square Experiment: Contrasts Ngai–Wang / Lau–Ngai’s equivalence-class finite type with Bandt–Mesing’s stricter graph-finiteness criterion. Runs exact $\mathbb{Q} + \mathbb{Q}t$ arithmetic to depth 12 on Kenyon’s $3 \times 3$ square with vertically shifted third column: $t = \frac{1}{2}$ halts at 12 vertices (finite type), whereas irrational $t = \sqrt{2}-1$ and $t = 1/\sqrt{5}$ grow linearly to 122 and 126 candidates (infinite type).</p>
+<p class="abstract">2. Explicit Erratum to Parts 1 and 2: Candidly corrects an imprecise remark in Parts 1–2 that described Bandt–Graf’s 1D irrational-$c$ example ($1 &lt; c &lt; 2$) as an “infinite-type seed”—in fact its three pieces are completely disjoint, giving a trivial finite-type neighbor graph; Bandt–Graf demonstrated non-discreteness of the group generated by all $\mathcal{F}$ maps, whereas Kenyon’s construction provides the true Bandt–Mesing infinite-type example.</p>
+<p class="abstract">3. Historical Timeline (1936–2026), Cinema Corner, and Five Research Exercises: Maps milestones from Turing (1936), Hutchinson (1981), Thurston (1990), Bandt–Graf (1992), Kenyon (1995), Ngai–Wang (2001), and Bandt–Mesing (2009) to Bandt (2023) and Bandt–Barnsley (2024); pairs four films (The Imitation Game, N Is a Number, The Colours of Infinity, Dimensions) with discussion prompts; and closes with five progressive research exercises culminating in an open problem on “self-similar graphs” describing infinite-type neighbor graphs for irrational parameters.</p>
+<p class="abstract">The monograph concludes by framing the programme’s next horizon: while finite-type fractals let a finite automaton tell the full story of an infinite object, the challenge in infinite type is inventing a new finite way to tell that same story.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Undergraduate and graduate students and researchers in Mathematics (Fractal Geometry, Dynamical Systems, Topology, Graph Theory) and Theoretical Computer Science (Automata Theory, Formal Languages)</p>
+<p class="abstract">• Specialists in Iterated Function Systems (IFS), self-affine tilings, finite-type / infinite-type fractals, post-critically finite sets, and algorithmic boundary-dimension computation</p>
+<p class="abstract">• Instructors and seminar leaders integrating analytical proofs, exact-arithmetic programming experiments (Python fractions.Fraction), open research exercises, and mathematical cinema (Alan Turing, Paul Erdős)</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Neighbor Graph; Finite Type; Infinite Type; Bandt–Mesing; Neighbor Maps; Finite Automaton; Regular Language; Open Set Condition (OSC); Graph-Directed Construction; Boundary Hausdorff Dimension; Twindragon; Kenyon Shifted Square; Post-Critically Finite; Fractal Geometry; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Đồ thị lân cận</li><li>Neighbor Graph</li><li>Finite Type</li><li>Infinite Type</li><li>Bandt–Mesing</li><li>Ánh xạ hàng xóm</li><li>Automaton hữu hạn</li><li>Ngôn ngữ chính quy</li><li>Điều kiện tập mở (OSC)</li><li>Cấu trúc Graph-Directed</li><li>Số chiều biên</li><li>Twindragon</li><li>Ví dụ Kenyon</li><li>Post-critically Finite</li><li>Hình học Fractal</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Đồ thị lân cận và Finite Type — Khi một fractal vô hạn được kể lại bằng một automaton hữu hạn (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.24781354">https://doi.org/10.5281/zenodo.24781354</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24781354">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24781354">10.5281/zenodo.24781354</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24781353">10.5281/zenodo.24781353</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24781354">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Bai3-Neighbor-Graph-Finite-Type-LaTeX.pdf">Bai3_Neighbor_Graph_Finite_Type_LaTeX.pdf</a><br><span class="note">162,6 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

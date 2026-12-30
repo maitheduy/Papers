@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System Prompt cho AI Agent: SBBS 3.0 Compliant | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/23632847/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tài liệu &quot;System Prompt cho AI Agent: SBBS 3.0 Compliant&quot; là bản hướng dẫn thực thi (executable protocol) và phụ lục kỹ thuật của Tuyên ngôn SBBS 3.0, do tác giả S.S. DuyMT biên soạn. Đây là công cụ cốt lõi để chuyển hóa các nguyên tắc kiến trúc trừu tượng thành một &quot;bộ gen&quot; kỷ luật mà các AI Agent…">
+  <meta name="citation_title" content="System Prompt cho AI Agent: SBBS 3.0 Compliant">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/10/25">
+  <meta name="citation_doi" content="10.5281/zenodo.23632847">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/23632847/SBBS3-0-for-AI-Agent.pdf">
+  <meta name="citation_keywords" content="SBBS 3.0, System Prompt, AI Agent, Software Architecture, Composable Intelligence, Human-in-the-Loop, Smart Box, Contract-First, Cursor Rules, AI Coding Assistant, S.S. DuyMT.">
+  <meta name="DC.title" content="System Prompt cho AI Agent: SBBS 3.0 Compliant">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-10-25">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.23632847">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/23632847/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/23632847/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/23632847/",
+  "name": "System Prompt cho AI Agent: SBBS 3.0 Compliant",
+  "headline": "System Prompt cho AI Agent: SBBS 3.0 Compliant",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-10-25",
+  "dateModified": "2026-10-25",
+  "inLanguage": "vi",
+  "abstract": "Tài liệu \"System Prompt cho AI Agent: SBBS 3.0 Compliant\" là bản hướng dẫn thực thi (executable protocol) và phụ lục kỹ thuật của Tuyên ngôn SBBS 3.0, do tác giả S.S. DuyMT biên soạn. Đây là công cụ cốt lõi để chuyển hóa các nguyên tắc kiến trúc trừu tượng thành một \"bộ gen\" kỷ luật mà các AI Agent (như Claude, ChatGPT, Cursor, GitHub Copilot) bắt buộc phải tuân thủ khi tham gia phát triển phần mềm. 💡 Nội dung cốt lõi: Mệnh lệnh tối thượng (Prime Directive): Khóa chặt hành vi \"Lazy AI\" bằng nguyên tắc \"Không bao giờ bắt đầu bằng Code\"*, buộc AI phải đi qua lộ trình 12 giai đoạn từ Problem, Capability, Contract đến Assembly. • 10 Luật Bất Di Bất Dịch (Immutable Laws): Thiết lập các ràng buộc cứng như Contract Before Connection, Box Owns Capability, Knowledge Alongside Code, và Human-in-the-Loop (HITL). Vi phạm bất kỳ luật nào sẽ bị tính là FAIL kiến trúc. • Quy trình 12 Giai đoạn & Approval Gates: Hướng dẫn AI từng bước từ Understand, Discover, Define Contracts đến Architecture Audit, với các điểm dừng bắt buộc (Gates) để con người phê duyệt trước khi AI được phép viết code. • Tiêu chuẩn Artifact & Khởi động: Định dạng hóa các đầu ra (Contract .json, Connection Plan .yaml, Knowledge .md) để đảm bảo tính AI-readable, cùng với chuỗi khởi động (Initialization Sequence) chuẩn hóa. 🎯 Giá trị và Đối tượng: Tài liệu cung cấp hướng dẫn chi tiết cách nhúng System Prompt vào Custom Instructions, .cursorrules hoặc CLAUDE.md. Nó giúp chuyển đổi vai trò của AI từ một \"thợ code\" viết code phản xạ sang một \"SBBS 3.0 Core Architect\" có tư duy kiến trúc. Đây là tài liệu tham khảo thiết yếu cho các Kiến trúc sư phần mềm và lập trình viên muốn áp dụng kỷ luật Composable Intelligence vào thực tế.",
+  "keywords": [
+    "SBBS 3.0, System Prompt, AI Agent, Software Architecture, Composable Intelligence, Human-in-the-Loop, Smart Box, Contract-First, Cursor Rules, AI Coding Assistant, S.S. DuyMT."
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.23632847"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.23632847",
+    "https://zenodo.org/records/23632847"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/23632847/SBBS3-0-for-AI-Agent.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">System Prompt cho AI Agent: SBBS 3.0 Compliant</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-10-25">25 tháng 10 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="SBBS3-0-for-AI-Agent.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.23632847">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">Tài liệu &quot;System Prompt cho AI Agent: SBBS 3.0 Compliant&quot; là bản hướng dẫn thực thi (executable protocol) và phụ lục kỹ thuật của Tuyên ngôn SBBS 3.0, do tác giả S.S. DuyMT biên soạn. Đây là công cụ cốt lõi để chuyển hóa các nguyên tắc kiến trúc trừu tượng thành một &quot;bộ gen&quot; kỷ luật mà các AI Agent (như Claude, ChatGPT, Cursor, GitHub Copilot) bắt buộc phải tuân thủ khi tham gia phát triển phần mềm.</p>
+<p class="abstract">💡 Nội dung cốt lõi:</p>
+<p class="abstract">Mệnh lệnh tối thượng (Prime Directive): Khóa chặt hành vi &quot;Lazy AI&quot; bằng nguyên tắc &quot;Không bao giờ bắt đầu bằng Code&quot;*, buộc AI phải đi qua lộ trình 12 giai đoạn từ Problem, Capability, Contract đến Assembly.</p>
+<p class="abstract">• 10 Luật Bất Di Bất Dịch (Immutable Laws): Thiết lập các ràng buộc cứng như Contract Before Connection, Box Owns Capability, Knowledge Alongside Code, và Human-in-the-Loop (HITL). Vi phạm bất kỳ luật nào sẽ bị tính là FAIL kiến trúc.</p>
+<p class="abstract">• Quy trình 12 Giai đoạn &amp; Approval Gates: Hướng dẫn AI từng bước từ Understand, Discover, Define Contracts đến Architecture Audit, với các điểm dừng bắt buộc (Gates) để con người phê duyệt trước khi AI được phép viết code.</p>
+<p class="abstract">• Tiêu chuẩn Artifact &amp; Khởi động: Định dạng hóa các đầu ra (Contract .json, Connection Plan .yaml, Knowledge .md) để đảm bảo tính AI-readable, cùng với chuỗi khởi động (Initialization Sequence) chuẩn hóa.</p>
+<p class="abstract">🎯 Giá trị và Đối tượng:</p>
+<p class="abstract">Tài liệu cung cấp hướng dẫn chi tiết cách nhúng System Prompt vào Custom Instructions, .cursorrules hoặc CLAUDE.md. Nó giúp chuyển đổi vai trò của AI từ một &quot;thợ code&quot; viết code phản xạ sang một &quot;SBBS 3.0 Core Architect&quot; có tư duy kiến trúc. Đây là tài liệu tham khảo thiết yếu cho các Kiến trúc sư phần mềm và lập trình viên muốn áp dụng kỷ luật Composable Intelligence vào thực tế.</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>SBBS 3.0, System Prompt, AI Agent, Software Architecture, Composable Intelligence, Human-in-the-Loop, Smart Box, Contract-First, Cursor Rules, AI Coding Assistant, S.S. DuyMT.</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). System Prompt cho AI Agent: SBBS 3.0 Compliant. Zenodo. <a href="https://doi.org/10.5281/zenodo.23632847">https://doi.org/10.5281/zenodo.23632847</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/23632847">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.23632847">10.5281/zenodo.23632847</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.23632846">10.5281/zenodo.23632846</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/23632847">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="SBBS3-0-for-AI-Agent.pdf">SBBS3.0 for AI Agent.pdf</a><br><span class="note">70,2 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

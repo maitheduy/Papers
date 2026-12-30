@@ -1,0 +1,144 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2 | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24103710/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Bài giảng này tập trung vào việc phân tích ánh xạ tuyến tính T từ không gian R3 sang R2, với các ví dụ cụ thể về cách tính toán ảnh của các vectơ thông qua ánh xạ này. Đề bài yêu cầu tính T([5 -1 2]^T) dựa trên các thông tin đã cho: T([1 1 1]^T) = [5 1]^T và T([-1 1 0]^T) = [2 0]^T. Giảng viên giải…">
+  <meta name="citation_title" content="Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/10">
+  <meta name="citation_doi" content="10.5281/zenodo.24103710">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_keywords" content="Ánh xạ tuyến tính; R3 sang R2; Tính toán vectơ; Hệ số alpha beta; Phép biến đổi tuyến tính; Linear mapping; R3 to R2; Vector calculation; Alpha beta coefficients; Linear transformation">
+  <meta name="DC.title" content="Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-10">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24103710">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PresentationDigitalDocument",
+  "@id": "https://maitheduy.github.io/Papers/papers/24103710/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24103710/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24103710/",
+  "name": "Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2",
+  "headline": "Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-10",
+  "dateModified": "2026-11-10",
+  "inLanguage": "vi",
+  "abstract": "Tên tài liệu: Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2 Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Bài giảng này tập trung vào việc phân tích ánh xạ tuyến tính T từ không gian R3 sang R2, với các ví dụ cụ thể về cách tính toán ảnh của các vectơ thông qua ánh xạ này. Đề bài yêu cầu tính T([5 -1 2]^T) dựa trên các thông tin đã cho: T([1 1 1]^T) = [5 1]^T và T([-1 1 0]^T) = [2 0]^T. Giảng viên giải thích cách biểu diễn vectơ [5 -1 2]^T qua tổ hợp tuyến tính của hai vectơ đã biết, sử dụng các hệ số alpha và beta. Qua việc áp dụng tính chất của ánh xạ tuyến tính, T(αa + βb) = αT(a) + βT(b), giảng viên tìm ra các giá trị của alpha và beta, từ đó tính được T([5 -1 2]^T) = [4 2]^T. Bài giảng nhấn mạnh tầm quan trọng của việc hiểu rõ tính chất của ánh xạ tuyến tính và cách áp dụng chúng trong các bài toán trắc nghiệm. Đối tượng người đọc: • Sinh viên đại học ngành Toán học • Giảng viên Toán học • Người học tự do quan tâm đến ánh xạ tuyến tính Từ khóa (Keywords): Ánh xạ tuyến tính; R3 sang R2; Tính toán vectơ; Hệ số alpha beta; Phép biến đổi tuyến tính; Linear mapping; R3 to R2; Vector calculation; Alpha beta coefficients; Linear transformation --- English Version --- Title: Analysis of Linear Mapping from R3 to R2 Author: S.S DUYMT, 2026 Abstract: This lecture focuses on analyzing the linear mapping T from the space R3 to R2, with specific examples of calculating the image of vectors through this mapping. The task is to compute T([5 -1 2]^T) based on the given information: T([1 1 1]^T) = [5 1]^T and T([-1 1 0]^T) = [2 0]^T. The lecturer explains how to express the vector [5 -1 2]^T as a linear combination of the two known vectors using coefficients alpha and beta. By applying the property of linear mappings, T(αa + βb) = αT(a) + βT(b), the lecturer determines the values of alpha and beta, thereby calculating T([5 -1 2]^T) = [4 2]^T. The lecture emphasizes the importance of understanding the properties of linear mappings and how to apply them in multiple-choice problems. Target Audience: • University students majoring in Mathematics • Mathematics lecturers • Self-learners interested in linear mappings Keywords: Linear mapping; R3 to R2; Vector calculation; Alpha beta coefficients; Linear transformation",
+  "keywords": [
+    "Ánh xạ tuyến tính",
+    "R3 sang R2",
+    "Tính toán vectơ",
+    "Hệ số alpha beta",
+    "Phép biến đổi tuyến tính",
+    "Linear mapping",
+    "R3 to R2",
+    "Vector calculation",
+    "Alpha beta coefficients",
+    "Linear transformation"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24103710"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24103710",
+    "https://zenodo.org/records/24103710"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24103710/Giai-ma-Anh-xa-Tuyen-tinh.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài trình bày</p>
+    <header class="article-header">
+      <h1 class="citation_title">Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-10">10 tháng 11 năm 2026</time> · Bài trình bày</p>
+      <div class="actions"><a class="primary" href="Giai-ma-Anh-xa-Tuyen-tinh.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24103710">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">Tên tài liệu: Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Bài giảng này tập trung vào việc phân tích ánh xạ tuyến tính T từ không gian R3 sang R2, với các ví dụ cụ thể về cách tính toán ảnh của các vectơ thông qua ánh xạ này. Đề bài yêu cầu tính T([5 -1 2]^T) dựa trên các thông tin đã cho: T([1 1 1]^T) = [5 1]^T và T([-1 1 0]^T) = [2 0]^T. Giảng viên giải thích cách biểu diễn vectơ [5 -1 2]^T qua tổ hợp tuyến tính của hai vectơ đã biết, sử dụng các hệ số alpha và beta. Qua việc áp dụng tính chất của ánh xạ tuyến tính, T(αa + βb) = αT(a) + βT(b), giảng viên tìm ra các giá trị của alpha và beta, từ đó tính được T([5 -1 2]^T) = [4 2]^T. Bài giảng nhấn mạnh tầm quan trọng của việc hiểu rõ tính chất của ánh xạ tuyến tính và cách áp dụng chúng trong các bài toán trắc nghiệm.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Sinh viên đại học ngành Toán học</p>
+<p class="abstract">• Giảng viên Toán học</p>
+<p class="abstract">• Người học tự do quan tâm đến ánh xạ tuyến tính</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Ánh xạ tuyến tính; R3 sang R2; Tính toán vectơ; Hệ số alpha beta; Phép biến đổi tuyến tính; Linear mapping; R3 to R2; Vector calculation; Alpha beta coefficients; Linear transformation</p>
+<p class="abstract">--- English Version ---</p>
+<p class="abstract">Title: Analysis of Linear Mapping from R3 to R2</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This lecture focuses on analyzing the linear mapping T from the space R3 to R2, with specific examples of calculating the image of vectors through this mapping. The task is to compute T([5 -1 2]^T) based on the given information: T([1 1 1]^T) = [5 1]^T and T([-1 1 0]^T) = [2 0]^T. The lecturer explains how to express the vector [5 -1 2]^T as a linear combination of the two known vectors using coefficients alpha and beta. By applying the property of linear mappings, T(αa + βb) = αT(a) + βT(b), the lecturer determines the values of alpha and beta, thereby calculating T([5 -1 2]^T) = [4 2]^T. The lecture emphasizes the importance of understanding the properties of linear mappings and how to apply them in multiple-choice problems.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• University students majoring in Mathematics</p>
+<p class="abstract">• Mathematics lecturers</p>
+<p class="abstract">• Self-learners interested in linear mappings</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Linear mapping; R3 to R2; Vector calculation; Alpha beta coefficients; Linear transformation</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Ánh xạ tuyến tính</li><li>R3 sang R2</li><li>Tính toán vectơ</li><li>Hệ số alpha beta</li><li>Phép biến đổi tuyến tính</li><li>Linear mapping</li><li>R3 to R2</li><li>Vector calculation</li><li>Alpha beta coefficients</li><li>Linear transformation</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Phân Tích Ánh Xạ Tuyến Tính Từ R3 Sang R2. Zenodo. <a href="https://doi.org/10.5281/zenodo.24103710">https://doi.org/10.5281/zenodo.24103710</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24103710">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24103710">10.5281/zenodo.24103710</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24103709">10.5281/zenodo.24103709</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24103710">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài trình bày</dd><dt>Toàn văn</dt><dd><a href="Giai-ma-Anh-xa-Tuyen-tinh.pdf">Giải_mã_Ánh_xạ_Tuyến_tính.pdf</a><br><span class="note">9,9 MB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

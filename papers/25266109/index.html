@@ -1,0 +1,162 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/25266109/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tác phẩm phổ biến khoa học mật mã và tính toán lượng tử song hành văn xuôi và thơ lục bát dài 16 trang (trang bìa, 13 trang nội dung chia thành ba phần Đường – Cầu – Về gồm 13 khúc kết hợp phần giảng văn xuôi súc tích, 76 câu thơ lục bát, 6 hình–bảng minh họa cùng hệ thống Điển tích, và 2 trang…">
+  <meta name="citation_title" content="NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/16">
+  <meta name="citation_doi" content="10.5281/zenodo.25266109">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/25266109/nghe-nhip-mo-khoa.pdf">
+  <meta name="citation_keywords" content="Nghe nhịp mở khóa; Diễn ca Văn – Thơ; Thuật toán Shor; Mật mã RSA; Vòng Can Chi; Số học đồng dư; Tìm chu kỳ; Biến đổi Fourier lượng tử; Phân số liên tục; Sàng trường số; Mật mã hậu lượng tử; NIST FIPS 203; Thuật toán Grover; Đạo Toán học; Mathpolis; S.S. DUYMT; Dr.rer.nat Mai Thế Duy">
+  <meta name="DC.title" content="NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-16">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25266109">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/25266109/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/25266109/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/25266109/",
+  "name": "NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA",
+  "headline": "NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA Tác giả: S.S. DUYMT (Dr.rer.nat Mai Thế Duy, tháng 12 năm 2026) Tóm tắt nội dung: Tác phẩm phổ biến khoa học mật mã và tính toán lượng tử song hành văn xuôi và thơ lục bát dài 16 trang (trang bìa, 13 trang nội dung chia thành ba phần Đường – Cầu – Về gồm 13 khúc kết hợp phần giảng văn xuôi súc tích, 76 câu thơ lục bát, 6 hình–bảng minh họa cùng hệ thống Điển tích, và 2 trang liệt kê 25 tài liệu kinh điển–hiện đại cùng phim ảnh tham khảo) này nối tiếp trực tiếp bài “Tam sao thất bản” trong chuỗi Diễn ca Văn – Thơ của S.S. Duymt. Mượn nhịp xoay sáu mươi năm của vòng Can Chi Việt Nam và tiếng chày giã gạo từ xa để giải mã cơ chế thuật toán Shor (1994), tác giả dẫn người học đi qua hệ mật mã khóa công khai RSA, lý do phép nhân xóa sạch dấu vết, phép chuyển bài toán tách thừa số sang tìm chu kỳ qua biến đổi Fourier lượng tử, thực trạng mật mã hậu lượng tử và chỗ cầu gãy về các thí nghiệm rút gọn mạch. Nội dung 13 khúc văn–thơ (76 câu lục bát) và 6 đồ hình triển khai mạch lạc theo ba phần Đường – Cầu – Về: • Phần I · Đường — Vòng Can Chi, câu đố Jevons, RSA thu nhỏ và cái khó của phép chia ngược (Khúc I–V, câu 1–32, Hình 1–3): Khúc I giữ bốn câu kết của bài trước và đặt vấn đề khóa công khai. Khúc II dùng vòng Can Chi 10 can × 12 chi lặp lại sau BCNN(10, 12) = 60 năm (tính bằng máy cho các năm 1984–2084 trong Hình 1) để giới thiệu số học đồng dư và tính tuần hoàn trên vòng hữu hạn. Khúc III–IV kể câu đố năm 1874 của William Jevons (8.616.460.799 = 89.681 × 96.079, mất gần 30 năm mới tách được), hệ mật mã khóa công khai Diffie–Hellman (1976)–RSA (1977), và chạy thử trọn vẹn một ví dụ RSA với hai số nguyên tố nhỏ 61 và 53 (N = 3233, e = 17, d = 2753, mã hóa m = 65 thành 2790 — Hình 2). Khúc V đối chiếu độ phức tạp của thuật toán sàng trường số cổ điển (nhắc kỷ lục RSA-250 năm 2020 tốn khoảng 2.700 năm lõi máy) với đường cong đa thức cỡ n^3 của Shor (Hình 3). • Phần II · Cầu — Đường vòng qua chu kỳ, biến đổi Fourier lượng tử, RSA hậu lượng tử và chỗ cầu gãy (Khúc VI–X, câu 33–60, Hình 4–6): Khúc VI chứng minh cách đưa bài toán tách N về tìm chu kỳ r của a^x mod N qua ví dụ N = 15, a = 7 (chu kỳ 4 cho gcd(7^2 ± 1, 15) = 3, 5) và N = 21, a = 2 (chu kỳ 6 cho 7 và 3 — Hình 4). Khúc VII ví biến đổi Fourier lượng tử (QFT, lấy cảm hứng từ thuật toán Simon) như đứng từ xa nghe nhịp chày giã gạo: các biên độ lệch nhịp triệt tiêu, còn các đỉnh đúng nhịp cộng hưởng quanh bội của Q/r rồi dùng phân số liên tục để rút ra r (mô phỏng Q = 256, r = 6 trong Hình 5). Khúc VIII điểm các cột mốc ước tính tài nguyên tách RSA 2048 bit từ Gidney–Ekerå (2019/2021: 20 triệu qubit trong 8 giờ) đến Gidney (2025: dưới 1 triệu qubit trong chưa đầy 1 tuần), nguy cơ “thu trước giải mã sau” và bộ ba chuẩn mật mã hậu lượng tử NIST ban hành tháng 8/2024 (FIPS 203, 204, 205 — Hình 6). Khúc IX đặt ranh giới Mathpolis tại chỗ cầu gãy: thí nghiệm tách 15 năm 2001 chỉ trên 7 qubit và các thí nghiệm “rút gọn” dựa trên việc biết trước đáp số bị cảnh báo năm 2013 (Smolin–Smith–Vargo, Nature); tách số lớn thực thụ còn xa và nhân loại đã có khóa dàn (lattice, ML-KEM) để đổi khóa kịp thời. Khúc X đúc kết Giáo lý: “Đừng đếm từng hạt — hãy nghe nhịp”. • Phần III · Về — Vòng ghế 15 chỗ trong lớp học, điện ảnh giải mã và lời mời sang thuật toán Grover (Khúc XI–XIII, câu 61–76): Khúc XI tổ chức trò chơi lớp học xếp 15 chiếc ghế đánh số 0–14 để một học sinh nhảy theo quy tắc nhân 7 mod 15 (1 → 7 → 4 → 13 → 1) và tự rút ra ước 3, 5; giao bài về nhà tính Can Chi năm sinh và lập bảng tính hàm MOD mã hóa khóa 3233. Khúc XII nối nhịp qua phim Sneakers (“quá nhiều bí mật”) và The Imitation Game (Alan Turing tận dụng câu chào lặp lại để phá Enigma), trước khi Khúc XIII mời sang bài tiếp theo về thuật toán tìm kiếm không có nhịp của Lov Grover (1996) rút số bước mò kim đáy bể từ N xuống √N. Đối tượng người đọc: • Học sinh THPT, sinh viên các ngành Tin học, An toàn thông tin, Toán học và Sư phạm muốn hiểu tường tận cơ chế của RSA và thuật toán Shor qua trực giác đồng dư và giao thoa sóng • Giáo viên toán và tin học tìm kiếm hoạt động mô phỏng vòng nhân modulo 15 trên ghế lớp học cùng bài tập bảng tính Excel/MOD cho RSA và Can Chi • Độc giả quan tâm đến mật mã hậu lượng tử (NIST FIPS 203–205) và loạt tác phẩm Diễn ca Văn – Thơ của S.S. Duymt Từ khóa (Keywords): Nghe nhịp mở khóa; Diễn ca Văn – Thơ; Thuật toán Shor; Mật mã RSA; Vòng Can Chi; Số học đồng dư; Tìm chu kỳ; Biến đổi Fourier lượng tử; Phân số liên tục; Sàng trường số; Mật mã hậu lượng tử; NIST FIPS 203; Thuật toán Grover; Đạo Toán học; Mathpolis; S.S. DUYMT; Dr.rer.nat Mai Thế Duy --- BẢN TIẾNG ANH (Zenodo English Abstract): Title: Hearing the Rhythm, Opening the Lock: A Prose-and-Lục-Bát-Verse Exploration of Shor's Algorithm, Period Finding, and RSA Cryptography Author: S.S. DUYMT (Dr.rer.nat Mai Thế Duy, December 2026) Abstract: This 16-page interdisciplinary primer on cryptography and…",
+  "keywords": [
+    "Nghe nhịp mở khóa",
+    "Diễn ca Văn – Thơ",
+    "Thuật toán Shor",
+    "Mật mã RSA",
+    "Vòng Can Chi",
+    "Số học đồng dư",
+    "Tìm chu kỳ",
+    "Biến đổi Fourier lượng tử",
+    "Phân số liên tục",
+    "Sàng trường số",
+    "Mật mã hậu lượng tử",
+    "NIST FIPS 203",
+    "Thuật toán Grover",
+    "Đạo Toán học",
+    "Mathpolis",
+    "S.S. DUYMT",
+    "Dr.rer.nat Mai Thế Duy"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25266109"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25266109",
+    "https://zenodo.org/records/25266109"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/25266109/nghe-nhip-mo-khoa.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-16">16 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="nghe-nhip-mo-khoa.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.25266109">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA</p>
+<p class="abstract">Tác giả: S.S. DUYMT (Dr.rer.nat Mai Thế Duy, tháng 12 năm 2026)</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Tác phẩm phổ biến khoa học mật mã và tính toán lượng tử song hành văn xuôi và thơ lục bát dài 16 trang (trang bìa, 13 trang nội dung chia thành ba phần Đường – Cầu – Về gồm 13 khúc kết hợp phần giảng văn xuôi súc tích, 76 câu thơ lục bát, 6 hình–bảng minh họa cùng hệ thống Điển tích, và 2 trang liệt kê 25 tài liệu kinh điển–hiện đại cùng phim ảnh tham khảo) này nối tiếp trực tiếp bài “Tam sao thất bản” trong chuỗi Diễn ca Văn – Thơ của S.S. Duymt. Mượn nhịp xoay sáu mươi năm của vòng Can Chi Việt Nam và tiếng chày giã gạo từ xa để giải mã cơ chế thuật toán Shor (1994), tác giả dẫn người học đi qua hệ mật mã khóa công khai RSA, lý do phép nhân xóa sạch dấu vết, phép chuyển bài toán tách thừa số sang tìm chu kỳ qua biến đổi Fourier lượng tử, thực trạng mật mã hậu lượng tử và chỗ cầu gãy về các thí nghiệm rút gọn mạch.</p>
+<p class="abstract">Nội dung 13 khúc văn–thơ (76 câu lục bát) và 6 đồ hình triển khai mạch lạc theo ba phần Đường – Cầu – Về:</p>
+<p class="abstract">• Phần I · Đường — Vòng Can Chi, câu đố Jevons, RSA thu nhỏ và cái khó của phép chia ngược (Khúc I–V, câu 1–32, Hình 1–3): Khúc I giữ bốn câu kết của bài trước và đặt vấn đề khóa công khai. Khúc II dùng vòng Can Chi 10 can × 12 chi lặp lại sau BCNN(10, 12) = 60 năm (tính bằng máy cho các năm 1984–2084 trong Hình 1) để giới thiệu số học đồng dư và tính tuần hoàn trên vòng hữu hạn. Khúc III–IV kể câu đố năm 1874 của William Jevons (8.616.460.799 = 89.681 × 96.079, mất gần 30 năm mới tách được), hệ mật mã khóa công khai Diffie–Hellman (1976)–RSA (1977), và chạy thử trọn vẹn một ví dụ RSA với hai số nguyên tố nhỏ 61 và 53 (N = 3233, e = 17, d = 2753, mã hóa m = 65 thành 2790 — Hình 2). Khúc V đối chiếu độ phức tạp của thuật toán sàng trường số cổ điển (nhắc kỷ lục RSA-250 năm 2020 tốn khoảng 2.700 năm lõi máy) với đường cong đa thức cỡ n^3 của Shor (Hình 3).</p>
+<p class="abstract">• Phần II · Cầu — Đường vòng qua chu kỳ, biến đổi Fourier lượng tử, RSA hậu lượng tử và chỗ cầu gãy (Khúc VI–X, câu 33–60, Hình 4–6): Khúc VI chứng minh cách đưa bài toán tách N về tìm chu kỳ r của a^x mod N qua ví dụ N = 15, a = 7 (chu kỳ 4 cho gcd(7^2 ± 1, 15) = 3, 5) và N = 21, a = 2 (chu kỳ 6 cho 7 và 3 — Hình 4). Khúc VII ví biến đổi Fourier lượng tử (QFT, lấy cảm hứng từ thuật toán Simon) như đứng từ xa nghe nhịp chày giã gạo: các biên độ lệch nhịp triệt tiêu, còn các đỉnh đúng nhịp cộng hưởng quanh bội của Q/r rồi dùng phân số liên tục để rút ra r (mô phỏng Q = 256, r = 6 trong Hình 5). Khúc VIII điểm các cột mốc ước tính tài nguyên tách RSA 2048 bit từ Gidney–Ekerå (2019/2021: 20 triệu qubit trong 8 giờ) đến Gidney (2025: dưới 1 triệu qubit trong chưa đầy 1 tuần), nguy cơ “thu trước giải mã sau” và bộ ba chuẩn mật mã hậu lượng tử NIST ban hành tháng 8/2024 (FIPS 203, 204, 205 — Hình 6). Khúc IX đặt ranh giới Mathpolis tại chỗ cầu gãy: thí nghiệm tách 15 năm 2001 chỉ trên 7 qubit và các thí nghiệm “rút gọn” dựa trên việc biết trước đáp số bị cảnh báo năm 2013 (Smolin–Smith–Vargo, Nature); tách số lớn thực thụ còn xa và nhân loại đã có khóa dàn (lattice, ML-KEM) để đổi khóa kịp thời. Khúc X đúc kết Giáo lý: “Đừng đếm từng hạt — hãy nghe nhịp”.</p>
+<p class="abstract">• Phần III · Về — Vòng ghế 15 chỗ trong lớp học, điện ảnh giải mã và lời mời sang thuật toán Grover (Khúc XI–XIII, câu 61–76): Khúc XI tổ chức trò chơi lớp học xếp 15 chiếc ghế đánh số 0–14 để một học sinh nhảy theo quy tắc nhân 7 mod 15 (1 → 7 → 4 → 13 → 1) và tự rút ra ước 3, 5; giao bài về nhà tính Can Chi năm sinh và lập bảng tính hàm MOD mã hóa khóa 3233. Khúc XII nối nhịp qua phim Sneakers (“quá nhiều bí mật”) và The Imitation Game (Alan Turing tận dụng câu chào lặp lại để phá Enigma), trước khi Khúc XIII mời sang bài tiếp theo về thuật toán tìm kiếm không có nhịp của Lov Grover (1996) rút số bước mò kim đáy bể từ N xuống √N.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Học sinh THPT, sinh viên các ngành Tin học, An toàn thông tin, Toán học và Sư phạm muốn hiểu tường tận cơ chế của RSA và thuật toán Shor qua trực giác đồng dư và giao thoa sóng</p>
+<p class="abstract">• Giáo viên toán và tin học tìm kiếm hoạt động mô phỏng vòng nhân modulo 15 trên ghế lớp học cùng bài tập bảng tính Excel/MOD cho RSA và Can Chi</p>
+<p class="abstract">• Độc giả quan tâm đến mật mã hậu lượng tử (NIST FIPS 203–205) và loạt tác phẩm Diễn ca Văn – Thơ của S.S. Duymt</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Nghe nhịp mở khóa; Diễn ca Văn – Thơ; Thuật toán Shor; Mật mã RSA; Vòng Can Chi; Số học đồng dư; Tìm chu kỳ; Biến đổi Fourier lượng tử; Phân số liên tục; Sàng trường số; Mật mã hậu lượng tử; NIST FIPS 203; Thuật toán Grover; Đạo Toán học; Mathpolis; S.S. DUYMT; Dr.rer.nat Mai Thế Duy</p>
+<p class="abstract">---</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Hearing the Rhythm, Opening the Lock: A Prose-and-Lục-Bát-Verse Exploration of Shor&#x27;s Algorithm, Period Finding, and RSA Cryptography</p>
+<p class="abstract">Author: S.S. DUYMT (Dr.rer.nat Mai Thế Duy, December 2026)</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 16-page interdisciplinary primer on cryptography and quantum algorithms (comprising a cover page, 13 content pages divided into Part I: Path, Part II: Bridge, and Part III: Return across 13 cantos pairing concise prose explanations with 76 classical Vietnamese lục bát verses, six visual figures/tables, and scholarly &quot;Điển tích&quot; footnotes, plus 25 references spanning Shor 1994/1995/1997, Jevons 1874, Diffie–Hellman 1976, Rivest–Shamir–Adleman 1978, Number Field Sieve RSA-250 records, Simon 1997, Gidney–Ekerå 2021 and Gidney 2025, NIST&#x27;s 2024 post-quantum standards, Vandersypen et al. 2001, Smolin–Smith–Vargo 2013, and cinema) follows directly from &quot;Tam Sao Thất Bản.&quot; Using Vietnam&#x27;s 60-year Sexagenary (*Can Chi*) calendar cycle and the distant beat of rice-pounding pestles to illuminate Shor&#x27;s 1994 period-finding algorithm, the work walks learners through RSA public-key encryption, why multiplication erases traces, the Quantum Fourier Transform, post-quantum migration, and experimental breaking points.</p>
+<p class="abstract">The 13 cantos (76 verses) and six plates trace a cohesive Dao–Bridge–Return progression:</p>
+<p class="abstract">• Part I: The Path — The Can Chi Cycle, Jevons&#x27;s Puzzle, Toy RSA, and Why Division Fails (Cantos I–V, lines 1–32, Figures 1–3): Canto I bridges from Shor&#x27;s error-correcting code to his factoring algorithm. Canto II introduces modular periodicity via Vietnam&#x27;s 10-stem × 12-branch Can Chi calendar repeating every `lcm(10, 12) = 60` years (Figure 1). Cantos III–IV recount William Stanley Jevons&#x27;s 1874 challenge (`8,616,460,799`, factored nearly 30 years later by Lehmer in 1903), Diffie–Hellman (1976), and RSA (1977), walking through a complete hand-checkable RSA example (`p = 61, q = 53, N = 3233, e = 17, d = 2753`, encrypting `65` to `2790`, Figure 2). Canto V contrasts classical trial division and the Number Field Sieve (noting RSA-250&#x27;s ~2,700 core-years in 2020) against Shor&#x27;s polynomial `O(n^3)` scaling (Figure 3).</p>
+<p class="abstract">• Part II: The Bridge — Period-to-Factor Reduction, Quantum Fourier Transform, Post-Quantum Migration, and Breaking Points (Cantos VI–X, lines 33–60, Figures 4–6): Canto VI demonstrates how modular periods yield factors (`7^x mod 15` has period `r = 4`, revealing `gcd(7^2 ± 1, 15) = 3, 5`; `2^x mod 21` has `r = 6`, yielding `7, 3`—Figure 4). Canto VII likens Shor&#x27;s QFT (inspired by Simon&#x27;s algorithm) to hearing rice-pounding rhythms from afar: off-beat amplitudes cancel while multiples of `Q/r` resonate (Figure 5 for `Q = 256, r = 6`), with continued fractions recovering `r`. Canto VIII tracks RSA-2048 qubit estimates from Gidney &amp; Ekerå (20M qubits in 8 hours) down to Gidney (2025: &lt; 1M qubits in under a week), &quot;harvest now, decrypt later&quot; risks, and NIST&#x27;s August 2024 post-quantum standards (FIPS 203, 204, 205—Figure 6). Canto IX enforces Mathpolis breaking points: IBM&#x27;s 2001 NMR factoring of 15 used 7 qubits and &quot;compiled&quot; shortcuts relying on prior knowledge of factors (Smolin–Smith–Vargo, Nature 2013); real RSA-2048 requires ~1M fault-tolerant qubits, while lattice-based PQC (ML-KEM) already offers timely key migration. Canto X states the Doctrine: &quot;Stop counting grain by grain—listen for the rhythm.&quot;</p>
+<p class="abstract">• Part III: The Return — The 15-Chair Ring Game, Cinema, and Previewing Grover&#x27;s Search (Cantos XI–XIII, lines 61–76): Canto XI sets up a 15-chair classroom circle (`0..14`) where a student steps by multiplying by 7 mod 15 (`1 → 7 → 4 → 13 → 1`) and extracts factors `3` and `5`, paired with Can Chi homework and spreadsheet `MOD` encryption (`N = 3233`). Canto XII reflects on *Sneakers* (&quot;too many secrets&quot;) and *The Imitation Game* (Turing exploiting repeated greetings in Enigma), closing in Canto XIII with an invitation to Lov Grover&#x27;s 1996 unstructured search (`√N` queries instead of `N` for finding a needle in a haystack).</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• High school students and undergraduates in computer science, cybersecurity, mathematics, and education seeking intuitive modular-arithmetic and wave-interference foundations for RSA and Shor&#x27;s algorithm</p>
+<p class="abstract">• Teachers looking for a physical 15-chair modulo-multiplication game and spreadsheet `MOD` exercises for RSA and Can Chi calendars</p>
+<p class="abstract">• Readers interested in post-quantum cryptography (NIST FIPS 203–205) and S.S. Duymt&#x27;s Prose-and-Verse instructional series</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Hearing the Rhythm Opening the Lock; Prose and Lục Bát Verse; Shor&#x27;s Algorithm; RSA Cryptography; Can Chi Cycle; Modular Arithmetic; Period Finding; Quantum Fourier Transform; Continued Fractions; Number Field Sieve; Post-Quantum Cryptography; NIST FIPS 203; Grover&#x27;s Algorithm; Mathematical Dao; Mathpolis; S.S. DUYMT; Dr.rer.nat Mai Thế Duy</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Nghe nhịp mở khóa</li><li>Diễn ca Văn – Thơ</li><li>Thuật toán Shor</li><li>Mật mã RSA</li><li>Vòng Can Chi</li><li>Số học đồng dư</li><li>Tìm chu kỳ</li><li>Biến đổi Fourier lượng tử</li><li>Phân số liên tục</li><li>Sàng trường số</li><li>Mật mã hậu lượng tử</li><li>NIST FIPS 203</li><li>Thuật toán Grover</li><li>Đạo Toán học</li><li>Mathpolis</li><li>S.S. DUYMT</li><li>Dr.rer.nat Mai Thế Duy</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). NGHE NHỊP MỞ KHÓA — Diễn ca Văn – Thơ · Thuật toán Shor: tìm chu kỳ, phân tích thừa số và mật mã RSA. Zenodo. <a href="https://doi.org/10.5281/zenodo.25266109">https://doi.org/10.5281/zenodo.25266109</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/25266109">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.25266109">10.5281/zenodo.25266109</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.25266108">10.5281/zenodo.25266108</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/25266109">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="nghe-nhip-mo-khoa.pdf">nghe-nhip-mo-khoa.pdf</a><br><span class="note">119,2 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

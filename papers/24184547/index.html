@@ -1,0 +1,159 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài giảng: Đạo hàm hàm ẩn | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24184547/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Bài giảng này tháo gỡ một rào cản nhận thức phổ biến trong giải tích vi phân: sự lúng túng của người học khi đối diện với các phương trình ràng buộc phi tuyến mà biến phụ thuộc $y$ không thể tách rời tường minh dưới dạng hàm số $y = f(x)$ (ví dụ: $\cos(xy) + 2y = 3$). Tác giả chỉ ra rằng đa số sinh…">
+  <meta name="citation_title" content="Bài giảng: Đạo hàm hàm ẩn">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/13">
+  <meta name="citation_doi" content="10.5281/zenodo.24184547">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24184547/Dao-ham-cua-ham-an.pdf">
+  <meta name="citation_keywords" content="Đạo hàm hàm ẩn; Implicit Differentiation; Hàm ẩn; Giải tích vi phân; Quy tắc dây chuyền; Đạo hàm hàm hợp; Structural Anchoring; Architecture First; Định lý hàm ẩn; Tư duy cấu trúc; Phương pháp sư phạm toán">
+  <meta name="DC.title" content="Bài giảng: Đạo hàm hàm ẩn">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-13">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24184547">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24184547/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24184547/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24184547/",
+  "name": "Bài giảng: Đạo hàm hàm ẩn",
+  "headline": "Bài giảng: Đạo hàm hàm ẩn",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-13",
+  "dateModified": "2026-11-13",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Bài giảng: Đạo hàm hàm ẩn Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Bài giảng này tháo gỡ một rào cản nhận thức phổ biến trong giải tích vi phân: sự lúng túng của người học khi đối diện với các phương trình ràng buộc phi tuyến mà biến phụ thuộc $y$ không thể tách rời tường minh dưới dạng hàm số $y = f(x)$ (ví dụ: $\\cos(xy) + 2y = 3$). Tác giả chỉ ra rằng đa số sinh viên thường mắc các sai lầm cơ học nghiêm trọng (như coi $y$ là hằng số để đạo hàm $xy$ thành $y$, hay đạo hàm $2y$ thành $2$) do chưa nắm được bản chất động của mối quan hệ hàm ẩn: $y$ vẫn liên tục biến thiên theo $x$ dù không được biểu diễn độc lập. Dưới lăng kính của phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), bài giảng chuyển hóa kỹ thuật tính đạo hàm thành một chuỗi nhận thức logic và mạch lạc: • Chiến lược Không giải $y$ trước: Xác lập nguyên lý cốt lõi: không cần cố gắng tách $y$ để tìm hàm tường minh; thay vào đó, giữ nguyên quan hệ gốc và đạo hàm trực tiếp hai vế theo biến $x$. Bản chất của đạo hàm hàm ẩn là truy tìm tốc độ thay đổi cục bộ của $y$ từ chính cấu trúc ràng buộc nội tại của hệ thống. • Giải mã Dấu vết Biến thiên ($y \\to y'$): Phân tích sâu sắc quy tắc hàm hợp và đạo hàm tích trên số hạng phi tuyến $(xy)' = y + xy'$, trong đó thành phần $xy'$ chính là dấu vết đại số tối quan trọng phản ánh sự đồng biến thiên của $y$ theo $x$. • Chuyển dịch từ Giải tích sang Đại số: Thiết lập chu trình 4 bước chuẩn hóa: Đạo hàm hai vế $\\to$ Khai triển $\\to$ Gom các số hạng chứa $y'$ $\\to$ Giải phương trình bậc nhất tìm $y'$. • Khuôn mẫu Cấu trúc Tổng quát và Điều kiện Biên: Nâng tầm bài toán cụ thể lên mô hình giải tích nhiều biến $F(x, y) = 0$. Sử dụng quy tắc dây chuyền đa biến để suy ra công thức tổng quát $\\frac{dy}{dx} = -\\frac{F_x}{F_y}$ (với điều kiện biên sống còn $F_y \\neq 0$). Bài giảng đúc kết thông điệp sư phạm cốt lõi: Không phải việc $y$ bị “ẩn” làm cho bài toán trở nên bí ẩn; chỉ cần hai biến bị ràng buộc trong một phương trình, sự thay đổi của $y$ luôn có thể được giải mã từ chính cấu trúc của quan hệ đó. Đối tượng người đọc: • Giảng viên, giáo viên và nhà nghiên cứu phương pháp giảng dạy Giải tích toán học • Học sinh THPT chuyên, sinh viên đại học khối ngành STEM, Trí tuệ nhân tạo, Khoa học dữ liệu và Kỹ thuật • Người học muốn xây dựng trực giác giải tích vững chắc và phương pháp tiếp cận toán học cấu trúc Từ khóa (Keywords): Đạo hàm hàm ẩn; Implicit Differentiation; Hàm ẩn; Giải tích vi phân; Quy tắc dây chuyền; Đạo hàm hàm hợp; Structural Anchoring; Architecture First; Định lý hàm ẩn; Tư duy cấu trúc; Phương pháp sư phạm toán BẢN TIẾNG ANH (Zenodo English Abstract): Title: Lecture: Implicit Differentiation Author: S.S DUYMT, 2026 Abstract: This lecture addresses an entrenched cognitive bottleneck in introductory differential calculus: the operational confusion experienced by learners when attempting to differentiate nonlinear constraint equations where the dependent variable $y$ cannot be explicitly disentangled in the standard functional form $y = f(x)$ (e.g., $\\cos(xy) + 2y = 3$). The author analyzes how superficial procedural habits lead to systemic errors—such as mistakenly treating $y$ as an invariant scalar when differentiating coupled terms like $xy$ or linear terms like $2y$—stemming from a failure to recognize the intrinsic relational dependence between variables. Grounded in the pedagogical doctrine of Structural Anchoring and the Architecture First philosophical framework, the exposition elevates procedural differentiation into an architectural exploration of constraints: • The Strategy of Non-Explicit Evaluation: Establishes the foundational principle that isolating $y$ is analytically unnecessary; the rate of change $\\frac{dy}{dx}$ can be directly retrieved by preserving the global equation and differentiating both sides with respect to $x$. Implicit differentiation is thus reframed as extracting local dynamic rates from global relational invariants. • The Algebraic Signature of Co-variation ($y \\to y'$): Rigorously deconstructs the product and multivariable chain rules across nonlinear kernels, demonstrating that in $(xy)' = y + xy'$, the term $xy'$ functions as the indispensable algebraic footprint of $y$'s continuous variation with respect to $x$. • Translating Calculus into Linear Algebra: Formulates a four-stage execution pipeline: Differentiate both sides $\\to$ Expand terms $\\to$ Factor out $y'$ $\\to$ Solve the resulting linear algebraic equation for $y'$. • The General Structural Paradigm and Boundary Conditions: Generalizes the single-variable problem into the multivariate framework $F(x, y) = 0$. Utilizing the chain rule for multivariable calculus, the author derives the canonical relation $\\frac{dy}{dx} = -\\frac{F_x}{F_y}$, explicitly highlighting the foundational boundary requirement $F_y \\neq 0$ as a prerequisite for well-defined local solvability. The lecture delivers a definitive…",
+  "keywords": [
+    "Đạo hàm hàm ẩn",
+    "Implicit Differentiation",
+    "Hàm ẩn",
+    "Giải tích vi phân",
+    "Quy tắc dây chuyền",
+    "Đạo hàm hàm hợp",
+    "Structural Anchoring",
+    "Architecture First",
+    "Định lý hàm ẩn",
+    "Tư duy cấu trúc",
+    "Phương pháp sư phạm toán"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24184547"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24184547",
+    "https://zenodo.org/records/24184547"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24184547/Dao-ham-cua-ham-an.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Bài giảng: Đạo hàm hàm ẩn</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-13">13 tháng 11 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Dao-ham-cua-ham-an.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24184547">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Bài giảng: Đạo hàm hàm ẩn</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Bài giảng này tháo gỡ một rào cản nhận thức phổ biến trong giải tích vi phân: sự lúng túng của người học khi đối diện với các phương trình ràng buộc phi tuyến mà biến phụ thuộc $y$ không thể tách rời tường minh dưới dạng hàm số $y = f(x)$ (ví dụ: $\cos(xy) + 2y = 3$). Tác giả chỉ ra rằng đa số sinh viên thường mắc các sai lầm cơ học nghiêm trọng (như coi $y$ là hằng số để đạo hàm $xy$ thành $y$, hay đạo hàm $2y$ thành $2$) do chưa nắm được bản chất động của mối quan hệ hàm ẩn: $y$ vẫn liên tục biến thiên theo $x$ dù không được biểu diễn độc lập.</p>
+<p class="abstract">Dưới lăng kính của phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), bài giảng chuyển hóa kỹ thuật tính đạo hàm thành một chuỗi nhận thức logic và mạch lạc:</p>
+<p class="abstract">• Chiến lược Không giải $y$ trước: Xác lập nguyên lý cốt lõi: không cần cố gắng tách $y$ để tìm hàm tường minh; thay vào đó, giữ nguyên quan hệ gốc và đạo hàm trực tiếp hai vế theo biến $x$. Bản chất của đạo hàm hàm ẩn là truy tìm tốc độ thay đổi cục bộ của $y$ từ chính cấu trúc ràng buộc nội tại của hệ thống.</p>
+<p class="abstract">• Giải mã Dấu vết Biến thiên ($y \to y&#x27;$): Phân tích sâu sắc quy tắc hàm hợp và đạo hàm tích trên số hạng phi tuyến $(xy)&#x27; = y + xy&#x27;$, trong đó thành phần $xy&#x27;$ chính là dấu vết đại số tối quan trọng phản ánh sự đồng biến thiên của $y$ theo $x$.</p>
+<p class="abstract">• Chuyển dịch từ Giải tích sang Đại số: Thiết lập chu trình 4 bước chuẩn hóa: Đạo hàm hai vế $\to$ Khai triển $\to$ Gom các số hạng chứa $y&#x27;$ $\to$ Giải phương trình bậc nhất tìm $y&#x27;$.</p>
+<p class="abstract">• Khuôn mẫu Cấu trúc Tổng quát và Điều kiện Biên: Nâng tầm bài toán cụ thể lên mô hình giải tích nhiều biến $F(x, y) = 0$. Sử dụng quy tắc dây chuyền đa biến để suy ra công thức tổng quát $\frac{dy}{dx} = -\frac{F_x}{F_y}$ (với điều kiện biên sống còn $F_y \neq 0$).</p>
+<p class="abstract">Bài giảng đúc kết thông điệp sư phạm cốt lõi: Không phải việc $y$ bị “ẩn” làm cho bài toán trở nên bí ẩn; chỉ cần hai biến bị ràng buộc trong một phương trình, sự thay đổi của $y$ luôn có thể được giải mã từ chính cấu trúc của quan hệ đó.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Giảng viên, giáo viên và nhà nghiên cứu phương pháp giảng dạy Giải tích toán học</p>
+<p class="abstract">• Học sinh THPT chuyên, sinh viên đại học khối ngành STEM, Trí tuệ nhân tạo, Khoa học dữ liệu và Kỹ thuật</p>
+<p class="abstract">• Người học muốn xây dựng trực giác giải tích vững chắc và phương pháp tiếp cận toán học cấu trúc</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Đạo hàm hàm ẩn; Implicit Differentiation; Hàm ẩn; Giải tích vi phân; Quy tắc dây chuyền; Đạo hàm hàm hợp; Structural Anchoring; Architecture First; Định lý hàm ẩn; Tư duy cấu trúc; Phương pháp sư phạm toán</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Lecture: Implicit Differentiation</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This lecture addresses an entrenched cognitive bottleneck in introductory differential calculus: the operational confusion experienced by learners when attempting to differentiate nonlinear constraint equations where the dependent variable $y$ cannot be explicitly disentangled in the standard functional form $y = f(x)$ (e.g., $\cos(xy) + 2y = 3$). The author analyzes how superficial procedural habits lead to systemic errors—such as mistakenly treating $y$ as an invariant scalar when differentiating coupled terms like $xy$ or linear terms like $2y$—stemming from a failure to recognize the intrinsic relational dependence between variables.</p>
+<p class="abstract">Grounded in the pedagogical doctrine of Structural Anchoring and the Architecture First philosophical framework, the exposition elevates procedural differentiation into an architectural exploration of constraints:</p>
+<p class="abstract">• The Strategy of Non-Explicit Evaluation: Establishes the foundational principle that isolating $y$ is analytically unnecessary; the rate of change $\frac{dy}{dx}$ can be directly retrieved by preserving the global equation and differentiating both sides with respect to $x$. Implicit differentiation is thus reframed as extracting local dynamic rates from global relational invariants.</p>
+<p class="abstract">• The Algebraic Signature of Co-variation ($y \to y&#x27;$): Rigorously deconstructs the product and multivariable chain rules across nonlinear kernels, demonstrating that in $(xy)&#x27; = y + xy&#x27;$, the term $xy&#x27;$ functions as the indispensable algebraic footprint of $y$&#x27;s continuous variation with respect to $x$.</p>
+<p class="abstract">• Translating Calculus into Linear Algebra: Formulates a four-stage execution pipeline: Differentiate both sides $\to$ Expand terms $\to$ Factor out $y&#x27;$ $\to$ Solve the resulting linear algebraic equation for $y&#x27;$.</p>
+<p class="abstract">• The General Structural Paradigm and Boundary Conditions: Generalizes the single-variable problem into the multivariate framework $F(x, y) = 0$. Utilizing the chain rule for multivariable calculus, the author derives the canonical relation $\frac{dy}{dx} = -\frac{F_x}{F_y}$, explicitly highlighting the foundational boundary requirement $F_y \neq 0$ as a prerequisite for well-defined local solvability.</p>
+<p class="abstract">The lecture delivers a definitive epistemological maxim: The fact that $y$ is implicit does not make the problem mysterious; as long as variables are bound by an invariant equation, the rate of change is entirely decipherable from the architecture of that relationship.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Mathematics educators, university lecturers, and curriculum developers in Differential Calculus</p>
+<p class="abstract">• Undergraduate and advanced high school STEM students in Mathematics, Artificial Intelligence, Computer Science, and Engineering</p>
+<p class="abstract">• Systems modelers and autonomous learners cultivating structural and intuitive mastery of calculus</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Implicit Differentiation; Implicit Function; Differential Calculus; Chain Rule; Product Rule; Multivariable Calculus; Structural Anchoring; Architecture First; Implicit Function Theorem; Structural Thinking; Mathematics Pedagogy</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Đạo hàm hàm ẩn</li><li>Implicit Differentiation</li><li>Hàm ẩn</li><li>Giải tích vi phân</li><li>Quy tắc dây chuyền</li><li>Đạo hàm hàm hợp</li><li>Structural Anchoring</li><li>Architecture First</li><li>Định lý hàm ẩn</li><li>Tư duy cấu trúc</li><li>Phương pháp sư phạm toán</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Bài giảng: Đạo hàm hàm ẩn. Zenodo. <a href="https://doi.org/10.5281/zenodo.24184547">https://doi.org/10.5281/zenodo.24184547</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24184547">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24184547">10.5281/zenodo.24184547</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24184546">10.5281/zenodo.24184546</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24184547">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Dao-ham-cua-ham-an.pdf">Đạo hàm của hàm ẩn.pdf</a><br><span class="note">83,1 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

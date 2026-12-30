@@ -1,0 +1,162 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility) | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24907556/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tên tài liệu: Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)">
+  <meta name="citation_title" content="Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/06">
+  <meta name="citation_doi" content="10.5281/zenodo.24907556">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24907556/da-tac-tu-hau-luong-tu.pdf">
+  <meta name="citation_keywords" content="Hệ thống đa tác tử; Bảo mật hậu lượng tử; ML-DSA; ML-KEM; SLH-DSA; Crypto-agility; Xác thực và ủy quyền; Token thu hẹp; Giả định tin cậy; Quản lý khóa; Nhật ký kiểm toán Merkle; Mô hình Dolev-Yao; MCP; A2A; Dr.rer.nat Mai Thế Duy; S.S DUYMT">
+  <meta name="DC.title" content="Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-06">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24907556">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://maitheduy.github.io/Papers/papers/24907556/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24907556/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24907556/",
+  "name": "Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)",
+  "headline": "Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility) Tác giả: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026 Tóm tắt nội dung: Tài liệu kỹ thuật và kiến trúc bảo mật gồm 13 trang này đề xuất một thiết kế hoàn chỉnh cho luồng xác thực, ủy quyền, bảo mật kênh, quản lý khóa và phục hồi sự cố trong hệ thống đa tác tử AI (multi-agent AI) trước mối đe dọa từ máy tính lượng tử phá được mật mã (CRQC). Xuất phát từ thực tế rằng mỗi bước các agent tự trị gọi lẫn nhau hoặc gọi công cụ bên ngoài (qua các giao thức như MCP, A2A) đều là một quyết định bảo mật, trong khi bất đẳng thức Mosca (x + y > z) bị đẩy lên mức rủi ro cao bởi bộ nhớ dài hạn của agent (“harvest now, decrypt later”) và độ phân tán giao thức, tác giả thiết lập một nguyên tắc kiến trúc xuyên suốt: dùng chữ ký hậu lượng tử ML-DSA cho những thứ cần bên thứ ba kiểm chứng và tồn tại lâu, dùng khóa phiên đối xứng sinh từ cơ chế trao đổi khóa lai X25519 + ML-KEM cho những thứ cần tốc độ và bí mật trong phiên, và bảo đảm mọi thuật toán đều thay thế được mà không phải viết lại hệ thống (crypto-agility). Kiến trúc đề xuất được triển khai hệ thống hóa qua bốn trụ cột thiết kế và lộ trình thực thi: • Phân vùng tin cậy, mô hình đe dọa và quy tắc chọn giữa chữ ký và khóa phiên (Mục 1–3): Phân tách hệ thống thành bốn vùng tin cậy (Z0: neo tin cậy gốc ngoại tuyến; Z1: mặt phẳng điều khiển gồm CA phát hành, dịch vụ token, KMS/HSM, sổ chính sách–thuật toán và nhật ký Merkle; Z2: môi trường chạy agent cô lập; Z3: máy chủ công cụ MCP và tác nhân bên ngoài không tin cậy) dưới mô hình đối thủ Dolev–Yao mở rộng thêm năng lực lượng tử và nội bộ. Tài liệu phân định rõ ranh giới những rủi ro mật mã không giải quyết được (tiêm lệnh prompt injection, confused deputy, agent độc hại đã xác thực) để xử lý bằng đặc quyền tối thiểu, ủy quyền thu hẹp và kiểm toán; đồng thời đưa ra quy tắc tối ưu chi phí kích thước (tránh ký ML-DSA-65 dài 3.309 byte cho từng thông điệp, thay bằng thẻ AEAD 16 byte trên kênh đã xác thực và ước lượng chi phí bắt tay ~14 KB mỗi chiều kèm biện pháp giảm thiểu). • Luồng xác thực bốn pha P0–P4 cho tác tử tự trị (Mục 4): Cụ thể hóa chuỗi giao thức từng bước: P0 (sinh khóa ML-DSA-65 ngay trong vùng cô lập và chứng thực theo kiến trúc RATS để cấp chứng chỉ ngắn hạn gắn băm manifest và epoch chính sách); P1 (bắt tay hai chiều kiểu TLS 1.3 với trao đổi khóa lai X25519 + ML-KEM-768 qua HKDF và xác thực chống hạ cấp bằng ML-DSA); P2 (ủy quyền thu hẹp dần qua chuỗi token JSON chuẩn hóa RFC 8785, phạm vi/hạn mức/thời hạn chỉ giảm dần và ràng buộc khóa người gửi theo trường cnf); P3 (ký “ý định” tách bạch cho hành động rủi ro cao kèm xác nhận của con người); và P4 (nhật ký kiểm toán cây Merkle đồng ký bởi hai họ thuật toán ML-DSA và SLH-DSA cùng nhân chứng độc lập). • Phân tách quyền nắm khóa và minh bạch hóa tám giả định tin cậy (Mục 5–6): Áp dụng nguyên tắc tách quyền triệt để (không thực thể nào vừa nắm quyền cấp danh tính, đặt chính sách và sửa nhật ký) cho 9 loại khóa từ Root CA (ngưỡng k-trên-n ngoại tuyến) đến DEK dữ liệu và khóa WebAuthn. Đáng chú ý, agent điều phối không giữ khóa của agent khác hay bí mật công cụ, cổng mô hình (LLM gateway) không giữ khóa ký, và khóa gốc dùng nghi lễ ngưỡng tổ chức thay vì mật mã ngưỡng hậu lượng tử chưa chín muồi. Tài liệu liệt kê tường minh 8 giả định tin cậy (A1–A8), hậu quả nếu sai và biện pháp giảm thiểu, đồng thời thẳng thắn chỉ ra điểm yếu còn lại tại lớp xác thực con người (WebAuthn/passkey cổ điển và IdP ngoài). • Cơ chế crypto-agility, máy trạng thái phục hồi và lộ trình triển khai 5 giai đoạn (Mục 7–9): Rút bài học từ các vụ bẻ gãy SIKE và Rainbow, tác giả đề ra 6 nguyên tắc crypto-agility (định danh suite và policy_epoch trên mọi vật phẩm, lớp trừu tượng mật mã, gói chính sách ký chống quay lui, đa dạng họ thuật toán với HQC làm KEM dự phòng và SLH-DSA/LMS/XMSS làm neo gốc ngủ đông, chứng chỉ/token ngắn hạn, kiểm kê và diễn tập định kỳ). Phần cuối xây dựng máy trạng thái phục hồi 5 trạng thái (bao gồm Khóa khẩn cấp), kịch bản ứng phó 5 mức nghiêm trọng, cơ chế bảo chứng lại lịch sử trên cây Merkle, bảng chỉ số giám sát liên tục và lộ trình chuyển đổi 5 giai đoạn (từ Giai đoạn 0 đến 4) kèm các giới hạn thực nghiệm cần đo đạc khi triển khai. Đối tượng người đọc: • Kiến trúc sư bảo mật, kỹ sư mật mã ứng dụng và nhà phát triển hệ thống AI đa tác tử (multi-agent AI, giao thức MCP/A2A) đang thiết kế cơ chế xác thực, ủy quyền và bảo vệ dữ liệu dài hạn • Chuyên gia an toàn thông tin doanh nghiệp, đội ngũ quản trị hạ tầng KMS/HSM và các tổ chức xây dựng lộ trình chuyển đổi sang mật mã hậu lượng tử (PQC) và crypto-agility • Nhà nghiên cứu an ninh mạng, chính sách tiêu chuẩn mật mã (NIST FIPS 203/204/205, RATS, OAuth DPoP) quan tâm đến giao thoa giữa bảo mật tác tử tự trị và phòng thủ hậu lượng tử Từ khóa (Keywords): Hệ thống đa tác tử; Bảo mật hậu lượng tử; ML-DSA; ML-KEM…",
+  "keywords": [
+    "Hệ thống đa tác tử",
+    "Bảo mật hậu lượng tử",
+    "ML-DSA",
+    "ML-KEM",
+    "SLH-DSA",
+    "Crypto-agility",
+    "Xác thực và ủy quyền",
+    "Token thu hẹp",
+    "Giả định tin cậy",
+    "Quản lý khóa",
+    "Nhật ký kiểm toán Merkle",
+    "Mô hình Dolev-Yao",
+    "MCP",
+    "A2A",
+    "Dr.rer.nat Mai Thế Duy",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24907556"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24907556",
+    "https://zenodo.org/records/24907556"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24907556/da-tac-tu-hau-luong-tu.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bản thảo nghiên cứu (Preprint)</p>
+    <header class="article-header">
+      <h1 class="citation_title">Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-06">06 tháng 12 năm 2026</time> · Bản thảo nghiên cứu (Preprint)</p>
+      <div class="actions"><a class="primary" href="da-tac-tu-hau-luong-tu.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24907556">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility)</p>
+<p class="abstract">Tác giả: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Tài liệu kỹ thuật và kiến trúc bảo mật gồm 13 trang này đề xuất một thiết kế hoàn chỉnh cho luồng xác thực, ủy quyền, bảo mật kênh, quản lý khóa và phục hồi sự cố trong hệ thống đa tác tử AI (multi-agent AI) trước mối đe dọa từ máy tính lượng tử phá được mật mã (CRQC). Xuất phát từ thực tế rằng mỗi bước các agent tự trị gọi lẫn nhau hoặc gọi công cụ bên ngoài (qua các giao thức như MCP, A2A) đều là một quyết định bảo mật, trong khi bất đẳng thức Mosca (x + y &gt; z) bị đẩy lên mức rủi ro cao bởi bộ nhớ dài hạn của agent (“harvest now, decrypt later”) và độ phân tán giao thức, tác giả thiết lập một nguyên tắc kiến trúc xuyên suốt: dùng chữ ký hậu lượng tử ML-DSA cho những thứ cần bên thứ ba kiểm chứng và tồn tại lâu, dùng khóa phiên đối xứng sinh từ cơ chế trao đổi khóa lai X25519 + ML-KEM cho những thứ cần tốc độ và bí mật trong phiên, và bảo đảm mọi thuật toán đều thay thế được mà không phải viết lại hệ thống (crypto-agility).</p>
+<p class="abstract">Kiến trúc đề xuất được triển khai hệ thống hóa qua bốn trụ cột thiết kế và lộ trình thực thi:</p>
+<p class="abstract">• Phân vùng tin cậy, mô hình đe dọa và quy tắc chọn giữa chữ ký và khóa phiên (Mục 1–3): Phân tách hệ thống thành bốn vùng tin cậy (Z0: neo tin cậy gốc ngoại tuyến; Z1: mặt phẳng điều khiển gồm CA phát hành, dịch vụ token, KMS/HSM, sổ chính sách–thuật toán và nhật ký Merkle; Z2: môi trường chạy agent cô lập; Z3: máy chủ công cụ MCP và tác nhân bên ngoài không tin cậy) dưới mô hình đối thủ Dolev–Yao mở rộng thêm năng lực lượng tử và nội bộ. Tài liệu phân định rõ ranh giới những rủi ro mật mã không giải quyết được (tiêm lệnh prompt injection, confused deputy, agent độc hại đã xác thực) để xử lý bằng đặc quyền tối thiểu, ủy quyền thu hẹp và kiểm toán; đồng thời đưa ra quy tắc tối ưu chi phí kích thước (tránh ký ML-DSA-65 dài 3.309 byte cho từng thông điệp, thay bằng thẻ AEAD 16 byte trên kênh đã xác thực và ước lượng chi phí bắt tay ~14 KB mỗi chiều kèm biện pháp giảm thiểu).</p>
+<p class="abstract">• Luồng xác thực bốn pha P0–P4 cho tác tử tự trị (Mục 4): Cụ thể hóa chuỗi giao thức từng bước: P0 (sinh khóa ML-DSA-65 ngay trong vùng cô lập và chứng thực theo kiến trúc RATS để cấp chứng chỉ ngắn hạn gắn băm manifest và epoch chính sách); P1 (bắt tay hai chiều kiểu TLS 1.3 với trao đổi khóa lai X25519 + ML-KEM-768 qua HKDF và xác thực chống hạ cấp bằng ML-DSA); P2 (ủy quyền thu hẹp dần qua chuỗi token JSON chuẩn hóa RFC 8785, phạm vi/hạn mức/thời hạn chỉ giảm dần và ràng buộc khóa người gửi theo trường cnf); P3 (ký “ý định” tách bạch cho hành động rủi ro cao kèm xác nhận của con người); và P4 (nhật ký kiểm toán cây Merkle đồng ký bởi hai họ thuật toán ML-DSA và SLH-DSA cùng nhân chứng độc lập).</p>
+<p class="abstract">• Phân tách quyền nắm khóa và minh bạch hóa tám giả định tin cậy (Mục 5–6): Áp dụng nguyên tắc tách quyền triệt để (không thực thể nào vừa nắm quyền cấp danh tính, đặt chính sách và sửa nhật ký) cho 9 loại khóa từ Root CA (ngưỡng k-trên-n ngoại tuyến) đến DEK dữ liệu và khóa WebAuthn. Đáng chú ý, agent điều phối không giữ khóa của agent khác hay bí mật công cụ, cổng mô hình (LLM gateway) không giữ khóa ký, và khóa gốc dùng nghi lễ ngưỡng tổ chức thay vì mật mã ngưỡng hậu lượng tử chưa chín muồi. Tài liệu liệt kê tường minh 8 giả định tin cậy (A1–A8), hậu quả nếu sai và biện pháp giảm thiểu, đồng thời thẳng thắn chỉ ra điểm yếu còn lại tại lớp xác thực con người (WebAuthn/passkey cổ điển và IdP ngoài).</p>
+<p class="abstract">• Cơ chế crypto-agility, máy trạng thái phục hồi và lộ trình triển khai 5 giai đoạn (Mục 7–9): Rút bài học từ các vụ bẻ gãy SIKE và Rainbow, tác giả đề ra 6 nguyên tắc crypto-agility (định danh suite và policy_epoch trên mọi vật phẩm, lớp trừu tượng mật mã, gói chính sách ký chống quay lui, đa dạng họ thuật toán với HQC làm KEM dự phòng và SLH-DSA/LMS/XMSS làm neo gốc ngủ đông, chứng chỉ/token ngắn hạn, kiểm kê và diễn tập định kỳ). Phần cuối xây dựng máy trạng thái phục hồi 5 trạng thái (bao gồm Khóa khẩn cấp), kịch bản ứng phó 5 mức nghiêm trọng, cơ chế bảo chứng lại lịch sử trên cây Merkle, bảng chỉ số giám sát liên tục và lộ trình chuyển đổi 5 giai đoạn (từ Giai đoạn 0 đến 4) kèm các giới hạn thực nghiệm cần đo đạc khi triển khai.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Kiến trúc sư bảo mật, kỹ sư mật mã ứng dụng và nhà phát triển hệ thống AI đa tác tử (multi-agent AI, giao thức MCP/A2A) đang thiết kế cơ chế xác thực, ủy quyền và bảo vệ dữ liệu dài hạn</p>
+<p class="abstract">• Chuyên gia an toàn thông tin doanh nghiệp, đội ngũ quản trị hạ tầng KMS/HSM và các tổ chức xây dựng lộ trình chuyển đổi sang mật mã hậu lượng tử (PQC) và crypto-agility</p>
+<p class="abstract">• Nhà nghiên cứu an ninh mạng, chính sách tiêu chuẩn mật mã (NIST FIPS 203/204/205, RATS, OAuth DPoP) quan tâm đến giao thoa giữa bảo mật tác tử tự trị và phòng thủ hậu lượng tử</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Hệ thống đa tác tử; Bảo mật hậu lượng tử; ML-DSA; ML-KEM; SLH-DSA; Crypto-agility; Xác thực và ủy quyền; Token thu hẹp; Giả định tin cậy; Quản lý khóa; Nhật ký kiểm toán Merkle; Mô hình Dolev-Yao; MCP; A2A; Dr.rer.nat Mai Thế Duy; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Designing Authentication and Security Flows for Multi-Agent Systems Against Quantum Decryption Threats: ML-DSA Post-Quantum Signatures, Session Keys, Trust Assumptions, Key Custody, and Crypto-Agility</p>
+<p class="abstract">Author: Dr.rer.nat Mai Thế Duy (S.S DUYMT), 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 13-page technical architecture paper proposes an end-to-end authentication, authorization, channel security, key management, and cryptographic recovery flow for multi-agent AI systems facing Cryptographically Relevant Quantum Computers (CRQCs). Because autonomous agents continuously invoke one another and external tools (e.g., via MCP and A2A protocols), every delegation step constitutes a security decision. Under Mosca’s inequality (x + y &gt; z), agentic platforms face heightened exposure due to long-lived agent memory, conversation histories, and enterprise context (making x silently large against “harvest now, decrypt later” attacks) as well as protocol-wide cryptographic coupling (inflating migration time y). Guided by a clear architectural rule, the paper assigns post-quantum signatures (ML-DSA) to artifacts requiring third-party, offline, or long-term verification, uses symmetric session keys derived from hybrid key exchange (X25519 + ML-KEM) for speed and per-session confidentiality, and enforces full crypto-agility so any algorithm can be swapped without rewriting application logic.</p>
+<p class="abstract">The design is structured across four core architectural components and a phased rollout plan:</p>
+<p class="abstract">• Trust Zones, Threat Model, and Signature-vs-Session Selection Rules (Sections 1–3): Partitions the system into four trust zones (Z0: offline Root CA; Z1: control plane—issuing CA, delegation token service, KMS/HSM, policy/algorithm registry, and Merkle audit log; Z2: isolated agent runtime; Z3: untrusted external MCP tool servers, third-party agents, and data services) under an extended Dolev–Yao adversary model incorporating quantum and insider capabilities. Explicitly delineates non-cryptographic risks (prompt injection, confused deputy, malicious authenticated agents)—addressed via least privilege, attenuating delegation, and auditing—and derives bandwidth/latency trade-offs (avoiding per-message 3,309-byte ML-DSA-65 signatures in favor of 16-byte AEAD tags on mutually authenticated channels, while mitigating ~14 KB per-side hybrid handshake overhead via session resumption, caching, and short-lived tokens).</p>
+<p class="abstract">• Four-Phase Authentication and Delegation Flow P0–P4 (Section 4): Operationalizes identity and authorization across P0 (in-enclave ML-DSA-65 key generation and RATS attestation bound to model/policy manifest hashes for short-lived certificates); P1 (TLS 1.3-style mutual authentication using hybrid X25519 + ML-KEM-768 key derivation via HKDF and ML-DSA transcript signatures to prevent downgrade attacks); P2 (attenuating delegation via JCS-canonicalized JSON tokens signed with ML-DSA-65, enforcing monotonically shrinking scopes/limits/expirations, jti replay protection, and sender-constrained cnf key binding); P3 (separately signed “intent” records with optional human confirmation for high-risk actions); and P4 (Certificate Transparency-style Merkle audit logs co-signed by two distinct mathematical families—ML-DSA and SLH-DSA—plus independent witnesses).</p>
+<p class="abstract">• Key Custody Separation and Explicit Trust Assumptions (Sections 5–6): Enforces strict separation of duties across nine key classes (from k-of-n offline Root CA ceremonies to KMS KEKs, data DEKs, and user WebAuthn keys), ensuring no single entity controls identity issuance, algorithm policy, and audit log modification. Crucially, the orchestrator holds neither worker keys nor tool secrets, the LLM gateway holds no signing keys, and root custody relies on organizational threshold ceremonies rather than immature post-quantum threshold signatures. Eight explicit trust assumptions (A1–A8), failure impacts, and mitigations are cataloged, candidly highlighting the residual classical vulnerability at human authentication endpoints (WebAuthn/passkeys and external IdPs).</p>
+<p class="abstract">• Crypto-Agility, Incident Recovery State Machine, and Five-Stage Deployment Roadmap (Sections 7–9): Drawing on the classical breaks of NIST candidates SIKE and Rainbow, the paper establishes six crypto-agility principles (mandatory suite and policy_epoch identifiers, cryptographic abstraction layers, anti-rollback signed policy bundles, algorithm-family diversity including HQC backup KEMs and dormant hash-based SLH-DSA/LMS/XMSS backup roots, short-lived artifacts, and continuous inventory/drills). It specifies a five-state recovery machine (including an Emergency Lock path), five severity-tiered playbooks, proactive Merkle checkpoint re-notarization, telemetry metrics, and a five-stage implementation roadmap (Stages 0–4) alongside explicit empirical limits.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Security architects, applied cryptographers, and multi-agent AI engineers designing authentication, delegation, and long-term confidentiality across protocols such as MCP and A2A</p>
+<p class="abstract">• Enterprise information security teams, KMS/HSM operators, and platform owners planning organizational migration toward post-quantum cryptography (PQC) and crypto-agility</p>
+<p class="abstract">• Cybersecurity researchers and cryptographic standards practitioners (NIST FIPS 203/204/205, RATS, OAuth DPoP) working at the intersection of autonomous agent governance and post-quantum resilience</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Multi-Agent AI Security; Post-Quantum Cryptography; ML-DSA; ML-KEM; SLH-DSA; Crypto-Agility; Attenuating Delegation; Key Custody; Trust Assumptions; Merkle Audit Log; Dolev-Yao Model; Model Context Protocol; Agent2Agent; Dr.rer.nat Mai Thế Duy; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Hệ thống đa tác tử</li><li>Bảo mật hậu lượng tử</li><li>ML-DSA</li><li>ML-KEM</li><li>SLH-DSA</li><li>Crypto-agility</li><li>Xác thực và ủy quyền</li><li>Token thu hẹp</li><li>Giả định tin cậy</li><li>Quản lý khóa</li><li>Nhật ký kiểm toán Merkle</li><li>Mô hình Dolev-Yao</li><li>MCP</li><li>A2A</li><li>Dr.rer.nat Mai Thế Duy</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Thiết kế luồng xác thực và bảo mật cho hệ thống đa tác tử trước nguy cơ giải mã lượng tử (Chữ ký hậu lượng tử ML-DSA, khóa phiên, giả định tin cậy, quyền nắm khóa và crypto-agility). Zenodo. <a href="https://doi.org/10.5281/zenodo.24907556">https://doi.org/10.5281/zenodo.24907556</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24907556">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24907556">10.5281/zenodo.24907556</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24907555">10.5281/zenodo.24907555</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24907556">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bản thảo nghiên cứu (Preprint)</dd><dt>Toàn văn</dt><dd><a href="da-tac-tu-hau-luong-tu.pdf">da-tac-tu-hau-luong-tu.pdf</a><br><span class="note">129,2 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

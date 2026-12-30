@@ -1,0 +1,161 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiling tam giác bởi Cyclic Permutation Contraction | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24861401/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Tên tài liệu: Bài 4: Tiling tam giác bởi Cyclic Permutation Contraction — Hoán vị các cạnh, co một nửa: bốn ánh xạ dựng lại chính tam giác (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)">
+  <meta name="citation_title" content="Tiling tam giác bởi Cyclic Permutation Contraction">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/05">
+  <meta name="citation_doi" content="10.5281/zenodo.24861401">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24861401/Bai4-Tiling-Tam-Giac-CPC-LaTeX.pdf">
+  <meta name="citation_keywords" content="Cyclic Permutation Contraction; Hình học Fractal; Hệ hàm lặp IFS; Tọa độ barycentric; Điều kiện tập mở OSC; Đồ thị lân cận; Self-affine tile; Chuẩn phổ; Tỉ số vàng; Đơn hình Kuhn; Phép tam giác phân Freudenthal; Lát cắt tam giác; S.S DUYMT">
+  <meta name="DC.title" content="Tiling tam giác bởi Cyclic Permutation Contraction">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-05">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24861401">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24861401/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24861401/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24861401/",
+  "name": "Tiling tam giác bởi Cyclic Permutation Contraction",
+  "headline": "Tiling tam giác bởi Cyclic Permutation Contraction",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Bài 4: Tiling tam giác bởi Cyclic Permutation Contraction — Hoán vị các cạnh, co một nửa: bốn ánh xạ dựng lại chính tam giác (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0) Tác giả: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026 Tóm tắt nội dung: Công trình chuyên khảo và sư phạm gồm 12 trang (11 mục nội dung, 5 bài tập nghiên cứu và 10 tài liệu tham khảo) là Bài 4 thuộc Chương trình nghiên cứu Tiling trong Hình học Fractal, đánh dấu bước chuyển từ bộ công cụ nền tảng (tọa độ barycentric ở Bài 1, Điều kiện tập mở OSC ở Bài 2, đồ thị lân cận ở Bài 3) sang công trình kiến tạo cụ thể đầu tiên. Tác giả đề xuất quy tắc Cyclic Permutation Contraction (CPC) — hoán vị vòng các vectơ cạnh của đơn hình rồi co một nửa ($A_c u_j = \\frac{1}{2}u_{c(j)}$, $A_c^k = 2^{-k}I$) — và áp dụng trọn vẹn cho tam giác vuông cân $T = \\operatorname{conv}\\{O, A, B\\}$ với $O=(0,0)$, $A=(1,-1)$, $B=(0,-1)$. Nội dung bài viết được triển khai chặt chẽ qua bốn trụ cột lý thuyết và tính toán kiểm chứng: • Quy tắc CPC, ma trận $A_1$ và cấu trúc Barycentric (Mục 1–4): Tính tường minh ma trận tuyến tính $A_1 = \\begin{pmatrix} -1/2 & -1/2 \\\\ 0 & 1/2 \\end{pmatrix}$ thỏa $A_1^2 = \\frac{1}{4}I$, $\\det A_1 = -\\frac{1}{4}$, có trị riêng $\\pm \\frac{1}{2}$ và bản chất hình học $A_1 = \\frac{1}{2}\\sigma$ — trong đó $\\sigma = 2A_1$ là phép đối xứng xiên giữ nguyên trung tuyến $OP$ và hoán đổi $A \\leftrightarrow B$ theo phương $AB$. Chuyển bốn ánh xạ co $\\{f_1, f_2, f_3, f_4\\}$ sang tọa độ barycentric để làm lộ dạng chuẩn: $f_1(\\lambda)=\\frac{1}{2}(\\Pi\\lambda+e_O)$, $f_2(\\lambda)=\\frac{1}{2}(\\Pi\\lambda+e_B)$, $f_3(\\lambda)=\\frac{1}{2}(\\Pi\\lambda+e_A)$ và $f_4(\\lambda)=\\frac{1}{2}(\\mathbf{1}-\\Pi\\lambda)$, trong đó $\\Pi$ đổi chỗ hai tọa độ $\\lambda_A, \\lambda_B$ và giữ nguyên đỉnh $O$. • Hệ số co Euclid ($\\varphi/2$) và Hai phép chuẩn hóa thành đồng dạng (Mục 5): Chứng minh các $f_i$ là phép co thực sự theo khoảng cách Euclid nhưng không phải phép đồng dạng, với các giá trị kỳ dị $s_{\\max} = \\frac{1+\\sqrt{5}}{4} = \\frac{\\varphi}{2} \\approx 0.8090$ (nửa tỉ số vàng!) và $s_{\\min} = \\frac{\\sqrt{5}-1}{4} \\approx 0.3090$. Để khôi phục tính đồng dạng, tác giả trình bày hai cách chuẩn hóa đối ứng: (1) Chuẩn hóa bằng tọa độ — lợi dụng tính bất biến affine của tọa độ barycentric để liên hợp sang tam giác đều $\\Delta$ qua $\\Phi$, biến $g_i = \\Phi \\circ f_i \\circ \\Phi^{-1}$ thành phép đồng dạng Euclid tỉ số đúng $\\frac{1}{2}$ (lấy đối xứng trực giao qua trung tuyến $30^\\circ$) cùng chuẩn thích nghi $\\|X\\|\\Phi = |L\\Phi X|$; (2) Chuẩn hóa bằng động lực học — lặp hai lần tạo hệ 16 phép vị tự Euclid $f_i f_j$ có phần tuyến tính $\\pm\\frac{1}{4}I$ và cùng attractor. • Attractor $T$, OSC mạnh và Kiểm chứng Đồ thị lân cận (Mục 6–8): Mô tả bốn mảnh $T_1, T_2, T_3, T_4$ bằng bất đẳng thức barycentric để chứng minh $T = \\mathcal{H}(T)$ là attractor duy nhất theo Định lý Hutchinson, không chồng lấn về độ đo ($\\mathcal{L}(T_i) = \\frac{1}{8}$) và thỏa cả OSC lẫn OSC mạnh trên $V = \\operatorname{int} T = \\{\\lambda_O, \\lambda_A, \\lambda_B > 0\\}$, qua đó xác nhận $T$ là một self-affine tile có chiều Hausdorff $s = 2$. Kết hợp chạy thuật toán dựng đồ thị lân cận (Bài 3) bằng số hữu tỉ chính xác: thu được 12 ánh xạ hàng xóm đẳng cự $x \\mapsto \\pm x + v$ (3 đối xứng tâm qua trung điểm cạnh, 3 qua đỉnh, 6 tịnh tiến), không có cạnh về $\\mathrm{id}$, chứng minh cơ chế mở rộng định lý Bài 3 cho hệ không đồng dạng nhờ điều kiện giãn ngược $1/s_{\\max} \\approx 1.236 > 1$. Minh họa trực quan cấp chia 64 mảnh ($|i|=3$) và phép tam giác phân $\\mathbb{R}^2$ theo $\\mathbb{Z}^2$. • Hướng mở rộng đa chiều, Đơn hình Kuhn và Bài tập nghiên cứu (Mục 9–11): Khảo sát quy tắc CPC trên hình bình hành, tích Descartes ($K_1 \\times K_2$, như lăng trụ tam giác $T \\times [0,1]$ với 8 ánh xạ), và chỉ ra lý do sơ đồ “góc + giữa” đổ vỡ trong không gian ba chiều (phần lõi tứ diện là bát diện). Tác giả đề xuất và kiểm chứng bằng máy tính với đơn hình Kuhn $S_n = \\operatorname{conv}\\{0, e_1, \\dots, e_1+\\dots+e_n\\}$ cho $n = 2, 3, 4$, chứng minh $S_n$ là attractor của $2^n$ phép đồng dạng Euclid $x \\mapsto \\frac{1}{2}(P_\\pi x + k)$ — nơi hoán vị vòng thực sự xuất hiện từ $n = 3$. Kết thúc bằng 5 bài tập nghiên cứu từ tính tay đến bài toán mở về tứ diện chính quy và tứ diện Hill. Bài viết kết hợp nhuần nhuyễn chứng minh giải tích – đại số tuyến tính chặt chẽ với trực quan hình học (biểu đồ phân rã mảnh, sơ đồ liên hợp tam giác đều, lưới 64 mảnh màu) và kiểm chứng tính toán chính xác trên máy tính. Đối tượng người đọc: • Sinh viên, học viên cao học và nhà nghiên cứu các ngành Hình học Fractal, Hệ hàm lặp (IFS), Lý thuyết Tiling tự affine và Topo tổ hợp muốn nắm vững một ví dụ mẫu mực nối kết tọa độ barycentric, OSC và đồ thị lân cận • Giảng viên Toán đại học tìm kiếm tài liệu giảng dạy chuyên đề sâu về sự khác biệt giữa phép co self-affine và phép đồng dạng, chuẩn phổ kỳ dị và kỹ thuật chuẩn hóa không gian metric • Chuyên gia và kỹ sư quan tâm đến phép chia…",
+  "keywords": [
+    "Cyclic Permutation Contraction",
+    "Hình học Fractal",
+    "Hệ hàm lặp IFS",
+    "Tọa độ barycentric",
+    "Điều kiện tập mở OSC",
+    "Đồ thị lân cận",
+    "Self-affine tile",
+    "Chuẩn phổ",
+    "Tỉ số vàng",
+    "Đơn hình Kuhn",
+    "Phép tam giác phân Freudenthal",
+    "Lát cắt tam giác",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24861401"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24861401",
+    "https://zenodo.org/records/24861401"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24861401/Bai4-Tiling-Tam-Giac-CPC-LaTeX.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Tiling tam giác bởi Cyclic Permutation Contraction</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-05">05 tháng 12 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="Bai4-Tiling-Tam-Giac-CPC-LaTeX.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24861401">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Bài 4: Tiling tam giác bởi Cyclic Permutation Contraction — Hoán vị các cạnh, co một nửa: bốn ánh xạ dựng lại chính tam giác (Tài liệu bổ trợ — Chương trình nghiên cứu Tiling trong Hình học Fractal, Bản 1.0)</p>
+<p class="abstract">Tác giả: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Công trình chuyên khảo và sư phạm gồm 12 trang (11 mục nội dung, 5 bài tập nghiên cứu và 10 tài liệu tham khảo) là Bài 4 thuộc Chương trình nghiên cứu Tiling trong Hình học Fractal, đánh dấu bước chuyển từ bộ công cụ nền tảng (tọa độ barycentric ở Bài 1, Điều kiện tập mở OSC ở Bài 2, đồ thị lân cận ở Bài 3) sang công trình kiến tạo cụ thể đầu tiên. Tác giả đề xuất quy tắc Cyclic Permutation Contraction (CPC) — hoán vị vòng các vectơ cạnh của đơn hình rồi co một nửa ($A_c u_j = \frac{1}{2}u_{c(j)}$, $A_c^k = 2^{-k}I$) — và áp dụng trọn vẹn cho tam giác vuông cân $T = \operatorname{conv}\{O, A, B\}$ với $O=(0,0)$, $A=(1,-1)$, $B=(0,-1)$.</p>
+<p class="abstract">Nội dung bài viết được triển khai chặt chẽ qua bốn trụ cột lý thuyết và tính toán kiểm chứng:</p>
+<p class="abstract">• Quy tắc CPC, ma trận $A_1$ và cấu trúc Barycentric (Mục 1–4): Tính tường minh ma trận tuyến tính $A_1 = \begin{pmatrix} -1/2 &amp; -1/2 \\ 0 &amp; 1/2 \end{pmatrix}$ thỏa $A_1^2 = \frac{1}{4}I$, $\det A_1 = -\frac{1}{4}$, có trị riêng $\pm \frac{1}{2}$ và bản chất hình học $A_1 = \frac{1}{2}\sigma$ — trong đó $\sigma = 2A_1$ là phép đối xứng xiên giữ nguyên trung tuyến $OP$ và hoán đổi $A \leftrightarrow B$ theo phương $AB$. Chuyển bốn ánh xạ co $\{f_1, f_2, f_3, f_4\}$ sang tọa độ barycentric để làm lộ dạng chuẩn: $f_1(\lambda)=\frac{1}{2}(\Pi\lambda+e_O)$, $f_2(\lambda)=\frac{1}{2}(\Pi\lambda+e_B)$, $f_3(\lambda)=\frac{1}{2}(\Pi\lambda+e_A)$ và $f_4(\lambda)=\frac{1}{2}(\mathbf{1}-\Pi\lambda)$, trong đó $\Pi$ đổi chỗ hai tọa độ $\lambda_A, \lambda_B$ và giữ nguyên đỉnh $O$.</p>
+<p class="abstract">• Hệ số co Euclid ($\varphi/2$) và Hai phép chuẩn hóa thành đồng dạng (Mục 5): Chứng minh các $f_i$ là phép co thực sự theo khoảng cách Euclid nhưng không phải phép đồng dạng, với các giá trị kỳ dị $s_{\max} = \frac{1+\sqrt{5}}{4} = \frac{\varphi}{2} \approx 0.8090$ (nửa tỉ số vàng!) và $s_{\min} = \frac{\sqrt{5}-1}{4} \approx 0.3090$. Để khôi phục tính đồng dạng, tác giả trình bày hai cách chuẩn hóa đối ứng: (1) Chuẩn hóa bằng tọa độ — lợi dụng tính bất biến affine của tọa độ barycentric để liên hợp sang tam giác đều $\Delta$ qua $\Phi$, biến $g_i = \Phi \circ f_i \circ \Phi^{-1}$ thành phép đồng dạng Euclid tỉ số đúng $\frac{1}{2}$ (lấy đối xứng trực giao qua trung tuyến $30^\circ$) cùng chuẩn thích nghi $\|X\|\Phi = |L\Phi X|$; (2) Chuẩn hóa bằng động lực học — lặp hai lần tạo hệ 16 phép vị tự Euclid $f_i f_j$ có phần tuyến tính $\pm\frac{1}{4}I$ và cùng attractor.</p>
+<p class="abstract">• Attractor $T$, OSC mạnh và Kiểm chứng Đồ thị lân cận (Mục 6–8): Mô tả bốn mảnh $T_1, T_2, T_3, T_4$ bằng bất đẳng thức barycentric để chứng minh $T = \mathcal{H}(T)$ là attractor duy nhất theo Định lý Hutchinson, không chồng lấn về độ đo ($\mathcal{L}(T_i) = \frac{1}{8}$) và thỏa cả OSC lẫn OSC mạnh trên $V = \operatorname{int} T = \{\lambda_O, \lambda_A, \lambda_B &gt; 0\}$, qua đó xác nhận $T$ là một self-affine tile có chiều Hausdorff $s = 2$. Kết hợp chạy thuật toán dựng đồ thị lân cận (Bài 3) bằng số hữu tỉ chính xác: thu được 12 ánh xạ hàng xóm đẳng cự $x \mapsto \pm x + v$ (3 đối xứng tâm qua trung điểm cạnh, 3 qua đỉnh, 6 tịnh tiến), không có cạnh về $\mathrm{id}$, chứng minh cơ chế mở rộng định lý Bài 3 cho hệ không đồng dạng nhờ điều kiện giãn ngược $1/s_{\max} \approx 1.236 &gt; 1$. Minh họa trực quan cấp chia 64 mảnh ($|i|=3$) và phép tam giác phân $\mathbb{R}^2$ theo $\mathbb{Z}^2$.</p>
+<p class="abstract">• Hướng mở rộng đa chiều, Đơn hình Kuhn và Bài tập nghiên cứu (Mục 9–11): Khảo sát quy tắc CPC trên hình bình hành, tích Descartes ($K_1 \times K_2$, như lăng trụ tam giác $T \times [0,1]$ với 8 ánh xạ), và chỉ ra lý do sơ đồ “góc + giữa” đổ vỡ trong không gian ba chiều (phần lõi tứ diện là bát diện). Tác giả đề xuất và kiểm chứng bằng máy tính với đơn hình Kuhn $S_n = \operatorname{conv}\{0, e_1, \dots, e_1+\dots+e_n\}$ cho $n = 2, 3, 4$, chứng minh $S_n$ là attractor của $2^n$ phép đồng dạng Euclid $x \mapsto \frac{1}{2}(P_\pi x + k)$ — nơi hoán vị vòng thực sự xuất hiện từ $n = 3$. Kết thúc bằng 5 bài tập nghiên cứu từ tính tay đến bài toán mở về tứ diện chính quy và tứ diện Hill.</p>
+<p class="abstract">Bài viết kết hợp nhuần nhuyễn chứng minh giải tích – đại số tuyến tính chặt chẽ với trực quan hình học (biểu đồ phân rã mảnh, sơ đồ liên hợp tam giác đều, lưới 64 mảnh màu) và kiểm chứng tính toán chính xác trên máy tính.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Sinh viên, học viên cao học và nhà nghiên cứu các ngành Hình học Fractal, Hệ hàm lặp (IFS), Lý thuyết Tiling tự affine và Topo tổ hợp muốn nắm vững một ví dụ mẫu mực nối kết tọa độ barycentric, OSC và đồ thị lân cận</p>
+<p class="abstract">• Giảng viên Toán đại học tìm kiếm tài liệu giảng dạy chuyên đề sâu về sự khác biệt giữa phép co self-affine và phép đồng dạng, chuẩn phổ kỳ dị và kỹ thuật chuẩn hóa không gian metric</p>
+<p class="abstract">• Chuyên gia và kỹ sư quan tâm đến phép chia lưới đơn hình (simplicial grid refinement theo Kuhn–Freudenthal) trong đồ họa máy tính, phần tử hữu hạn (FEM) và mô hình hóa hình học $n$ chiều</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Cyclic Permutation Contraction; Hình học Fractal; Hệ hàm lặp IFS; Tọa độ barycentric; Điều kiện tập mở OSC; Đồ thị lân cận; Self-affine tile; Chuẩn phổ; Tỉ số vàng; Đơn hình Kuhn; Phép tam giác phân Freudenthal; Lát cắt tam giác; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Article 4: Triangle Tiling by Cyclic Permutation Contraction — Permuting Edges, Halving Scale: Four Maps Reconstructing the Triangle (Supplementary Monograph — Research Program on Tiling in Fractal Geometry, Version 1.0)</p>
+<p class="abstract">Author: Dr.rer.nat MAI THE DUY ( S.S DUYMT ), 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 12-page monograph and pedagogical study (comprising 11 sections, five research exercises, and 10 references) is Article 4 of the Research Program on Tiling in Fractal Geometry, marking the transition from foundational machinery (barycentric coordinates in Article 1, Open Set Condition in Article 2, and neighbor graphs in Article 3) to a first complete geometric construction. The author introduces the Cyclic Permutation Contraction (CPC) rule—cyclically permuting the edge vectors of a simplex and contracting by one-half ($A_c u_j = \frac{1}{2}u_{c(j)}$, $A_c^k = 2^{-k}I$)—and applies it to the right isosceles triangle $T = \operatorname{conv}\{O, A, B\}$ with $O=(0,0)$, $A=(1,-1)$, $B=(0,-1)$.</p>
+<p class="abstract">The paper develops its theoretical analysis and computational verification across four main pillars:</p>
+<p class="abstract">• CPC Rule, Matrix $A_1$, and Barycentric Normal Form (Sections 1–4): Computes explicitly the linear CPC matrix $A_1 = \begin{pmatrix} -1/2 &amp; -1/2 \\ 0 &amp; 1/2 \end{pmatrix}$ satisfying $A_1^2 = \frac{1}{4}I$, $\det A_1 = -\frac{1}{4}$, eigenvalues $\pm\frac{1}{2}$, and geometric decomposition $A_1 = \frac{1}{2}\sigma$, where $\sigma := 2A_1$ is an oblique reflection fixing the median $OP$ and swapping $A \leftrightarrow B$ along $\overrightarrow{AB}$. Translates the four affine contractions $\{f_1, f_2, f_3, f_4\}$ into barycentric coordinates: $f_1(\lambda)=\frac{1}{2}(\Pi\lambda+e_O)$, $f_2(\lambda)=\frac{1}{2}(\Pi\lambda+e_B)$, $f_3(\lambda)=\frac{1}{2}(\Pi\lambda+e_A)$, and $f_4(\lambda)=\frac{1}{2}(\mathbf{1}-\Pi\lambda)$, where $\Pi$ swaps $\lambda_A \leftrightarrow \lambda_B$ while fixing $O$.</p>
+<p class="abstract">• Euclidean Spectral Norm ($\varphi/2$) and Two Normalizations to Similarities (Section 5): Proves via singular value analysis that each $f_i$ is a genuine Euclidean contraction yet not a similarity, with singular values $s_{\max} = \frac{1+\sqrt{5}}{4} = \frac{\varphi}{2} \approx 0.8090$ (half the golden ratio) and $s_{\min} = \frac{\sqrt{5}-1}{4} \approx 0.3090$. Two complementary normalizations are established: (1) Coordinate normalization—using affine invariance of barycentric coordinates to conjugate $\{f_i\}$ onto an equilateral triangle $\Delta$ via $\Phi$, turning $g_i = \Phi \circ f_i \circ \Phi^{-1}$ into exact Euclidean similarities of ratio $\frac{1}{2}$ (orthogonal reflection across the $30^\circ$ median) and defining the adapted norm $\|X\|\Phi = |L\Phi X|$; (2) Dynamical normalization—iterating twice to yield 16 Euclidean homotheties $f_i f_j$ with linear part $\pm\frac{1}{4}I$ sharing the same attractor.</p>
+<p class="abstract">• Attractor $T$, Strong OSC, and Exact Neighbor Graph Verification (Sections 6–8): Characterizes the four sub-triangles via barycentric inequalities to prove $T = \mathcal{H}(T)$ is the unique Hutchinson attractor, measure-disjoint ($\mathcal{L}(T_i) = \frac{1}{8}$), and satisfies both OSC and strong OSC with $V = \operatorname{int} T = \{\lambda_O, \lambda_A, \lambda_B &gt; 0\}$, confirming $T$ as a self-affine tile of Hausdorff dimension $s = 2$. Exact rational computation of the neighbor graph (Article 3) identifies 12 isometric neighbor maps $x \mapsto \pm x + v$ (three edge-midpoint reflections, three vertex reflections, and six translations) with no edge returning to $\mathrm{id}$, demonstrating how Article 3 extends to non-similarities whenever $f_k^{-1}$ expands distances by at least $1/s_{\max} \approx 1.236 &gt; 1$. Visualizes the 64-piece level-3 subdivision and its $\mathbb{Z}^2$ lattice triangulation of $\mathbb{R}^2$.</p>
+<p class="abstract">• Higher-Dimensional Extensions, Kuhn Simplices, and Research Exercises (Sections 9–11): Explores generalizations to parallelograms, Cartesian products ($K_1 \times K_2$, e.g., the triangular prism $T \times [0,1]$ with 8 maps), and explains why the “corner + center” decomposition fails for 3D tetrahedra (leaving an octahedral core). Identifies Kuhn simplices $S_n = \operatorname{conv}\{0, e_1, \dots, e_1+\dots+e_n\}$ (Kuhn–Freudenthal triangulations) as the natural $n$-dimensional extension, computationally verifying for $n=2, 3, 4$ that $S_n$ is the attractor of $2^n$ Euclidean similarities $x \mapsto \frac{1}{2}(P_\pi x + k)$ where genuine cyclic permutations emerge from $n=3$. Concludes with five research exercises spanning hand checks to open problems on regular and Hill tetrahedra.</p>
+<p class="abstract">Combining rigorous linear-algebraic proofs, clean geometric diagrams (equilateral conjugation, 64-tile subdivision), and exact rational computer verification, the work serves as both a research case study and an advanced pedagogical text.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Undergraduate students, graduate students, and researchers in Fractal Geometry, Iterated Function Systems (IFS), Self-Affine Tilings, and Combinatorial Topology seeking a complete bridge between barycentric coordinates, OSC, and neighbor graphs</p>
+<p class="abstract">• University mathematics instructors looking for structured teaching material illustrating the distinction between self-affine contractions and similarities, singular-value contraction bounds, and metric normalization</p>
+<p class="abstract">• Computational geometry and numerical simulation specialists interested in Kuhn–Freudenthal simplicial grid refinement in computer graphics, finite element methods (FEM), and $n$-dimensional tilings</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Cyclic Permutation Contraction; Fractal Geometry; Iterated Function Systems; Barycentric Coordinates; Open Set Condition; Neighbor Graph; Self-Affine Tile; Spectral Norm; Golden Ratio; Kuhn Simplex; Freudenthal Triangulation; Triangle Tiling; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Cyclic Permutation Contraction</li><li>Hình học Fractal</li><li>Hệ hàm lặp IFS</li><li>Tọa độ barycentric</li><li>Điều kiện tập mở OSC</li><li>Đồ thị lân cận</li><li>Self-affine tile</li><li>Chuẩn phổ</li><li>Tỉ số vàng</li><li>Đơn hình Kuhn</li><li>Phép tam giác phân Freudenthal</li><li>Lát cắt tam giác</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Tiling tam giác bởi Cyclic Permutation Contraction. Zenodo. <a href="https://doi.org/10.5281/zenodo.24861401">https://doi.org/10.5281/zenodo.24861401</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24861401">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24861401">10.5281/zenodo.24861401</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24861400">10.5281/zenodo.24861400</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24861401">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="Bai4-Tiling-Tam-Giac-CPC-LaTeX.pdf">Bai4_Tiling_Tam_Giac_CPC_LaTeX.pdf</a><br><span class="note">155,2 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

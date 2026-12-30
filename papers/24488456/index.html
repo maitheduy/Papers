@@ -1,0 +1,168 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24488456/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Công trình tiểu luận khoa học máy tính lượng tử và tự học chuyên sâu gồm 32 trang này giải mã một câu hỏi nền tảng thường bị che mờ bởi truyền thông công nghệ: một bài toán phải có cấu trúc như thế nào để phép biến đổi lượng tử trích xuất được thông tin với ít tài nguyên hơn phương án cổ điển? Chỉ…">
+  <meta name="citation_title" content="Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/24">
+  <meta name="citation_doi" content="10.5281/zenodo.24488456">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24488456/May-tinh-luong-tu.pdf">
+  <meta name="citation_keywords" content="Khoa học máy tính lượng tử; Thuật toán lượng tử; Giao thoa biên độ; Chồng chập; Pha phản hồi; Deutsch-Jozsa; Thuật toán Shor; Biến đổi Fourier lượng tử; Mô phỏng lượng tử; Thuật toán Grover; Khuếch đại biên độ; Cận dưới lượng tử; Kiến trúc lai CPU-GPU-QPU; Sửa lỗi lượng tử; Thuật toán biến phân VQE; Khung Duymt; Tăng tốc lượng tử; S.S DUYMT">
+  <meta name="DC.title" content="Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-24">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24488456">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24488456/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24488456/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24488456/",
+  "name": "Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử",
+  "headline": "Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Công trình tiểu luận khoa học máy tính lượng tử và tự học chuyên sâu gồm 32 trang này giải mã một câu hỏi nền tảng thường bị che mờ bởi truyền thông công nghệ: một bài toán phải có cấu trúc như thế nào để phép biến đổi lượng tử trích xuất được thông tin với ít tài nguyên hơn phương án cổ điển? Chỉ sử dụng nền tảng xác suất cơ bản, vectơ, số phức và lượng giác, tài liệu bóc tách rạch ròi ranh giới giữa biểu diễn $2^n$ biên độ của thanh ghi $n$ qubit với lượng thông tin $n$ bit thực sự đọc được sau phép đo, đồng thời thiết lập kỷ luật so sánh hiệu năng dựa trên ba đơn vị chuẩn: số truy vấn hộp đen, số cổng và độ sâu mạch, và thời gian đầu cuối (end-to-end). Nội dung tiểu luận được xây dựng chặt chẽ qua năm chương logic: • Chương 1 — Vì sao tác vụ thông thường vẫn thuộc về máy cổ điển: Phân tích ba rào cản khiến bộ xử lý lượng tử (QPU) không thay thế CPU/GPU cho các tác vụ tương tác thông thường: (1) dây chuyền phụ thuộc tuần tự, độ sâu mạch và khoảng cách giữa cổng vật lý với cổng logic; (2) chi phí chuẩn bị và nạp–xuất dữ liệu cổ điển ($bN + a\\sqrt{N}$, điều kiện khấu hao $K$ lượt khi tái sử dụng bảng); và (3) giới hạn của phép đo trực tiếp sau khi tính hàm $U_f$. Tác giả đề xuất phép thử 4 dòng giúp phân loại chi phí trước khi đánh giá thuật toán. • Chương 2 — Từ chồng chập đến giao thoa: Dựng cơ chế thuật toán từ các mạch một và hai qubit. Làm rõ vai trò của pha tương đối (khác pha toàn cục $e^{i\\theta}$), phép cộng trừ qua cổng Hadamard, hạng chéo giao thoa $|a + b|^2 = |a|^2 + |b|^2 + 2\\operatorname{Re}(a\\bar{b})$, và cách nhãn phụ lưu thông tin đường đi làm triệt tiêu giao thoa nếu không dọn thanh ghi phụ bằng tính toán ngược ($V^{-1}$). Chương này cũng giải thích vì sao vướng víu tự nó chưa chứng minh tăng tốc (như các mạch Clifford mô phỏng được hiệu quả cổ điển), cùng cơ chế pha phản hồi, đo đúng cơ sở và tác động của mất kết hợp pha. • Chương 3 — Bản đồ tăng tốc theo cấu trúc bài toán: Đối chiếu hệ thống năm họ bài toán kinh điển theo đúng giả thiết và đối thủ cổ điển: (1) Deutsch–Jozsa đọc trung bình dấu bằng một truy vấn ($N/2 + 1$ tất định cổ điển nhưng chỉ $O(1)$ mẫu khi cho phép sai số cố định); (2) Tìm chu kỳ và Shor dùng QFT biến khoảng cách đều thành đỉnh tần số (chỉ rõ ranh giới giữa kết quả đa thức theo số bit $L$ và việc chưa có cận dưới cổ điển siêu đa thức); (3) Mô phỏng hệ lượng tử cho đại lượng quan sát của Hamilton $e^{-itH}$ cùng bài toán sai số thuật toán, lấy mẫu và chồng lấp trạng thái ban đầu; (4) Grover qua hình học hai phép phản xạ quay góc $\\sin\\theta = \\sqrt{M/N}$, hiện tượng đi quá đích và cận dưới $\\Omega(\\sqrt{N})$ cho tìm kiếm mù cấu trúc; và (5) Sắp xếp dựa trên so sánh với cận dưới lượng tử $\\Omega(N \\log N)$. Chương kết bằng bảng phân loại ba loại bằng chứng tăng tốc (truy vấn, đối thủ tốt nhất đã biết, và thực nghiệm). • Chương 4 — Kiến trúc lai và cách kiểm chứng: Trình bày mô hình phân công CPU–GPU–QPU, công thức ngân sách thời gian $T_{\\text{hybrid}} = T_{\\text{prep}} + T_{\\text{compile}} + K(T_{\\text{comm}} + R T_{\\text{shot}} + T_{\\text{post}})$ và ngưỡng hòa vốn. Phân tích độ chính xác thống kê khi lấy mẫu ($\\Pr(|\\hat{\\mu} - \\mu| \\ge \\varepsilon) \\le 1/(R\\varepsilon^2)$), nguyên lý sửa lỗi lượng tử (mã lật bit 3 qubit, tỷ lệ qubit vật lý trên qubit logic), ngân sách lỗi theo cận hợp $G p_L$, cấu trúc ba tầng xấp xỉ của thuật toán biến phân lượng tử (VQE), phép tính kiểu Amdahl $(1 - s) + s/a$ chọn hạt nhân tính toán và chuẩn mực báo cáo thực nghiệm công bằng. • Chương 5 — Thực hành và tự kiểm chứng: Cung cấp hệ thống bài tập tính tay có lời giải chi tiết về pha, nhãn đường đi, xác suất ngoài lời hứa, khấu hao chi phí dựng bảng trong Grover, cùng Phiếu kiểm tra và thang 10 điểm theo Khung Duymt giúp người đọc tự thẩm định mọi tuyên bố tăng tốc lượng tử và kiểm chứng các phép tính do AI đề xuất. Tác phẩm khẳng định thông điệp cốt lõi: giá trị của tính toán lượng tử không nằm ở khẩu hiệu xử lý đồng thời $2^n$ trạng thái, mà ở khả năng thiết kế giao thoa biên độ để trích xuất đúng thông tin cần đọc, đi kèm mô hình chi phí, sai số và đối thủ cổ điển minh bạch. Đối tượng người đọc: • Sinh viên đại học, học sinh chuyên Toán–Tin và người tự học Khoa học máy tính lượng tử muốn nắm vững cơ chế thuật toán bằng tính toán cụ thể thay vì phép ẩn dụ đại chúng • Kỹ sư phần mềm, nhà khoa học dữ liệu và kiến trúc sư hệ thống tìm hiểu mô hình lai CPU–GPU–QPU, ngân sách thời gian và tính khả thi khi đưa tác vụ lên bộ đồng xử lý lượng tử • Giảng viên, nghiên cứu sinh và người đọc báo cáo công nghệ cần khung tiêu chí chặt chẽ để đánh giá, phản biện và kiểm chứng các tuyên bố “tăng tốc lượng tử” Từ khóa (Keywords): Khoa học máy tính lượng tử; Thuật toán lượng tử; Giao thoa biên độ; Chồng chập; Pha phản hồi; Deutsch-Jozsa; Thuật toán Shor; Biến đổi Fourier lượng tử; Mô phỏng lượng tử; Thuật toán Grover; Khuếch đại biên độ…",
+  "keywords": [
+    "Khoa học máy tính lượng tử",
+    "Thuật toán lượng tử",
+    "Giao thoa biên độ",
+    "Chồng chập",
+    "Pha phản hồi",
+    "Deutsch-Jozsa",
+    "Thuật toán Shor",
+    "Biến đổi Fourier lượng tử",
+    "Mô phỏng lượng tử",
+    "Thuật toán Grover",
+    "Khuếch đại biên độ",
+    "Cận dưới lượng tử",
+    "Kiến trúc lai CPU-GPU-QPU",
+    "Sửa lỗi lượng tử",
+    "Thuật toán biến phân VQE",
+    "Khung Duymt",
+    "Tăng tốc lượng tử",
+    "S.S DUYMT"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24488456"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24488456",
+    "https://zenodo.org/records/24488456"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24488456/May-tinh-luong-tu.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-24">24 tháng 11 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="May-tinh-luong-tu.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24488456">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Công trình tiểu luận khoa học máy tính lượng tử và tự học chuyên sâu gồm 32 trang này giải mã một câu hỏi nền tảng thường bị che mờ bởi truyền thông công nghệ: một bài toán phải có cấu trúc như thế nào để phép biến đổi lượng tử trích xuất được thông tin với ít tài nguyên hơn phương án cổ điển? Chỉ sử dụng nền tảng xác suất cơ bản, vectơ, số phức và lượng giác, tài liệu bóc tách rạch ròi ranh giới giữa biểu diễn $2^n$ biên độ của thanh ghi $n$ qubit với lượng thông tin $n$ bit thực sự đọc được sau phép đo, đồng thời thiết lập kỷ luật so sánh hiệu năng dựa trên ba đơn vị chuẩn: số truy vấn hộp đen, số cổng và độ sâu mạch, và thời gian đầu cuối (end-to-end).</p>
+<p class="abstract">Nội dung tiểu luận được xây dựng chặt chẽ qua năm chương logic:</p>
+<p class="abstract">• Chương 1 — Vì sao tác vụ thông thường vẫn thuộc về máy cổ điển: Phân tích ba rào cản khiến bộ xử lý lượng tử (QPU) không thay thế CPU/GPU cho các tác vụ tương tác thông thường: (1) dây chuyền phụ thuộc tuần tự, độ sâu mạch và khoảng cách giữa cổng vật lý với cổng logic; (2) chi phí chuẩn bị và nạp–xuất dữ liệu cổ điển ($bN + a\sqrt{N}$, điều kiện khấu hao $K$ lượt khi tái sử dụng bảng); và (3) giới hạn của phép đo trực tiếp sau khi tính hàm $U_f$. Tác giả đề xuất phép thử 4 dòng giúp phân loại chi phí trước khi đánh giá thuật toán.</p>
+<p class="abstract">• Chương 2 — Từ chồng chập đến giao thoa: Dựng cơ chế thuật toán từ các mạch một và hai qubit. Làm rõ vai trò của pha tương đối (khác pha toàn cục $e^{i\theta}$), phép cộng trừ qua cổng Hadamard, hạng chéo giao thoa $|a + b|^2 = |a|^2 + |b|^2 + 2\operatorname{Re}(a\bar{b})$, và cách nhãn phụ lưu thông tin đường đi làm triệt tiêu giao thoa nếu không dọn thanh ghi phụ bằng tính toán ngược ($V^{-1}$). Chương này cũng giải thích vì sao vướng víu tự nó chưa chứng minh tăng tốc (như các mạch Clifford mô phỏng được hiệu quả cổ điển), cùng cơ chế pha phản hồi, đo đúng cơ sở và tác động của mất kết hợp pha.</p>
+<p class="abstract">• Chương 3 — Bản đồ tăng tốc theo cấu trúc bài toán: Đối chiếu hệ thống năm họ bài toán kinh điển theo đúng giả thiết và đối thủ cổ điển: (1) Deutsch–Jozsa đọc trung bình dấu bằng một truy vấn ($N/2 + 1$ tất định cổ điển nhưng chỉ $O(1)$ mẫu khi cho phép sai số cố định); (2) Tìm chu kỳ và Shor dùng QFT biến khoảng cách đều thành đỉnh tần số (chỉ rõ ranh giới giữa kết quả đa thức theo số bit $L$ và việc chưa có cận dưới cổ điển siêu đa thức); (3) Mô phỏng hệ lượng tử cho đại lượng quan sát của Hamilton $e^{-itH}$ cùng bài toán sai số thuật toán, lấy mẫu và chồng lấp trạng thái ban đầu; (4) Grover qua hình học hai phép phản xạ quay góc $\sin\theta = \sqrt{M/N}$, hiện tượng đi quá đích và cận dưới $\Omega(\sqrt{N})$ cho tìm kiếm mù cấu trúc; và (5) Sắp xếp dựa trên so sánh với cận dưới lượng tử $\Omega(N \log N)$. Chương kết bằng bảng phân loại ba loại bằng chứng tăng tốc (truy vấn, đối thủ tốt nhất đã biết, và thực nghiệm).</p>
+<p class="abstract">• Chương 4 — Kiến trúc lai và cách kiểm chứng: Trình bày mô hình phân công CPU–GPU–QPU, công thức ngân sách thời gian $T_{\text{hybrid}} = T_{\text{prep}} + T_{\text{compile}} + K(T_{\text{comm}} + R T_{\text{shot}} + T_{\text{post}})$ và ngưỡng hòa vốn. Phân tích độ chính xác thống kê khi lấy mẫu ($\Pr(|\hat{\mu} - \mu| \ge \varepsilon) \le 1/(R\varepsilon^2)$), nguyên lý sửa lỗi lượng tử (mã lật bit 3 qubit, tỷ lệ qubit vật lý trên qubit logic), ngân sách lỗi theo cận hợp $G p_L$, cấu trúc ba tầng xấp xỉ của thuật toán biến phân lượng tử (VQE), phép tính kiểu Amdahl $(1 - s) + s/a$ chọn hạt nhân tính toán và chuẩn mực báo cáo thực nghiệm công bằng.</p>
+<p class="abstract">• Chương 5 — Thực hành và tự kiểm chứng: Cung cấp hệ thống bài tập tính tay có lời giải chi tiết về pha, nhãn đường đi, xác suất ngoài lời hứa, khấu hao chi phí dựng bảng trong Grover, cùng Phiếu kiểm tra và thang 10 điểm theo Khung Duymt giúp người đọc tự thẩm định mọi tuyên bố tăng tốc lượng tử và kiểm chứng các phép tính do AI đề xuất.</p>
+<p class="abstract">Tác phẩm khẳng định thông điệp cốt lõi: giá trị của tính toán lượng tử không nằm ở khẩu hiệu xử lý đồng thời $2^n$ trạng thái, mà ở khả năng thiết kế giao thoa biên độ để trích xuất đúng thông tin cần đọc, đi kèm mô hình chi phí, sai số và đối thủ cổ điển minh bạch.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Sinh viên đại học, học sinh chuyên Toán–Tin và người tự học Khoa học máy tính lượng tử muốn nắm vững cơ chế thuật toán bằng tính toán cụ thể thay vì phép ẩn dụ đại chúng</p>
+<p class="abstract">• Kỹ sư phần mềm, nhà khoa học dữ liệu và kiến trúc sư hệ thống tìm hiểu mô hình lai CPU–GPU–QPU, ngân sách thời gian và tính khả thi khi đưa tác vụ lên bộ đồng xử lý lượng tử</p>
+<p class="abstract">• Giảng viên, nghiên cứu sinh và người đọc báo cáo công nghệ cần khung tiêu chí chặt chẽ để đánh giá, phản biện và kiểm chứng các tuyên bố “tăng tốc lượng tử”</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Khoa học máy tính lượng tử; Thuật toán lượng tử; Giao thoa biên độ; Chồng chập; Pha phản hồi; Deutsch-Jozsa; Thuật toán Shor; Biến đổi Fourier lượng tử; Mô phỏng lượng tử; Thuật toán Grover; Khuếch đại biên độ; Cận dưới lượng tử; Kiến trúc lai CPU-GPU-QPU; Sửa lỗi lượng tử; Thuật toán biến phân VQE; Khung Duymt; Tăng tốc lượng tử; S.S DUYMT</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: When Interference Becomes an Algorithm: Problem Structure and the Limits of Quantum Speedup</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This 32-page monograph and self-study treatise on quantum computer science addresses a foundational question often obscured by technological hype: what structural properties must a problem possess for a quantum transformation to extract information using fewer resources than classical methods? Requiring only basic probability, vectors, complex numbers, and elementary trigonometry, the work rigorously distinguishes the $2^n$ amplitudes of an $n$-qubit register from the single $n$-bit string observable upon measurement, establishing a disciplined benchmarking framework across three distinct metrics: oracle query count, gate count and circuit depth, and end-to-end runtime.</p>
+<p class="abstract">The monograph unfolds systematically across five chapters:</p>
+<p class="abstract">• Chapter 1 — Why Routine Tasks Still Belong to Classical Machines: Examines three structural barriers explaining why QPUs do not replace CPUs/GPUs for interactive workloads: (1) sequential dependency chains, circuit depth, and the gap between physical pulses and logical gates; (2) classical data-loading and state-preparation overhead ($bN + a\sqrt{N}$, and amortization across $K$ reused queries); and (3) the bottleneck of direct measurement after function evaluation $U_f$. A four-line diagnostic test is introduced to classify costs prior to algorithmic claims.</p>
+<p class="abstract">• Chapter 2 — From Superposition to Interference: Constructs algorithmic mechanics from one- and two-qubit circuits. Clarifies relative versus global phase ($e^{i\theta}$), Hadamard transforms as sum-and-difference operations, the cross-term interference identity $|a + b|^2 = |a|^2 + |b|^2 + 2\operatorname{Re}(a\bar{b})$, and how path-marking ancilla labels destroy interference unless uncomputed via $V^{-1}$. It also explains why entanglement alone does not imply quantum speedup (citing classically simulable Clifford circuits), alongside phase kickback, basis selection at readout, and phase decoherence.</p>
+<p class="abstract">• Chapter 3 — A Map of Speedup by Problem Structure: Systematically benchmarks five canonical problem classes against fair classical baselines: (1) Deutsch–Jozsa extracting a global sign average in one ideal query (versus $N/2 + 1$ deterministic queries, yet only $O(1)$ randomized samples under bounded error); (2) Period Finding and Shor’s Algorithm using QFT geometric phase sums to convert periodicity into frequency peaks (distinguishing polynomial circuit size in bit-length $L$ from an unproven non-oracle classical lower bound); (3) Quantum Simulation targeting observable expectations of $e^{-itH}$ rather than full wavefunction readout, separating Trotter/operator errors, sampling errors, and initial-state overlap $|c_j|^2$; (4) Grover’s Search modeled geometrically as two reflections rotating by $\sin\theta = \sqrt{M/N}$, overshooting past $\pi/2$, and the $\Omega(\sqrt{N})$ unstructured hybrid lower bound; and (5) Comparison-Based Sorting retaining an $\Omega(N \log N)$ bounded-error quantum lower bound. Concludes by separating three types of speedup evidence: query separations, best-known classical comparisons, and empirical wall-clock benchmarks.</p>
+<p class="abstract">• Chapter 4 — Hybrid Architectures and Verification: Formulates CPU–GPU–QPU task partitioning, orchestration workflows, and the end-to-end time budget $T_{\text{hybrid}} = T_{\text{prep}} + T_{\text{compile}} + K(T_{\text{comm}} + R T_{\text{shot}} + T_{\text{post}})$ for break-even analysis. Covers statistical sampling precision via Chebyshev bounds ($\Pr(|\hat{\mu} - \mu| \ge \varepsilon) \le 1/(R\varepsilon^2)$), quantum error correction (three-qubit bit-flip illustration and physical-to-logical qubit overhead), union-bound failure budgets ($G p_L$), the three approximation layers of variational quantum algorithms (VQE), Amdahl’s law $(1 - s) + s/a$ for coprocessor kernel selection, and reproducible experimental reporting standards.</p>
+<p class="abstract">• Chapter 5 — Practice and Self-Verification: Provides worked hand-calculation exercises on phase and path information, promise-violation probabilities, Grover table-loading amortization, and a 10-point verification rubric under the Duymt Framework to audit quantum speedup claims and validate AI-assisted calculations.</p>
+<p class="abstract">The treatise delivers a clear scientific takeaway: the power of quantum computing does not reside in processing $2^n$ inputs simultaneously, but in engineering amplitude interference to make target observables readable under transparent cost, error, and classical-baseline accounting.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Undergraduate students, advanced STEM learners, and self-taught readers in Quantum Computing seeking rigorous mathematical mechanics over popular metaphors</p>
+<p class="abstract">• Software engineers, data scientists, and systems architects evaluating CPU–GPU–QPU hybrid workflows, latency budgets, and practical break-even thresholds</p>
+<p class="abstract">• Educators, researchers, and technical reviewers looking for a standardized checklist to audit, benchmark, and verify quantum speedup claims</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Quantum Computer Science; Quantum Algorithms; Amplitude Interference; Superposition; Phase Kickback; Deutsch-Jozsa Algorithm; Shor&#x27;s Algorithm; Quantum Fourier Transform; Quantum Simulation; Grover&#x27;s Algorithm; Amplitude Amplification; Quantum Lower Bounds; Hybrid CPU-GPU-QPU Architecture; Quantum Error Correction; Variational Quantum Algorithms; Duymt Framework; Quantum Speedup; S.S DUYMT</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Khoa học máy tính lượng tử</li><li>Thuật toán lượng tử</li><li>Giao thoa biên độ</li><li>Chồng chập</li><li>Pha phản hồi</li><li>Deutsch-Jozsa</li><li>Thuật toán Shor</li><li>Biến đổi Fourier lượng tử</li><li>Mô phỏng lượng tử</li><li>Thuật toán Grover</li><li>Khuếch đại biên độ</li><li>Cận dưới lượng tử</li><li>Kiến trúc lai CPU-GPU-QPU</li><li>Sửa lỗi lượng tử</li><li>Thuật toán biến phân VQE</li><li>Khung Duymt</li><li>Tăng tốc lượng tử</li><li>S.S DUYMT</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Khi giao thoa trở thành thuật toán: Cấu trúc bài toán và giới hạn của tăng tốc lượng tử. Zenodo. <a href="https://doi.org/10.5281/zenodo.24488456">https://doi.org/10.5281/zenodo.24488456</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24488456">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24488456">10.5281/zenodo.24488456</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24488455">10.5281/zenodo.24488455</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24488456">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="May-tinh-luong-tu.pdf">Máy tính lượng tử.pdf</a><br><span class="note">268,4 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

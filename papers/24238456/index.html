@@ -1,0 +1,164 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24238456/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Công trình khảo cứu và luận giải triết học – công nghệ này giải quyết một nghịch lý cốt lõi của thời đại AI: trong lịch sử, khó khăn lớn nhất của toán học là tìm ra một chứng minh; nhưng ngày nay, khó khăn lại chuyển sang việc làm thế nào để phân biệt giữa một chứng minh thực sự đúng đắn với một…">
+  <meta name="citation_title" content="Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/15">
+  <meta name="citation_doi" content="10.5281/zenodo.24238456">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24238456/Lich-su-cua-Lean.pdf">
+  <meta name="citation_keywords" content="Lean 4; Kiểm chứng hình thức; Formal Verification; Hệ trợ giúp chứng minh; Theorem Prover; Tương ứng Curry-Howard; Mathlib; Trusted Kernel; Research Capital; Epistemic Audit; AI-assisted Mathematics; Structural Anchoring; Interactive Theorem Proving; Curry-Howard Correspondence; Dependent Type Theory; Duymt">
+  <meta name="DC.title" content="Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-15">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24238456">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://maitheduy.github.io/Papers/papers/24238456/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24238456/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24238456/",
+  "name": "Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo",
+  "headline": "Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-15",
+  "dateModified": "2026-11-15",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Công trình khảo cứu và luận giải triết học – công nghệ này giải quyết một nghịch lý cốt lõi của thời đại AI: trong lịch sử, khó khăn lớn nhất của toán học là tìm ra một chứng minh; nhưng ngày nay, khó khăn lại chuyển sang việc làm thế nào để phân biệt giữa một chứng minh thực sự đúng đắn với một bản thảo lập luận được AI trình bày một cách cực kỳ thuyết phục. Tác giả chỉ ra rằng khi các mô hình ngôn ngữ lớn có thể tự động sinh mã, viết lời giải mạch lạc và trích dẫn chuẩn xác, thì một giả thiết ngầm bị bỏ quên hoặc một lượng từ logic bị đặt sai vẫn có thể làm sụp đổ hoàn toàn giá trị khoa học. Do đó, năng lực cốt lõi của thời đại không còn chỉ nằm ở việc tạo sinh tri thức, mà nằm ở hạ tầng xác lập các điều kiện để một tuyên bố trở thành tri thức đáng tin cậy. Vận dụng phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và khung lý thuyết Vốn nghiên cứu (Research Capital), tác giả tái hiện toàn diện cuộc cách mạng kiểm chứng hình thức thông qua hệ thống Lean: • Lịch sử Kiến trúc từ Lean 0.1 đến Lean 4.35: Phân tích bước ngoặt phát triển từ một dự án suy luận tự động tại Microsoft Research (2013, Leonardo de Moura cùng cộng sự) dựa trên Lý thuyết kiểu phụ thuộc (Dependent Type Theory) thành hệ sinh thái Lean 4 tự lưu trữ (self-hosting) kết hợp hai vai trò: vừa là hệ trợ giúp chứng minh (theorem prover), vừa là ngôn ngữ lập trình hàm (functional programming language); ghi nhận bước tiến của thư viện toán học cộng tác toàn cầu Mathlib và các cải tiến tự động hóa như chiến thuật grind hay công cụ kiểm toán vcgen. • Giải thiêng Cơ chế Kiểm chứng (Curry–Howard và Small Kernel): Làm sáng tỏ bản chất của việc kiểm tra chứng minh toán học như kiểm tra một chương trình phần mềm thông qua mối tương ứng Curry–Howard (Mệnh đề là Kiểu, Chứng minh là Đối tượng). Hệ thống thiết lập độ tin cậy không dựa trên danh tiếng phần mềm, mà dựa trên kiến trúc phân tách giữa công cụ tạo sinh (AI, chiến thuật tự động có thể rất phức tạp) và nhân kiểm chứng logic (trusted kernel) tối giản, minh bạch và có thể kiểm toán độc lập. • Phân công Lao động Nhận thức trong Kỷ nguyên AI: Xác lập chuỗi tương tác bốn bước: Con người xác định bài toán $\\to$ AI đề xuất bản thảo lập luận $\\to$ Lean kiểm chứng hình thức logic $\\to$ Con người kiểm toán ý nghĩa, giả thiết và phạm vi kết luận. Tác giả cảnh báo nguy cơ ngộ nhận dấu tích xanh: Biên dịch thành công ≠ Chứng minh đúng ý định ≠ Định lý mới có giá trị khoa học. • Cải cách Giáo dục và Hạ tầng Nghiên cứu Tái lập: Đề xuất lộ trình đào tạo 5 giai đoạn cho sinh viên Toán và mô hình bài tập đánh giá 3 tầng (Ý tưởng toán học $\\to$ Hình thức hóa Lean $\\to$ Kiểm toán giả thiết/phiên bản). Lean được định vị không phải để thay thế trực giác của nhà toán học, mà để trở thành lớp hạ tầng số ghi nhận phả hệ tri thức (Knowledge Lineage), hỗ trợ kiểm toán tự động các chuỗi bổ đề phức tạp và thúc đẩy khoa học có thể tái lập. Bài viết đúc kết thông điệp thời đại: Điều đáng học nhất từ Lean không phải là một câu lệnh, mà là một thái độ khoa học: Không chỉ hỏi điều gì được khẳng định; hãy hỏi phát biểu chính xác là gì, những giả thiết nào làm cho nó đúng, bằng chứng nào hỗ trợ nó và ai có thể kiểm tra lại bằng chứng ấy. Đối tượng người đọc: • Giảng viên, nhà nghiên cứu và lãnh đạo học thuật chuyên ngành Toán học, Tin học lý thuyết, Logic học và AI • Sinh viên đại học, học viên cao học khối ngành Toán, Khoa học máy tính và Kỹ thuật phần mềm • Kỹ sư công nghệ, chuyên gia Automated Reasoning, Formal Methods và những người quan tâm đến AI-assisted Science Từ khóa (Keywords): Lean 4; Kiểm chứng hình thức; Formal Verification; Hệ trợ giúp chứng minh; Theorem Prover; Tương ứng Curry-Howard; Mathlib; Trusted Kernel; Research Capital; Epistemic Audit; AI-assisted Mathematics; Structural Anchoring; Lean 4; Formal Verification; Interactive Theorem Proving; Theorem Prover; Curry-Howard Correspondence; Mathlib; Trusted Kernel; Research Capital; Epistemic Audit; AI-assisted Mathematics; Dependent Type Theory; Structural Anchoring BẢN TIẾNG ANH (Zenodo English Abstract): Title: Lean: From the Dream of Mathematical Verification to Knowledge Infrastructure in the AI Era Author: S.S DUYMT, 2026 Abstract: This comprehensive treatise investigates a defining epistemological paradox of the artificial intelligence era: for centuries, the grand challenge of mathematics was the discovery of a proof; today, the critical challenge has shifted to distinguishing a mathematically valid proof from one that is merely articulated with extreme plausibility. The author argues that while generative AI can fluently draft mathematical text, synthesize code, and cite literature, a single omitted tacit assumption or misplaced logical quantifier completely invalidates the underlying deduction. Consequently, the core intellectual imperative of our time has transitioned from the…",
+  "keywords": [
+    "Lean 4",
+    "Kiểm chứng hình thức",
+    "Formal Verification",
+    "Hệ trợ giúp chứng minh",
+    "Theorem Prover",
+    "Tương ứng Curry-Howard",
+    "Mathlib",
+    "Trusted Kernel",
+    "Research Capital",
+    "Epistemic Audit",
+    "AI-assisted Mathematics",
+    "Structural Anchoring",
+    "Interactive Theorem Proving",
+    "Curry-Howard Correspondence",
+    "Dependent Type Theory",
+    "Duymt"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24238456"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24238456",
+    "https://zenodo.org/records/24238456"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24238456/Lich-su-cua-Lean.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bản thảo nghiên cứu (Preprint)</p>
+    <header class="article-header">
+      <h1 class="citation_title">Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-15">15 tháng 11 năm 2026</time> · Bản thảo nghiên cứu (Preprint)</p>
+      <div class="actions"><a class="primary" href="Lich-su-cua-Lean.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24238456">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Công trình khảo cứu và luận giải triết học – công nghệ này giải quyết một nghịch lý cốt lõi của thời đại AI: trong lịch sử, khó khăn lớn nhất của toán học là tìm ra một chứng minh; nhưng ngày nay, khó khăn lại chuyển sang việc làm thế nào để phân biệt giữa một chứng minh thực sự đúng đắn với một bản thảo lập luận được AI trình bày một cách cực kỳ thuyết phục. Tác giả chỉ ra rằng khi các mô hình ngôn ngữ lớn có thể tự động sinh mã, viết lời giải mạch lạc và trích dẫn chuẩn xác, thì một giả thiết ngầm bị bỏ quên hoặc một lượng từ logic bị đặt sai vẫn có thể làm sụp đổ hoàn toàn giá trị khoa học. Do đó, năng lực cốt lõi của thời đại không còn chỉ nằm ở việc tạo sinh tri thức, mà nằm ở hạ tầng xác lập các điều kiện để một tuyên bố trở thành tri thức đáng tin cậy.</p>
+<p class="abstract">Vận dụng phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và khung lý thuyết Vốn nghiên cứu (Research Capital), tác giả tái hiện toàn diện cuộc cách mạng kiểm chứng hình thức thông qua hệ thống Lean:</p>
+<p class="abstract">• Lịch sử Kiến trúc từ Lean 0.1 đến Lean 4.35: Phân tích bước ngoặt phát triển từ một dự án suy luận tự động tại Microsoft Research (2013, Leonardo de Moura cùng cộng sự) dựa trên Lý thuyết kiểu phụ thuộc (Dependent Type Theory) thành hệ sinh thái Lean 4 tự lưu trữ (self-hosting) kết hợp hai vai trò: vừa là hệ trợ giúp chứng minh (theorem prover), vừa là ngôn ngữ lập trình hàm (functional programming language); ghi nhận bước tiến của thư viện toán học cộng tác toàn cầu Mathlib và các cải tiến tự động hóa như chiến thuật grind hay công cụ kiểm toán vcgen.</p>
+<p class="abstract">• Giải thiêng Cơ chế Kiểm chứng (Curry–Howard và Small Kernel): Làm sáng tỏ bản chất của việc kiểm tra chứng minh toán học như kiểm tra một chương trình phần mềm thông qua mối tương ứng Curry–Howard (Mệnh đề là Kiểu, Chứng minh là Đối tượng). Hệ thống thiết lập độ tin cậy không dựa trên danh tiếng phần mềm, mà dựa trên kiến trúc phân tách giữa công cụ tạo sinh (AI, chiến thuật tự động có thể rất phức tạp) và nhân kiểm chứng logic (trusted kernel) tối giản, minh bạch và có thể kiểm toán độc lập.</p>
+<p class="abstract">• Phân công Lao động Nhận thức trong Kỷ nguyên AI: Xác lập chuỗi tương tác bốn bước: Con người xác định bài toán $\to$ AI đề xuất bản thảo lập luận $\to$ Lean kiểm chứng hình thức logic $\to$ Con người kiểm toán ý nghĩa, giả thiết và phạm vi kết luận. Tác giả cảnh báo nguy cơ ngộ nhận dấu tích xanh: Biên dịch thành công ≠ Chứng minh đúng ý định ≠ Định lý mới có giá trị khoa học.</p>
+<p class="abstract">• Cải cách Giáo dục và Hạ tầng Nghiên cứu Tái lập: Đề xuất lộ trình đào tạo 5 giai đoạn cho sinh viên Toán và mô hình bài tập đánh giá 3 tầng (Ý tưởng toán học $\to$ Hình thức hóa Lean $\to$ Kiểm toán giả thiết/phiên bản). Lean được định vị không phải để thay thế trực giác của nhà toán học, mà để trở thành lớp hạ tầng số ghi nhận phả hệ tri thức (Knowledge Lineage), hỗ trợ kiểm toán tự động các chuỗi bổ đề phức tạp và thúc đẩy khoa học có thể tái lập.</p>
+<p class="abstract">Bài viết đúc kết thông điệp thời đại: Điều đáng học nhất từ Lean không phải là một câu lệnh, mà là một thái độ khoa học: Không chỉ hỏi điều gì được khẳng định; hãy hỏi phát biểu chính xác là gì, những giả thiết nào làm cho nó đúng, bằng chứng nào hỗ trợ nó và ai có thể kiểm tra lại bằng chứng ấy.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Giảng viên, nhà nghiên cứu và lãnh đạo học thuật chuyên ngành Toán học, Tin học lý thuyết, Logic học và AI</p>
+<p class="abstract">• Sinh viên đại học, học viên cao học khối ngành Toán, Khoa học máy tính và Kỹ thuật phần mềm</p>
+<p class="abstract">• Kỹ sư công nghệ, chuyên gia Automated Reasoning, Formal Methods và những người quan tâm đến AI-assisted Science</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Lean 4; Kiểm chứng hình thức; Formal Verification; Hệ trợ giúp chứng minh; Theorem Prover; Tương ứng Curry-Howard; Mathlib; Trusted Kernel; Research Capital; Epistemic Audit; AI-assisted Mathematics; Structural Anchoring; Lean 4; Formal Verification; Interactive Theorem Proving; Theorem Prover; Curry-Howard Correspondence; Mathlib; Trusted Kernel; Research Capital; Epistemic Audit; AI-assisted Mathematics; Dependent Type Theory; Structural Anchoring</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Lean: From the Dream of Mathematical Verification to Knowledge Infrastructure in the AI Era</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This comprehensive treatise investigates a defining epistemological paradox of the artificial intelligence era: for centuries, the grand challenge of mathematics was the discovery of a proof; today, the critical challenge has shifted to distinguishing a mathematically valid proof from one that is merely articulated with extreme plausibility. The author argues that while generative AI can fluently draft mathematical text, synthesize code, and cite literature, a single omitted tacit assumption or misplaced logical quantifier completely invalidates the underlying deduction. Consequently, the core intellectual imperative of our time has transitioned from the unconstrained generation of scientific claims to the construction of an infrastructure that governs the epistemic conditions under which a claim qualifies as verified knowledge.</p>
+<p class="abstract">Anchored in the Structural Anchoring pedagogical framework and the Research Capital epistemological model, the work provides a rigorous architectural analysis of the Lean theorem prover and its evolving ecosystem:</p>
+<p class="abstract">• Historical and Architectural Evolution from Lean 0.1 to Lean 4.35: Traces the transformation of Lean from its inception in 2013 at Microsoft Research (pioneered by Leonardo de Moura and collaborators) rooted in Dependent Type Theory, into a unified, self-hosting functional programming language and interactive proof assistant in Lean 4; documents the monumental collaborative rise of Mathlib, alongside modern automated reasoning milestones such as the grind engine and programmatic verification auditors (vcgen, lake check).</p>
+<p class="abstract">• Demystifying Verification Mechanics (Curry–Howard and the De Bruijn Principle): Elucidates formal proof verification via the Curry–Howard correspondence (Propositions-as-Types, Proofs-as-Programs). The paper demonstrates that mathematical certainty is not derived from algorithmic prestige, but from an architectural bifurcation that separates fallible heuristic generators (AI models, complex tactics) from a minimal, auditable, and logically sound trusted kernel.</p>
+<p class="abstract">• Cognitive Division of Labor in Modern Scholarship: Formulates an AI-integrated deductive pipeline: Human problem formulation $\to$ AI proof generation $\to$ Formal kernel verification $\to$ Human semantic and axiological auditing. The author strictly decouples verification from scientific merit: Successful Compilation ≠ Intended Proof ≠ Novel Scientific Value.</p>
+<p class="abstract">• Curricular Reform and Reproducible Infrastructure: Outlines a 5-phase pedagogical roadmap for mathematics curricula and a 3-tier student assessment framework (Mathematical Intuition $\to$ Formal Encoding $\to$ Epistemic Audit). Lean is reframed not as an automated substitute for human creativity, but as an indispensable epistemological infrastructure that records verifiable knowledge lineages, mitigates verification bottlenecks in complex dependency graphs, and underpins truly reproducible research.</p>
+<p class="abstract">The treatise delivers an enduring maxim for contemporary science: The most profound lesson of Lean is not a syntactic command, but a scientific ethos: Do not merely ask what is asserted; ask what the precise formal statement is, which assumptions sustain it, what verifiable proof object supports it, and who can independently reproduce that evidence.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• University faculty, researchers, and academic leadership in Mathematics, Theoretical Computer Science, Logic, and AI</p>
+<p class="abstract">• Undergraduate and graduate students in Pure/Applied Mathematics, Software Engineering, and Formal Methods</p>
+<p class="abstract">• System architects, automated reasoning specialists, and researchers developing neuro-symbolic and AI-assisted scientific discovery frameworks</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Lean 4; Formal Verification; Interactive Theorem Proving; Theorem Prover; Curry-Howard Correspondence; Mathlib; Trusted Kernel; Research Capital; Epistemic Audit; AI-assisted Mathematics; Dependent Type Theory; Structural Anchoring</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Lean 4</li><li>Kiểm chứng hình thức</li><li>Formal Verification</li><li>Hệ trợ giúp chứng minh</li><li>Theorem Prover</li><li>Tương ứng Curry-Howard</li><li>Mathlib</li><li>Trusted Kernel</li><li>Research Capital</li><li>Epistemic Audit</li><li>AI-assisted Mathematics</li><li>Structural Anchoring</li><li>Interactive Theorem Proving</li><li>Curry-Howard Correspondence</li><li>Dependent Type Theory</li><li>Duymt</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Lean: Từ giấc mơ kiểm chứng toán học đến hạ tầng tri thức thời trí tuệ nhân tạo. Zenodo. <a href="https://doi.org/10.5281/zenodo.24238456">https://doi.org/10.5281/zenodo.24238456</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24238456">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24238456">10.5281/zenodo.24238456</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24238455">10.5281/zenodo.24238455</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24238456">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bản thảo nghiên cứu (Preprint)</dd><dt>Toàn văn</dt><dd><a href="Lich-su-cua-Lean.pdf">Lịch sử của Lean.pdf</a><br><span class="note">126,6 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>

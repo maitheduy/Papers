@@ -1,0 +1,162 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài giảng: Phép biến đổi Gauss và Gauss–Jordan | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/24217042/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Công trình này giải quyết một vấn nạn sư phạm phổ biến trong giáo dục đại số tuyến tính: thói quen tiếp cận các thuật toán khử Gauss và Gauss–Jordan như những chuỗi thao tác số học cơ học, khô khan nhằm “làm đẹp ma trận” hoặc tìm ra đáp số mà hoàn toàn làm mờ đi bản chất cấu trúc của ánh xạ tuyến…">
+  <meta name="citation_title" content="Bài giảng: Phép biến đổi Gauss và Gauss–Jordan">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/11/14">
+  <meta name="citation_doi" content="10.5281/zenodo.24217042">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/24217042/merged-document.pdf">
+  <meta name="citation_keywords" content="Gaussian Elimination; Gauss-Jordan Elimination; Row Echelon Form; REF; Reduced Row Echelon Form; RREF; Pivot; Matrix Rank; Kernel; Image; Rank-Nullity Theorem; Free Variables; Structural Anchoring; Architecture First">
+  <meta name="DC.title" content="Bài giảng: Phép biến đổi Gauss và Gauss–Jordan">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-11-14">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24217042">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "@id": "https://maitheduy.github.io/Papers/papers/24217042/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/24217042/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/24217042/",
+  "name": "Bài giảng: Phép biến đổi Gauss và Gauss–Jordan",
+  "headline": "Bài giảng: Phép biến đổi Gauss và Gauss–Jordan",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-11-14",
+  "dateModified": "2026-11-14",
+  "inLanguage": "vi",
+  "abstract": "BẢN TIẾNG VIỆT: Tên tài liệu: Bài giảng: Phép biến đổi Gauss và Gauss–Jordan Tác giả: S.S DUYMT, 2026 Tóm tắt nội dung: Công trình này giải quyết một vấn nạn sư phạm phổ biến trong giáo dục đại số tuyến tính: thói quen tiếp cận các thuật toán khử Gauss và Gauss–Jordan như những chuỗi thao tác số học cơ học, khô khan nhằm “làm đẹp ma trận” hoặc tìm ra đáp số mà hoàn toàn làm mờ đi bản chất cấu trúc của ánh xạ tuyến tính. Tác giả chỉ ra rằng khi đối diện với các ma trận nhiều hàng nhiều cột, người học rất dễ rơi vào các bẫy nhận thức kinh điển như đồng nhất số hàng với hạng ma trận, lấy nhầm vectơ cột của ma trận rút gọn làm cơ sở cho không gian ảnh, hay nhầm lẫn số chiều không gian nguồn với số hàng khi áp dụng định lý Rank–Nullity. Vận dụng phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), tài liệu hợp nhất toàn bộ tiến trình từ phép khử ma trận đến các định lý cấu trúc không gian thành một dòng chảy tri thức liền mạch: • Phân cấp Bản chất giữa Gauss và Gauss–Jordan: Phân định ranh giới chức năng rõ ràng: Gauss là “khử xuống” nhằm thu được dạng bậc thang (REF) để định vị pivot; Gauss–Jordan là “khử xuống + khử lên và chuẩn hóa” để đạt dạng bậc thang rút gọn (RREF). Mỗi pivot được giải mã như một chiều thông tin độc lập, và mỗi hàng triệt tiêu toàn bộ số 0 phản ánh một ràng buộc phụ thuộc tuyến tính được loại bỏ. • Cơ chế Phân rã Nhị phân Hoàn hảo: RREF không phải là đích đến cuối cùng mà là bản đồ địa hình phơi bày cấu trúc của ánh xạ: các cột pivot xác định vị trí của các biến cơ sở và trích xuất cơ sở của không gian ảnh ($\\operatorname{Im} A$) từ ma trận gốc ban đầu; trong khi các cột không pivot sinh ra các biến tự do tham số hóa tường minh không gian hạt nhân ($\\ker A$). • Khóa Chặt Hệ thống bằng Định lý Rank–Nullity: Toàn bộ chuỗi biến đổi quy tụ về định luật bảo toàn chiều của không gian đầu vào: $\\dim(\\text{domain}) = \\operatorname{rank}(A) + \\operatorname{nullity}(A) = n$ (với $n$ bắt buộc là số cột). Số chiều ban đầu không hề mất đi mà được phân chia chính xác: phần sống sót hiển thị ở đầu ra (Image) và phần triệt tiêu hấp thụ vào hạt nhân (Kernel). • Hệ thống Quy tắc Phản xạ và Mẹo Trắc nghiệm Bản chất: Đúc kết các sơ đồ tư duy nén và bảng phản xạ nhận thức giúp người học vừa đạt tốc độ tối đa trong các bài thi trắc nghiệm, vừa làm chủ trực giác toán học sâu sắc. Bài giảng đúc kết chân lý sư phạm: Không học Gauss–Jordan như một chuỗi phép tính. Hãy nhìn Gauss–Jordan như cơ chế bóc tách cấu trúc của một ánh xạ tuyến tính: Pivot chỉ ra những gì độc lập, biến tự do chỉ ra những gì tự do chuyển động, Kernel cho biết cái gì bị triệt tiêu, và Image cho biết cái gì thực sự được tạo ra. Đối tượng người đọc: • Giảng viên, giáo viên và chuyên gia nghiên cứu phương pháp sư phạm Đại số tuyến tính • Sinh viên đại học khối ngành STEM, Trí tuệ nhân tạo, Khoa học máy tính, Khoa học dữ liệu và Kỹ thuật • Người học muốn làm chủ bản chất hình học và phương pháp suy luận cấu trúc của các phép biến đổi ma trận Từ khóa (Keywords): Phép biến đổi Gauss; Gauss-Jordan; Ma trận bậc thang; REF; RREF; Pivot; Hạng ma trận; Kernel; Image; Định lý Rank-Nullity; Biến tự do; Biến cơ sở; Structural Anchoring; Architecture First BẢN TIẾNG ANH (Zenodo English Abstract): Title: Lecture: Gaussian and Gauss–Jordan Elimination Author: S.S DUYMT, 2026 Abstract: This lecture addresses an endemic pedagogical shortcoming in linear algebra education: the prevailing treatment of Gaussian and Gauss–Jordan elimination as dry, mechanical arithmetic algorithms designed merely to \"beautify\" matrices or calculate numerical solutions. The author argues that this procedural focus completely obscures the fundamental geometric and structural reality of linear mappings. In multi-row matrices, learners routinely fall into systemic cognitive traps, such as conflating the raw row count with matrix rank, erroneously extracting basis vectors for the column space directly from the reduced matrix, or confusing row and column counts when evaluating dimensional conservation. Anchored in the Structural Anchoring pedagogical methodology and the Architecture First philosophical framework, this treatise unifies matrix elimination algorithms with vector space theory into an integrated, coherent knowledge continuum: • Functional Differentiation between Gauss and Gauss–Jordan: Rigorously demarcates the two stages: Gaussian elimination performs downward clearance to yield the Row Echelon Form (REF) for pivot detection, while Gauss–Jordan executes downward and upward clearance with normalization to establish the Reduced Row Echelon Form (RREF). Each pivot is characterized as an independent dimension of information, while every zero row signifies the systematic elimination of redundant linear dependencies. • The Binary Structural Decomposition Engine: Establishes that RREF is not a terminal answer but a diagnostic map of the underlying transformation. Pivot columns uniquely identify basic variables and…",
+  "keywords": [
+    "Gaussian Elimination",
+    "Gauss-Jordan Elimination",
+    "Row Echelon Form",
+    "REF",
+    "Reduced Row Echelon Form",
+    "RREF",
+    "Pivot",
+    "Matrix Rank",
+    "Kernel",
+    "Image",
+    "Rank-Nullity Theorem",
+    "Free Variables",
+    "Structural Anchoring",
+    "Architecture First"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24217042"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24217042",
+    "https://zenodo.org/records/24217042"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/24217042/merged-document.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bài giảng</p>
+    <header class="article-header">
+      <h1 class="citation_title">Bài giảng: Phép biến đổi Gauss và Gauss–Jordan</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-11-14">14 tháng 11 năm 2026</time> · Bài giảng</p>
+      <div class="actions"><a class="primary" href="merged-document.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.24217042">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">BẢN TIẾNG VIỆT:</p>
+<p class="abstract">Tên tài liệu: Bài giảng: Phép biến đổi Gauss và Gauss–Jordan</p>
+<p class="abstract">Tác giả: S.S DUYMT, 2026</p>
+<p class="abstract">Tóm tắt nội dung:</p>
+<p class="abstract">Công trình này giải quyết một vấn nạn sư phạm phổ biến trong giáo dục đại số tuyến tính: thói quen tiếp cận các thuật toán khử Gauss và Gauss–Jordan như những chuỗi thao tác số học cơ học, khô khan nhằm “làm đẹp ma trận” hoặc tìm ra đáp số mà hoàn toàn làm mờ đi bản chất cấu trúc của ánh xạ tuyến tính. Tác giả chỉ ra rằng khi đối diện với các ma trận nhiều hàng nhiều cột, người học rất dễ rơi vào các bẫy nhận thức kinh điển như đồng nhất số hàng với hạng ma trận, lấy nhầm vectơ cột của ma trận rút gọn làm cơ sở cho không gian ảnh, hay nhầm lẫn số chiều không gian nguồn với số hàng khi áp dụng định lý Rank–Nullity.</p>
+<p class="abstract">Vận dụng phương pháp luận Định hướng tư duy cấu trúc (Structural Anchoring) và triết lý Kiến trúc đi trước (Architecture First), tài liệu hợp nhất toàn bộ tiến trình từ phép khử ma trận đến các định lý cấu trúc không gian thành một dòng chảy tri thức liền mạch:</p>
+<p class="abstract">• Phân cấp Bản chất giữa Gauss và Gauss–Jordan: Phân định ranh giới chức năng rõ ràng: Gauss là “khử xuống” nhằm thu được dạng bậc thang (REF) để định vị pivot; Gauss–Jordan là “khử xuống + khử lên và chuẩn hóa” để đạt dạng bậc thang rút gọn (RREF). Mỗi pivot được giải mã như một chiều thông tin độc lập, và mỗi hàng triệt tiêu toàn bộ số 0 phản ánh một ràng buộc phụ thuộc tuyến tính được loại bỏ.</p>
+<p class="abstract">• Cơ chế Phân rã Nhị phân Hoàn hảo: RREF không phải là đích đến cuối cùng mà là bản đồ địa hình phơi bày cấu trúc của ánh xạ: các cột pivot xác định vị trí của các biến cơ sở và trích xuất cơ sở của không gian ảnh ($\operatorname{Im} A$) từ ma trận gốc ban đầu; trong khi các cột không pivot sinh ra các biến tự do tham số hóa tường minh không gian hạt nhân ($\ker A$).</p>
+<p class="abstract">• Khóa Chặt Hệ thống bằng Định lý Rank–Nullity: Toàn bộ chuỗi biến đổi quy tụ về định luật bảo toàn chiều của không gian đầu vào: $\dim(\text{domain}) = \operatorname{rank}(A) + \operatorname{nullity}(A) = n$ (với $n$ bắt buộc là số cột). Số chiều ban đầu không hề mất đi mà được phân chia chính xác: phần sống sót hiển thị ở đầu ra (Image) và phần triệt tiêu hấp thụ vào hạt nhân (Kernel).</p>
+<p class="abstract">• Hệ thống Quy tắc Phản xạ và Mẹo Trắc nghiệm Bản chất: Đúc kết các sơ đồ tư duy nén và bảng phản xạ nhận thức giúp người học vừa đạt tốc độ tối đa trong các bài thi trắc nghiệm, vừa làm chủ trực giác toán học sâu sắc.</p>
+<p class="abstract">Bài giảng đúc kết chân lý sư phạm: Không học Gauss–Jordan như một chuỗi phép tính. Hãy nhìn Gauss–Jordan như cơ chế bóc tách cấu trúc của một ánh xạ tuyến tính: Pivot chỉ ra những gì độc lập, biến tự do chỉ ra những gì tự do chuyển động, Kernel cho biết cái gì bị triệt tiêu, và Image cho biết cái gì thực sự được tạo ra.</p>
+<p class="abstract">Đối tượng người đọc:</p>
+<p class="abstract">• Giảng viên, giáo viên và chuyên gia nghiên cứu phương pháp sư phạm Đại số tuyến tính</p>
+<p class="abstract">• Sinh viên đại học khối ngành STEM, Trí tuệ nhân tạo, Khoa học máy tính, Khoa học dữ liệu và Kỹ thuật</p>
+<p class="abstract">• Người học muốn làm chủ bản chất hình học và phương pháp suy luận cấu trúc của các phép biến đổi ma trận</p>
+<p class="abstract">Từ khóa (Keywords):</p>
+<p class="abstract">Phép biến đổi Gauss; Gauss-Jordan; Ma trận bậc thang; REF; RREF; Pivot; Hạng ma trận; Kernel; Image; Định lý Rank-Nullity; Biến tự do; Biến cơ sở; Structural Anchoring; Architecture First</p>
+<p class="abstract">BẢN TIẾNG ANH (Zenodo English Abstract):</p>
+<p class="abstract">Title: Lecture: Gaussian and Gauss–Jordan Elimination</p>
+<p class="abstract">Author: S.S DUYMT, 2026</p>
+<p class="abstract">Abstract:</p>
+<p class="abstract">This lecture addresses an endemic pedagogical shortcoming in linear algebra education: the prevailing treatment of Gaussian and Gauss–Jordan elimination as dry, mechanical arithmetic algorithms designed merely to &quot;beautify&quot; matrices or calculate numerical solutions. The author argues that this procedural focus completely obscures the fundamental geometric and structural reality of linear mappings. In multi-row matrices, learners routinely fall into systemic cognitive traps, such as conflating the raw row count with matrix rank, erroneously extracting basis vectors for the column space directly from the reduced matrix, or confusing row and column counts when evaluating dimensional conservation.</p>
+<p class="abstract">Anchored in the Structural Anchoring pedagogical methodology and the Architecture First philosophical framework, this treatise unifies matrix elimination algorithms with vector space theory into an integrated, coherent knowledge continuum:</p>
+<p class="abstract">• Functional Differentiation between Gauss and Gauss–Jordan: Rigorously demarcates the two stages: Gaussian elimination performs downward clearance to yield the Row Echelon Form (REF) for pivot detection, while Gauss–Jordan executes downward and upward clearance with normalization to establish the Reduced Row Echelon Form (RREF). Each pivot is characterized as an independent dimension of information, while every zero row signifies the systematic elimination of redundant linear dependencies.</p>
+<p class="abstract">• The Binary Structural Decomposition Engine: Establishes that RREF is not a terminal answer but a diagnostic map of the underlying transformation. Pivot columns uniquely identify basic variables and point to the basis vectors of the Image ($\operatorname{Im} A$) within the original matrix; conversely, non-pivot columns yield the free variables parameterizing the Kernel ($\ker A$).</p>
+<p class="abstract">• Unification under the Rank–Nullity Theorem: Synthesizes the entire reduction pipeline into the dimensional conservation law of the mapping domain: $\dim(\text{domain}) = \operatorname{rank}(A) + \operatorname{nullity}(A) = n$ (where $n$ is strictly the number of columns). Domain dimensionality is never destroyed—it is partitioned into the realized degrees of freedom (Image) and the collapsed null manifold (Kernel).</p>
+<p class="abstract">• Rapid Diagnostic Heuristics Grounded in Structure: Formulates concise cognitive flowcharts and verification rules that empower students to achieve rapid problem-solving fluency in timed examinations without sacrificing structural depth.</p>
+<p class="abstract">The lecture delivers an overarching pedagogical maxim: Do not learn Gauss–Jordan as a mechanical calculating routine. Perceive it as an analytical engine that dissects linear mappings: pivots reveal independent constraints, free variables track degrees of freedom, the kernel exposes what is annihilated, and the image manifests what is authentically generated.</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">• Mathematics educators, academic researchers, and university lecturers in Linear Algebra</p>
+<p class="abstract">• Undergraduate STEM students in Computer Science, Artificial Intelligence, Data Science, and Engineering</p>
+<p class="abstract">• Applied scientists and independent scholars cultivating structural and geometric intuition in matrix transformations</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">Gaussian Elimination; Gauss-Jordan Elimination; Row Echelon Form; REF; Reduced Row Echelon Form; RREF; Pivot; Matrix Rank; Kernel; Image; Rank-Nullity Theorem; Free Variables; Structural Anchoring; Architecture First</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>Gaussian Elimination</li><li>Gauss-Jordan Elimination</li><li>Row Echelon Form</li><li>REF</li><li>Reduced Row Echelon Form</li><li>RREF</li><li>Pivot</li><li>Matrix Rank</li><li>Kernel</li><li>Image</li><li>Rank-Nullity Theorem</li><li>Free Variables</li><li>Structural Anchoring</li><li>Architecture First</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Bài giảng: Phép biến đổi Gauss và Gauss–Jordan. Zenodo. <a href="https://doi.org/10.5281/zenodo.24217042">https://doi.org/10.5281/zenodo.24217042</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/24217042">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.24217042">10.5281/zenodo.24217042</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.24217041">10.5281/zenodo.24217041</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/24217042">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bài giảng</dd><dt>Toàn văn</dt><dd><a href="merged-document.pdf">merged_document.pdf</a><br><span class="note">235,8 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>
