@@ -21,7 +21,7 @@ PEN = "S.S. DUYMT"
 TITLE_VI = "Dr.rer.nat Mai Thế Duy"
 ALT_NAMES = [NAME_VI, PEN, "S.S DUYMT", "Mai The Duy", TITLE_VI]
 MARK = "<!-- tao_trang.py -->"          # trang có dấu này mới được ghi đè
-TEMPLATE = 1                             # tăng số này khi đổi mẫu trang
+TEMPLATE = 2                             # tăng số này khi đổi mẫu trang
 SCHOLAR_MAX = 5 * 1000 * 1000            # Scholar chỉ nhận tệp tới 5 MB
 HOST_MAX = 25 * 1000 * 1000              # lớn hơn thì chỉ dẫn về Zenodo
 SITE_MAX = 900 * 1000 * 1000             # GitHub Pages giới hạn 1 GB
@@ -75,10 +75,12 @@ def get(url, gap, accept="*/*", limit=None):
             if e.code not in (429, 500, 502, 503, 504) or attempt == 5:
                 raise
             after = e.headers.get("Retry-After", "")
+            print(f"Zenodo trả lời {e.code}, thử lại lần {attempt + 1}")
             time.sleep(min(int(after) if after.isdigit() else gap * 5 * 2 ** attempt, 120))
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == 5:
                 raise
+            print(f"Mất kết nối tới Zenodo, thử lại lần {attempt + 1}")
             time.sleep(gap * 5 * 2 ** attempt)
 
 
@@ -95,6 +97,7 @@ def fetch_records(gap):
         if len(records) >= total:
             break
         page += 1
+        print(f"Đã nhận {len(records)}/{total} bài")
     print(f"Zenodo báo có {total} bài, đã nhận {len(records)} bài.")
     if not records:
         sys.exit("Không nhận được bài nào từ Zenodo. Dừng lại, không thay đổi gì.")
@@ -231,7 +234,8 @@ def render(r, pdf_name, folder):
     text = " ".join(t for _, t in r["blocks"]) or r["title"]
     zen = f"https://zenodo.org/records/{r['id']}"
     doi = f"https://doi.org/{r['doi']}"
-    metas = [("description", clip(text, 300)), ("citation_title", r["title"])]
+    lead = next((t for tag, t in r["blocks"] if tag == "p" and len(t) >= 150), text)   # bỏ các dòng nhãn đầu mô tả
+    metas = [("description", clip(lead, 300)), ("citation_title", r["title"])]
     for a in r["authors"]:
         metas.append(("citation_author", a["name"]))
         if a["affiliation"]:
@@ -395,7 +399,10 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="số bài mới tối đa trong lần chạy này, 0 là tất cả")
     ap.add_argument("--api-gap", type=float, default=2.2)
     ap.add_argument("--file-gap", type=float, default=2.0)
+    ap.add_argument("--minutes", type=float, default=60, help="sau ngần này phút thì dừng và lưu, phần còn lại để lần sau")
     a = ap.parse_args()
+    stop = time.monotonic() + a.minutes * 60
+    sys.stdout.reconfigure(line_buffering=True)
     root, db_path = a.root, a.root / "papers" / "danh-sach.json"
     db = json.loads(db_path.read_text(encoding="utf-8")) if db_path.exists() else {}
 
@@ -434,6 +441,9 @@ def main():
         same = old and page.exists() and all(old.get(k) == entry[k] for k in ("id", "modified", "template"))
         if same and (not r["pdf"] or old["md5"] == r["pdf"]["md5"] or not old["pdf"]):
             kept += 1
+            continue
+        if time.monotonic() > stop:
+            waiting += 1
             continue
         try:
             pdf_name = None
