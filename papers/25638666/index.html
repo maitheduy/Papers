@@ -1,0 +1,144 @@
+<!doctype html>
+<!-- tao_trang.py -->
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm | Mai Thế Duy (S.S. DUYMT)</title>
+  <link rel="canonical" href="https://maitheduy.github.io/Papers/papers/25638666/">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="PHẦN TIẾNG VIỆT Tên tác phẩm: Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm (Hướng dẫn kiến trúc · Dữ liệu công bố…">
+  <meta name="citation_title" content="Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm">
+  <meta name="citation_author" content="Mai The, Duy">
+  <meta name="citation_author_institution" content="FPT university">
+  <meta name="citation_author_orcid" content="0009-0009-8735-6264">
+  <meta name="citation_publication_date" content="2026/12/25">
+  <meta name="citation_doi" content="10.5281/zenodo.25638666">
+  <meta name="citation_language" content="vi">
+  <meta name="citation_pdf_url" content="https://maitheduy.github.io/Papers/papers/25638666/Nghich-ly-ho-so-day-du-2.pdf">
+  <meta name="citation_keywords" content="dữ liệu công bố khoa học, ORCID, Crossref, DataCite, OpenAlex, Google Scholar, liên kết bản ghi, quy tắc hai dấu hiệu, SQLite, quản trị dữ liệu nghiên cứu, Tuyên bố Barcelona, S.S DUYMT, Dr.rer.nat Mai The Duy">
+  <meta name="DC.title" content="Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm">
+  <meta name="DC.creator" content="Mai The, Duy">
+  <meta name="DC.date.issued" content="2026-12-25">
+  <meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.25638666">
+  <meta name="DC.language" content="vi">
+  <meta name="DC.publisher" content="Zenodo">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://maitheduy.github.io/Papers/papers/25638666/#article",
+  "url": "https://maitheduy.github.io/Papers/papers/25638666/",
+  "mainEntityOfPage": "https://maitheduy.github.io/Papers/papers/25638666/",
+  "name": "Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm",
+  "headline": "Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mai The, Duy",
+      "@id": "https://orcid.org/0009-0009-8735-6264",
+      "alternateName": [
+        "Mai Thế Duy",
+        "S.S. DUYMT",
+        "S.S DUYMT",
+        "Mai The Duy",
+        "Dr.rer.nat Mai Thế Duy"
+      ],
+      "sameAs": "https://orcid.org/0009-0009-8735-6264",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "FPT university"
+      }
+    }
+  ],
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "vi",
+  "abstract": "PHẦN TIẾNG VIỆT Tên tác phẩm: Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm (Hướng dẫn kiến trúc · Dữ liệu công bố khoa học) Tác giả: S.S. DUYMT (Dr.rer.nat Mai Thế Duy), TP. Hồ Chí Minh, tháng 12 năm 2026. Nội dung: Tài liệu hướng dẫn kiến trúc và triển khai (17 trang, gồm Tóm tắt, 8 mục đánh số 1–8, 30 tài liệu tham khảo và Phụ lục A chứa nguyên văn lược đồ SQLite schema.sql) giải quyết bài toán theo dõi công bố khoa học dài hạn trong bối cảnh nền tảng thay đổi, email hết hạn và dữ liệu tác giả dễ bị gán nhầm (nhất là với tên tiếng Việt tách họ–tên hoặc không dấu): - Nghịch lý, giải cấu trúc và định nghĩa hệ thống (Mục 1–3): Chỉ ra nghịch lý giữa phép hợp (đầy đủ nhưng lẫn bài sai) và phép giao (chắc chắn nhưng thiếu bài), minh họa bằng truy vấn thực tế 3.623 DOI mang ORCID iD mẫu của nhân vật hư cấu Josiah Carberry trên Crossref (98,4% bị gắn nhầm vào người khác) và việc OpenAlex kế thừa sai sót từ ORCID. Phá bỏ bốn giả định cũ, tách bạch năm đối tượng cốt lõi (Con người, Công trình, Khẳng định, Phán quyết, Danh mục), phân vai đúng cho năm nguồn (Email, ORCID, Crossref/DataCite DOI, OpenAlex, Google Scholar) và cảnh báo hai cái bẫy về cơ quan cấp DOI và DOI phiên bản trên Zenodo. - Mô hình xác suất, ca thực nghiệm và giới hạn (Mục 4–5): Mô hình hóa sự đánh đổi giữa độ đầy đủ R_j và độ đúng P_j qua công thức Bayes; chứng minh vai trò ghi nhớ các phán quyết từ chối; phân tích ca thật Duymt Research Hub (273 công bố năm 2026 sạch 100% nhờ khai iD và tên trên cùng dòng tác giả trên Zenodo/DataCite, nhưng vẫn bỏ sót 3 bài giai đoạn 2010–2023); trình bày công thức ước lượng bắt–thả–bắt lại dạng Chapman cho phần còn thiếu; và nêu rõ năm giới hạn của mô hình cùng phạm vi đã kiểm thử. - Kiến trúc SQLite/Python, quản trị thể chế và kiểm chứng (Mục 6–8 & Phụ lục A): Thiết kế hệ thống gọn nhẹ gồm một tệp SQLite (chỉ thêm bản gốc và phán quyết bất biến) và chương trình Python thư viện chuẩn vận hành theo «Quy tắc hai dấu hiệu độc lập» (tự nhận khi khớp cả mã định danh lẫn tên trên cùng tác giả, còn lại đưa vào hàng chờ chứ máy không tự từ chối). Hướng dẫn 8 bước dựng và lịch vận hành dài hạn (5–10 phút mỗi tháng); mở rộng sang 8 chiều thể chế cấp trường gắn với Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, Thông tư 22/2025/TT-BKHCN và Tuyên bố Barcelona; kèm khung kiểm chứng thí điểm 6 tháng trên 20 nhà khoa học với ba giả thuyết bác bỏ được (H1–H3). Đối tượng đọc: Giảng viên, nhà khoa học, nghiên cứu sinh; phòng quản lý khoa học, thư viện và lãnh đạo trường đại học; cùng người xây dựng hệ thống quản lý dữ liệu công bố và hồ sơ nghiên cứu. Từ khóa: dữ liệu công bố khoa học, ORCID, Crossref, DataCite, OpenAlex, Google Scholar, liên kết bản ghi, quy tắc hai dấu hiệu, SQLite, quản trị dữ liệu nghiên cứu, Tuyên bố Barcelona, S.S DUYMT, Dr.rer.nat Mai The Duy ---------------------------------------- ENGLISH VERSION Title: The Paradox of the Complete Profile: Union to Discover, Intersection to Verify (Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được) — Architectural Guide to Building a Central Database Linking Email, ORCID, Google Scholar, OpenAlex, and DOI for Multi-Year Publication Tracking Author: S.S. DUYMT (Dr.rer.nat Mai Thế Duy), Ho Chi Minh City, December 2026. Content: This 17-page Vietnamese architectural and implementation guide—comprising an Abstract, Sections 1–8, 30 references, and Appendix A containing the full SQLite schema (schema.sql)—addresses long-term scholarly publication tracking across changing platforms, expiring institutional emails, and author-name ambiguity (especially Vietnamese name-order splits and diacritic loss): - Paradox, Deconstruction, and Data Model Definitions (Sections 1–3): Contrasts union (high recall, low precision) with intersection (high precision, low recall), demonstrated via a live Crossref query of 3,623 DOIs bearing the fictitious Josiah Carberry ORCID iD (98.4% attached to unrelated authors) and error propagation into OpenAlex. Dismantles four legacy assumptions, separates five core entities (Person, Work, Claim, Decision, Catalog), assigns distinct roles to five sources (Email, ORCID, Crossref/DataCite DOI, OpenAlex, Google Scholar), and warns against multi-agency DOI blind spots and Zenodo concept-vs-version DOI duplication. - Probabilistic Model, Real Case Study, and Limitations (Sections 4–5): Models the recall-precision trade-off via Bayes' theorem and threshold voting; shows why storing negative human verdicts prevents recurring false positives; evaluates the real-world Duymt Research Hub case (273 clean 2026 outputs via same-line iD and name metadata on Zenodo/DataCite, yet 3 pre-2026 works missed); introduces Chapman capture–recapture estimation for missing works; and documents five methodological caveats including source dependence and API rate changes. - SQLite/Python…",
+  "keywords": [
+    "dữ liệu công bố khoa học, ORCID, Crossref, DataCite, OpenAlex, Google Scholar, liên kết bản ghi, quy tắc hai dấu hiệu, SQLite, quản trị dữ liệu nghiên cứu, Tuyên bố Barcelona, S.S DUYMT, Dr.rer.nat Mai The Duy"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25638666"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25638666",
+    "https://zenodo.org/records/25638666"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://maitheduy.github.io/Papers/papers/25638666/Nghich-ly-ho-so-day-du-2.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><nav class="wrap nav" aria-label="Điều hướng chính"><a class="brand" href="https://maitheduy.github.io/Papers/">DUYMT <span> / </span> Papers</a><div><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a><a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID</a></div></nav></header>
+<main id="main" class="wrap">
+  <article>
+    <p class="breadcrumb"><a href="https://maitheduy.github.io/Papers/#publications">Công trình</a> <span aria-hidden="true">/</span> Bản thảo nghiên cứu (Preprint)</p>
+    <header class="article-header">
+      <h1 class="citation_title">Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm</h1>
+      <p class="author">Mai Thế Duy (S.S. DUYMT)</p>
+      <p class="affiliation">FPT university · <a href="https://orcid.org/0009-0009-8735-6264" rel="me">ORCID 0009-0009-8735-6264</a></p>
+      <p class="pub-date"><time datetime="2026-12-25">25 tháng 12 năm 2026</time> · Bản thảo nghiên cứu (Preprint)</p>
+      <div class="actions"><a class="primary" href="Nghich-ly-ho-so-day-du-2.pdf">Đọc toàn văn PDF <span aria-hidden="true">↗</span></a><a class="secondary" href="https://doi.org/10.5281/zenodo.25638666">DOI / Zenodo <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <div class="article-grid">
+      <div class="content">
+        <section aria-labelledby="abstract"><h2 id="abstract">Tóm tắt</h2>
+<p class="abstract">PHẦN TIẾNG VIỆT</p>
+<p class="abstract">Tên tác phẩm:</p>
+<p class="abstract">Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm (Hướng dẫn kiến trúc · Dữ liệu công bố khoa học)</p>
+<p class="abstract">Tác giả:</p>
+<p class="abstract">S.S. DUYMT (Dr.rer.nat Mai Thế Duy), TP. Hồ Chí Minh, tháng 12 năm 2026.</p>
+<p class="abstract">Nội dung:</p>
+<p class="abstract">Tài liệu hướng dẫn kiến trúc và triển khai (17 trang, gồm Tóm tắt, 8 mục đánh số 1–8, 30 tài liệu tham khảo và Phụ lục A chứa nguyên văn lược đồ SQLite schema.sql) giải quyết bài toán theo dõi công bố khoa học dài hạn trong bối cảnh nền tảng thay đổi, email hết hạn và dữ liệu tác giả dễ bị gán nhầm (nhất là với tên tiếng Việt tách họ–tên hoặc không dấu):</p>
+<p class="abstract">- Nghịch lý, giải cấu trúc và định nghĩa hệ thống (Mục 1–3): Chỉ ra nghịch lý giữa phép hợp (đầy đủ nhưng lẫn bài sai) và phép giao (chắc chắn nhưng thiếu bài), minh họa bằng truy vấn thực tế 3.623 DOI mang ORCID iD mẫu của nhân vật hư cấu Josiah Carberry trên Crossref (98,4% bị gắn nhầm vào người khác) và việc OpenAlex kế thừa sai sót từ ORCID. Phá bỏ bốn giả định cũ, tách bạch năm đối tượng cốt lõi (Con người, Công trình, Khẳng định, Phán quyết, Danh mục), phân vai đúng cho năm nguồn (Email, ORCID, Crossref/DataCite DOI, OpenAlex, Google Scholar) và cảnh báo hai cái bẫy về cơ quan cấp DOI và DOI phiên bản trên Zenodo.</p>
+<p class="abstract">- Mô hình xác suất, ca thực nghiệm và giới hạn (Mục 4–5): Mô hình hóa sự đánh đổi giữa độ đầy đủ R_j và độ đúng P_j qua công thức Bayes; chứng minh vai trò ghi nhớ các phán quyết từ chối; phân tích ca thật Duymt Research Hub (273 công bố năm 2026 sạch 100% nhờ khai iD và tên trên cùng dòng tác giả trên Zenodo/DataCite, nhưng vẫn bỏ sót 3 bài giai đoạn 2010–2023); trình bày công thức ước lượng bắt–thả–bắt lại dạng Chapman cho phần còn thiếu; và nêu rõ năm giới hạn của mô hình cùng phạm vi đã kiểm thử.</p>
+<p class="abstract">- Kiến trúc SQLite/Python, quản trị thể chế và kiểm chứng (Mục 6–8 &amp; Phụ lục A): Thiết kế hệ thống gọn nhẹ gồm một tệp SQLite (chỉ thêm bản gốc và phán quyết bất biến) và chương trình Python thư viện chuẩn vận hành theo «Quy tắc hai dấu hiệu độc lập» (tự nhận khi khớp cả mã định danh lẫn tên trên cùng tác giả, còn lại đưa vào hàng chờ chứ máy không tự từ chối). Hướng dẫn 8 bước dựng và lịch vận hành dài hạn (5–10 phút mỗi tháng); mở rộng sang 8 chiều thể chế cấp trường gắn với Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, Thông tư 22/2025/TT-BKHCN và Tuyên bố Barcelona; kèm khung kiểm chứng thí điểm 6 tháng trên 20 nhà khoa học với ba giả thuyết bác bỏ được (H1–H3).</p>
+<p class="abstract">Đối tượng đọc:</p>
+<p class="abstract">Giảng viên, nhà khoa học, nghiên cứu sinh; phòng quản lý khoa học, thư viện và lãnh đạo trường đại học; cùng người xây dựng hệ thống quản lý dữ liệu công bố và hồ sơ nghiên cứu.</p>
+<p class="abstract">Từ khóa:</p>
+<p class="abstract">dữ liệu công bố khoa học, ORCID, Crossref, DataCite, OpenAlex, Google Scholar, liên kết bản ghi, quy tắc hai dấu hiệu, SQLite, quản trị dữ liệu nghiên cứu, Tuyên bố Barcelona, S.S DUYMT, Dr.rer.nat Mai The Duy</p>
+<p class="abstract">----------------------------------------</p>
+<p class="abstract">ENGLISH VERSION</p>
+<p class="abstract">Title:</p>
+<p class="abstract">The Paradox of the Complete Profile: Union to Discover, Intersection to Verify (Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được) — Architectural Guide to Building a Central Database Linking Email, ORCID, Google Scholar, OpenAlex, and DOI for Multi-Year Publication Tracking</p>
+<p class="abstract">Author:</p>
+<p class="abstract">S.S. DUYMT (Dr.rer.nat Mai Thế Duy), Ho Chi Minh City, December 2026.</p>
+<p class="abstract">Content:</p>
+<p class="abstract">This 17-page Vietnamese architectural and implementation guide—comprising an Abstract, Sections 1–8, 30 references, and Appendix A containing the full SQLite schema (schema.sql)—addresses long-term scholarly publication tracking across changing platforms, expiring institutional emails, and author-name ambiguity (especially Vietnamese name-order splits and diacritic loss):</p>
+<p class="abstract">- Paradox, Deconstruction, and Data Model Definitions (Sections 1–3): Contrasts union (high recall, low precision) with intersection (high precision, low recall), demonstrated via a live Crossref query of 3,623 DOIs bearing the fictitious Josiah Carberry ORCID iD (98.4% attached to unrelated authors) and error propagation into OpenAlex. Dismantles four legacy assumptions, separates five core entities (Person, Work, Claim, Decision, Catalog), assigns distinct roles to five sources (Email, ORCID, Crossref/DataCite DOI, OpenAlex, Google Scholar), and warns against multi-agency DOI blind spots and Zenodo concept-vs-version DOI duplication.</p>
+<p class="abstract">- Probabilistic Model, Real Case Study, and Limitations (Sections 4–5): Models the recall-precision trade-off via Bayes&#x27; theorem and threshold voting; shows why storing negative human verdicts prevents recurring false positives; evaluates the real-world Duymt Research Hub case (273 clean 2026 outputs via same-line iD and name metadata on Zenodo/DataCite, yet 3 pre-2026 works missed); introduces Chapman capture–recapture estimation for missing works; and documents five methodological caveats including source dependence and API rate changes.</p>
+<p class="abstract">- SQLite/Python Architecture, Institutional Governance, and Validation (Sections 6–8 &amp; Appendix A): Designs a durable, single-file SQLite + standard-library Python architecture governed by a &quot;Two-Independent-Signals Rule&quot; (auto-accept only when both identifier and name align on the same author without conflict, queuing all other cases rather than auto-rejecting). Details an 8-step setup workflow, a 5–10 min/month maintenance cadence, an 8-dimension university governance framework aligned with Vietnam&#x27;s Personal Data Protection Law 91/2025/QH15, Circular 22/2025/TT-BKHCN, and the Barcelona Declaration, and a 6-month 20-researcher validation protocol testing three falsifiable hypotheses (H1–H3).</p>
+<p class="abstract">Target Audience:</p>
+<p class="abstract">University faculty, researchers, and doctoral candidates; university research management offices, academic librarians, and administrators; as well as developers of scholarly metadata and research-profiling systems.</p>
+<p class="abstract">Keywords:</p>
+<p class="abstract">scholarly metadata, publication tracking, ORCID, Crossref, DataCite, OpenAlex, Google Scholar, record linkage, SQLite, research data governance, Barcelona Declaration, S.S DUYMT, Dr.rer.nat Mai The Duy</p>
+        </section>
+        <section aria-labelledby="keywords"><h2 id="keywords">Từ khóa</h2><ul class="keywords"><li>dữ liệu công bố khoa học, ORCID, Crossref, DataCite, OpenAlex, Google Scholar, liên kết bản ghi, quy tắc hai dấu hiệu, SQLite, quản trị dữ liệu nghiên cứu, Tuyên bố Barcelona, S.S DUYMT, Dr.rer.nat Mai The Duy</li></ul></section>
+        <section aria-labelledby="cite"><h2 id="cite">Trích dẫn</h2><p class="citation">Mai The, Duy (2026). Nghịch lý hồ sơ đầy đủ: Hợp để tìm thấy, giao để tin được — Hướng dẫn xây dựng cơ sở dữ liệu trung tâm liên kết Email, ORCID, Google Scholar, OpenAlex và DOI, để một nhà khoa học theo dõi toàn bộ công bố của mình trong nhiều năm. Zenodo. <a href="https://doi.org/10.5281/zenodo.25638666">https://doi.org/10.5281/zenodo.25638666</a></p><div class="textlinks"><a href="citation.bib" download>BibTeX</a><a href="citation.ris" download>RIS</a><a href="https://zenodo.org/records/25638666">Bản ghi gốc</a></div></section>
+      </div>
+      <aside class="details" aria-label="Thông tin công bố">
+        <h2>Thông tin công bố</h2>
+        <dl><dt>Tác giả</dt><dd>Dr.rer.nat Mai Thế Duy, bút danh S.S. DUYMT</dd><dt>DOI phiên bản này</dt><dd><a href="https://doi.org/10.5281/zenodo.25638666">10.5281/zenodo.25638666</a></dd><dt>DOI mọi phiên bản</dt><dd><a href="https://doi.org/10.5281/zenodo.25638665">10.5281/zenodo.25638665</a></dd><dt>Nguồn công bố</dt><dd><a href="https://zenodo.org/records/25638666">Zenodo</a></dd><dt>Loại tài liệu</dt><dd>Bản thảo nghiên cứu (Preprint)</dd><dt>Toàn văn</dt><dd><a href="Nghich-ly-ho-so-day-du-2.pdf">Nghich-ly-ho-so-day-du-2.pdf</a><br><span class="note">154,6 kB</span></dd><dt>Giấy phép</dt><dd>CC-BY-4.0</dd></dl>
+        <p class="note">Nội dung lấy từ bản ghi Zenodo. DOI dẫn đến bản ghi chính thức.</p>
+      </aside>
+    </div>
+  </article>
+</main>
+<footer class="site-footer wrap"><a href="https://maitheduy.github.io/Papers/">DUYMT Papers</a><span>Bản lưu trữ học thuật · GitHub Pages</span></footer>
+</body>
+</html>
