@@ -1,0 +1,39 @@
+name: Tạo trang từ Zenodo
+
+on:
+  workflow_dispatch:
+    inputs:
+      so_bai:
+        description: "Số bài mới tối đa (0 = tất cả)"
+        default: "10"
+        required: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: tao-trang
+
+jobs:
+  tao-trang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lấy bài từ Zenodo và tạo trang
+        env:
+          SO_BAI: ${{ inputs.so_bai }}
+        run: python3 tools/tao_trang.py --limit "$SO_BAI"
+      - name: Lưu vào kho
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add papers index.html sitemap.xml
+          if git diff --cached --quiet; then echo "Không có gì mới."; exit 0; fi
+          git commit -m "Cập nhật trang từ Zenodo"
+          git push
+      - name: Yêu cầu GitHub Pages dựng lại trang
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
